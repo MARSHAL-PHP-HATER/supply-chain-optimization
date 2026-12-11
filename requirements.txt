@@ -1,0 +1,13 @@
+pymongo>=4.7
+neo4j>=5.20
+networkx>=3.2
+pandas>=2.2
+faker>=25.0
+python-dotenv>=1.0
+streamlit>=1.35
+plotly>=5.22
+pyvis>=0.3.2
+fastapi>=0.111
+uvicorn>=0.30
+pytest>=8.0
+ruff>=0.5

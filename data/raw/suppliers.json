@@ -1,0 +1,1253 @@
+[
+ {
+  "supplier_id": "SUP-001",
+  "name": "Laurent et Fils",
+  "country": "Turquie",
+  "category": "Automobile",
+  "rating": 5.0,
+  "lead_time_days": 24,
+  "contacts": [
+   {
+    "name": "Gérard-Frédéric Joly",
+    "role": "Commercial",
+    "email": "labbenicole@maury.com",
+    "phone": "+33 (0)2 35 33 89 08"
+   },
+   {
+    "name": "Victor du Vasseur",
+    "role": "Commercial",
+    "email": "rpruvost@thierry.fr",
+    "phone": "0430235116"
+   }
+  ],
+  "certifications": [
+   "ISO 14001",
+   "GDP"
+  ],
+  "warehouse_ids": [
+   "WH-01",
+   "WH-02",
+   "WH-10"
+  ]
+ },
+ {
+  "supplier_id": "SUP-002",
+  "name": "Pelletier SARL",
+  "country": "Turquie",
+  "category": "Textile",
+  "rating": 4.3,
+  "lead_time_days": 17,
+  "contacts": [
+   {
+    "name": "Julie Bertrand du Regnier",
+    "role": "Qualité",
+    "email": "hoareauedouard@techer.fr",
+    "phone": "+33 2 18 03 41 31"
+   },
+   {
+    "name": "Laurence De Sousa",
+    "role": "Qualité",
+    "email": "isaac55@leconte.com",
+    "phone": "+33 3 82 27 64 83"
+   }
+  ],
+  "certifications": [],
+  "warehouse_ids": [
+   "WH-15",
+   "WH-10",
+   "WH-04"
+  ]
+ },
+ {
+  "supplier_id": "SUP-003",
+  "name": "Lecoq",
+  "country": "France",
+  "category": "Alimentaire",
+  "rating": 4.3,
+  "lead_time_days": 7,
+  "contacts": [
+   {
+    "name": "Gabriel David",
+    "role": "Qualité",
+    "email": "andree41@duhamel.net",
+    "phone": "05 40 72 42 38"
+   },
+   {
+    "name": "Julie Letellier-Mary",
+    "role": "Qualité",
+    "email": "zguillon@vasseur.com",
+    "phone": "02 34 01 22 69"
+   },
+   {
+    "name": "Léon Weber",
+    "role": "Qualité",
+    "email": "qevrard@bazin.com",
+    "phone": "0483146270"
+   }
+  ],
+  "certifications": [
+   "ISO 45001"
+  ],
+  "warehouse_ids": [
+   "WH-02",
+   "WH-11",
+   "WH-06"
+  ]
+ },
+ {
+  "supplier_id": "SUP-004",
+  "name": "Charrier",
+  "country": "Chine",
+  "category": "Automobile",
+  "rating": 4.6,
+  "lead_time_days": 30,
+  "contacts": [
+   {
+    "name": "Philippe Gautier",
+    "role": "Qualité",
+    "email": "zoe89@brunet.com",
+    "phone": "0750154303"
+   },
+   {
+    "name": "Audrey-Aurélie Foucher",
+    "role": "Logistique",
+    "email": "wmuller@rodriguez.com",
+    "phone": "0563383465"
+   }
+  ],
+  "certifications": [
+   "ISO 45001",
+   "HACCP",
+   "IATF 16949"
+  ],
+  "warehouse_ids": [
+   "WH-03",
+   "WH-04",
+   "WH-07",
+   "WH-11"
+  ]
+ },
+ {
+  "supplier_id": "SUP-005",
+  "name": "Blondel",
+  "country": "Turquie",
+  "category": "Automobile",
+  "rating": 4.4,
+  "lead_time_days": 12,
+  "contacts": [
+   {
+    "name": "Célina Hoarau",
+    "role": "Qualité",
+    "email": "christophemaillot@pruvost.net",
+    "phone": "+33 1 40 10 31 05"
+   },
+   {
+    "name": "Pierre Gomez",
+    "role": "Logistique",
+    "email": "marguerite73@ramos.fr",
+    "phone": "+33 6 66 31 16 56"
+   },
+   {
+    "name": "Suzanne Chauveau",
+    "role": "Logistique",
+    "email": "mailletmarcelle@bonnet.fr",
+    "phone": "+33 (0)3 84 33 87 26"
+   }
+  ],
+  "certifications": [],
+  "warehouse_ids": [
+   "WH-05",
+   "WH-04",
+   "WH-07"
+  ]
+ },
+ {
+  "supplier_id": "SUP-006",
+  "name": "Lopes Pinto S.A.",
+  "country": "Chine",
+  "category": "Pharmacie",
+  "rating": 3.6,
+  "lead_time_days": 28,
+  "contacts": [
+   {
+    "name": "Matthieu Dias",
+    "role": "Qualité",
+    "email": "girardmanon@morin.com",
+    "phone": "07 37 36 02 60"
+   }
+  ],
+  "certifications": [
+   "IATF 16949",
+   "ISO 14001",
+   "ISO 9001"
+  ],
+  "warehouse_ids": [
+   "WH-09",
+   "WH-11",
+   "WH-14"
+  ]
+ },
+ {
+  "supplier_id": "SUP-007",
+  "name": "Aubry",
+  "country": "Chine",
+  "category": "Alimentaire",
+  "rating": 4.5,
+  "lead_time_days": 31,
+  "contacts": [
+   {
+    "name": "Louise Briand",
+    "role": "Qualité",
+    "email": "mmeyer@carpentier.com",
+    "phone": "+33 (0)4 69 00 97 88"
+   }
+  ],
+  "certifications": [
+   "ISO 14001",
+   "IATF 16949"
+  ],
+  "warehouse_ids": [
+   "WH-01",
+   "WH-15"
+  ]
+ },
+ {
+  "supplier_id": "SUP-008",
+  "name": "Boyer Grégoire SA",
+  "country": "Espagne",
+  "category": "Pharmacie",
+  "rating": 4.0,
+  "lead_time_days": 31,
+  "contacts": [
+   {
+    "name": "Arthur Valentin",
+    "role": "Logistique",
+    "email": "parentnoel@mathieu.net",
+    "phone": "+33 (0)2 29 69 98 54"
+   }
+  ],
+  "certifications": [
+   "IATF 16949",
+   "GDP",
+   "ISO 14001"
+  ],
+  "warehouse_ids": [
+   "WH-12",
+   "WH-07",
+   "WH-08",
+   "WH-14"
+  ]
+ },
+ {
+  "supplier_id": "SUP-009",
+  "name": "Laroche Auger SARL",
+  "country": "Espagne",
+  "category": "Électronique",
+  "rating": 4.1,
+  "lead_time_days": 7,
+  "contacts": [
+   {
+    "name": "Gilles Delaunay-Payet",
+    "role": "Logistique",
+    "email": "celine51@albert.com",
+    "phone": "+33 (0)3 63 84 25 13"
+   }
+  ],
+  "certifications": [
+   "ISO 14001"
+  ],
+  "warehouse_ids": [
+   "WH-09",
+   "WH-08",
+   "WH-01",
+   "WH-15"
+  ]
+ },
+ {
+  "supplier_id": "SUP-010",
+  "name": "Jacquet",
+  "country": "Espagne",
+  "category": "Alimentaire",
+  "rating": 3.6,
+  "lead_time_days": 32,
+  "contacts": [
+   {
+    "name": "Matthieu Devaux",
+    "role": "Qualité",
+    "email": "juliette80@dupre.com",
+    "phone": "+33 4 13 11 82 44"
+   },
+   {
+    "name": "Françoise Wagner Le Martins",
+    "role": "Qualité",
+    "email": "corinne74@morin.fr",
+    "phone": "0173052427"
+   }
+  ],
+  "certifications": [
+   "HACCP",
+   "GDP"
+  ],
+  "warehouse_ids": [
+   "WH-15",
+   "WH-09",
+   "WH-07",
+   "WH-14"
+  ]
+ },
+ {
+  "supplier_id": "SUP-011",
+  "name": "Guilbert",
+  "country": "Portugal",
+  "category": "Électronique",
+  "rating": 4.4,
+  "lead_time_days": 22,
+  "contacts": [
+   {
+    "name": "Bertrand Sanchez",
+    "role": "Logistique",
+    "email": "emilieda-silva@guillon.com",
+    "phone": "02 55 04 50 53"
+   },
+   {
+    "name": "Xavier Henry-Monnier",
+    "role": "Commercial",
+    "email": "vlegendre@gomez.fr",
+    "phone": "+33 (0)3 27 56 34 21"
+   }
+  ],
+  "certifications": [
+   "GDP",
+   "HACCP"
+  ],
+  "warehouse_ids": [
+   "WH-04",
+   "WH-05",
+   "WH-08",
+   "WH-02"
+  ]
+ },
+ {
+  "supplier_id": "SUP-012",
+  "name": "Morel",
+  "country": "France",
+  "category": "Électronique",
+  "rating": 3.2,
+  "lead_time_days": 17,
+  "contacts": [
+   {
+    "name": "Geneviève Bourgeois",
+    "role": "Commercial",
+    "email": "tmarty@hubert.net",
+    "phone": "04 77 41 45 86"
+   },
+   {
+    "name": "Margot Leroy-Ferreira",
+    "role": "Commercial",
+    "email": "joseph94@nicolas.fr",
+    "phone": "0469698169"
+   },
+   {
+    "name": "Gilbert de Neveu",
+    "role": "Commercial",
+    "email": "hmartin@marchal.fr",
+    "phone": "0253484656"
+   }
+  ],
+  "certifications": [
+   "HACCP"
+  ],
+  "warehouse_ids": [
+   "WH-03",
+   "WH-12",
+   "WH-04",
+   "WH-02"
+  ]
+ },
+ {
+  "supplier_id": "SUP-013",
+  "name": "Lenoir",
+  "country": "Turquie",
+  "category": "Pharmacie",
+  "rating": 3.3,
+  "lead_time_days": 21,
+  "contacts": [
+   {
+    "name": "Étienne De Oliveira",
+    "role": "Commercial",
+    "email": "vlabbe@chauvet.fr",
+    "phone": "+33 (0)4 63 43 69 95"
+   },
+   {
+    "name": "Simone Pichon",
+    "role": "Commercial",
+    "email": "daniellereynaud@delmas.fr",
+    "phone": "+33 (0)3 75 43 32 00"
+   }
+  ],
+  "certifications": [
+   "HACCP",
+   "GDP",
+   "ISO 9001"
+  ],
+  "warehouse_ids": [
+   "WH-07",
+   "WH-08",
+   "WH-01",
+   "WH-06"
+  ]
+ },
+ {
+  "supplier_id": "SUP-014",
+  "name": "Ollivier Bourdon SA",
+  "country": "France",
+  "category": "Pharmacie",
+  "rating": 4.6,
+  "lead_time_days": 33,
+  "contacts": [
+   {
+    "name": "Patricia Lombard",
+    "role": "Qualité",
+    "email": "michellegrenier@costa.fr",
+    "phone": "+33 2 78 01 63 28"
+   },
+   {
+    "name": "Anaïs Pascal",
+    "role": "Qualité",
+    "email": "clauderiviere@lucas.fr",
+    "phone": "0594986872"
+   }
+  ],
+  "certifications": [
+   "HACCP"
+  ],
+  "warehouse_ids": [
+   "WH-05",
+   "WH-07"
+  ]
+ },
+ {
+  "supplier_id": "SUP-015",
+  "name": "Lebreton",
+  "country": "Portugal",
+  "category": "Alimentaire",
+  "rating": 3.5,
+  "lead_time_days": 28,
+  "contacts": [
+   {
+    "name": "Gérard-Timothée Baron",
+    "role": "Logistique",
+    "email": "ptoussaint@besnard.com",
+    "phone": "0375455812"
+   },
+   {
+    "name": "Gabriel Jacob",
+    "role": "Qualité",
+    "email": "marysebenoit@legros.fr",
+    "phone": "05 58 03 66 90"
+   },
+   {
+    "name": "Monique-Valentine Robert",
+    "role": "Commercial",
+    "email": "theophile66@coulon.fr",
+    "phone": "01 55 65 62 72"
+   }
+  ],
+  "certifications": [
+   "ISO 14001",
+   "GDP",
+   "ISO 9001"
+  ],
+  "warehouse_ids": [
+   "WH-10",
+   "WH-15",
+   "WH-11"
+  ]
+ },
+ {
+  "supplier_id": "SUP-016",
+  "name": "Carlier S.A.S.",
+  "country": "Maroc",
+  "category": "Alimentaire",
+  "rating": 4.1,
+  "lead_time_days": 4,
+  "contacts": [
+   {
+    "name": "Alexandrie-Aurélie Weiss",
+    "role": "Commercial",
+    "email": "ddufour@girard.fr",
+    "phone": "+33 6 31 55 64 64"
+   },
+   {
+    "name": "Noël Moreau",
+    "role": "Commercial",
+    "email": "martymaurice@valette.com",
+    "phone": "+33 (0)3 83 30 92 32"
+   }
+  ],
+  "certifications": [
+   "HACCP",
+   "ISO 45001"
+  ],
+  "warehouse_ids": [
+   "WH-08",
+   "WH-06"
+  ]
+ },
+ {
+  "supplier_id": "SUP-017",
+  "name": "Laroche",
+  "country": "Chine",
+  "category": "Pharmacie",
+  "rating": 3.2,
+  "lead_time_days": 33,
+  "contacts": [
+   {
+    "name": "Roland Carpentier",
+    "role": "Logistique",
+    "email": "qbonnin@brun.com",
+    "phone": "+33 4 68 19 04 96"
+   },
+   {
+    "name": "Élodie Sanchez",
+    "role": "Commercial",
+    "email": "francoisgrenier@pottier.com",
+    "phone": "+33 (0)4 86 86 51 85"
+   }
+  ],
+  "certifications": [
+   "ISO 9001",
+   "GDP",
+   "IATF 16949"
+  ],
+  "warehouse_ids": [
+   "WH-04",
+   "WH-11",
+   "WH-02"
+  ]
+ },
+ {
+  "supplier_id": "SUP-018",
+  "name": "De Oliveira S.A.R.L.",
+  "country": "Maroc",
+  "category": "Alimentaire",
+  "rating": 4.9,
+  "lead_time_days": 5,
+  "contacts": [
+   {
+    "name": "Martin Étienne",
+    "role": "Qualité",
+    "email": "jneveu@schmitt.org",
+    "phone": "06 37 69 45 31"
+   }
+  ],
+  "certifications": [
+   "ISO 14001"
+  ],
+  "warehouse_ids": [
+   "WH-08",
+   "WH-11"
+  ]
+ },
+ {
+  "supplier_id": "SUP-019",
+  "name": "Lebreton",
+  "country": "Maroc",
+  "category": "Bâtiment",
+  "rating": 4.9,
+  "lead_time_days": 9,
+  "contacts": [
+   {
+    "name": "Nicolas Colas-Bourdon",
+    "role": "Logistique",
+    "email": "bmarques@germain.com",
+    "phone": "03 62 54 54 94"
+   },
+   {
+    "name": "Adrienne Blondel-Aubert",
+    "role": "Logistique",
+    "email": "guillotmichelle@camus.net",
+    "phone": "07 67 01 43 63"
+   },
+   {
+    "name": "Vincent Blin Le Reynaud",
+    "role": "Commercial",
+    "email": "audrey85@boutin.fr",
+    "phone": "0465431351"
+   }
+  ],
+  "certifications": [],
+  "warehouse_ids": [
+   "WH-05",
+   "WH-02"
+  ]
+ },
+ {
+  "supplier_id": "SUP-020",
+  "name": "Olivier Fabre et Fils",
+  "country": "Maroc",
+  "category": "Textile",
+  "rating": 3.9,
+  "lead_time_days": 8,
+  "contacts": [
+   {
+    "name": "Laure Ramos",
+    "role": "Qualité",
+    "email": "eugene34@alves.com",
+    "phone": "+33 4 26 00 84 27"
+   },
+   {
+    "name": "Aimé Baudry",
+    "role": "Commercial",
+    "email": "charlotte77@gonzalez.com",
+    "phone": "0681167190"
+   }
+  ],
+  "certifications": [],
+  "warehouse_ids": [
+   "WH-12",
+   "WH-14",
+   "WH-11",
+   "WH-04"
+  ]
+ },
+ {
+  "supplier_id": "SUP-021",
+  "name": "Gérard Thibault SARL",
+  "country": "Maroc",
+  "category": "Automobile",
+  "rating": 4.4,
+  "lead_time_days": 12,
+  "contacts": [
+   {
+    "name": "Gérard Lemaire",
+    "role": "Commercial",
+    "email": "mseguin@diallo.fr",
+    "phone": "04 56 96 49 90"
+   },
+   {
+    "name": "Capucine Ledoux de la Toussaint",
+    "role": "Qualité",
+    "email": "remypeltier@barbier.com",
+    "phone": "+33 (0)2 97 06 79 74"
+   },
+   {
+    "name": "Gabriel Hervé",
+    "role": "Commercial",
+    "email": "martine71@aubry.net",
+    "phone": "02 48 83 24 21"
+   }
+  ],
+  "certifications": [
+   "GDP",
+   "HACCP"
+  ],
+  "warehouse_ids": [
+   "WH-06",
+   "WH-02",
+   "WH-09",
+   "WH-11"
+  ]
+ },
+ {
+  "supplier_id": "SUP-022",
+  "name": "Gaillard SARL",
+  "country": "Chine",
+  "category": "Alimentaire",
+  "rating": 4.6,
+  "lead_time_days": 33,
+  "contacts": [
+   {
+    "name": "Louise Navarro de Bigot",
+    "role": "Commercial",
+    "email": "martine64@navarro.com",
+    "phone": "+33 (0)5 81 59 40 13"
+   },
+   {
+    "name": "Aimée-Juliette Verdier",
+    "role": "Logistique",
+    "email": "ledouxolivie@lelievre.fr",
+    "phone": "0328967175"
+   }
+  ],
+  "certifications": [
+   "IATF 16949",
+   "HACCP"
+  ],
+  "warehouse_ids": [
+   "WH-03",
+   "WH-07",
+   "WH-15",
+   "WH-12"
+  ]
+ },
+ {
+  "supplier_id": "SUP-023",
+  "name": "Le Roux",
+  "country": "France",
+  "category": "Bâtiment",
+  "rating": 4.5,
+  "lead_time_days": 24,
+  "contacts": [
+   {
+    "name": "Caroline Renard",
+    "role": "Logistique",
+    "email": "antoinette74@samson.com",
+    "phone": "02 33 54 51 68"
+   },
+   {
+    "name": "Vincent Allard",
+    "role": "Logistique",
+    "email": "dpasquier@paul.fr",
+    "phone": "01 77 34 82 47"
+   }
+  ],
+  "certifications": [
+   "ISO 45001",
+   "ISO 14001"
+  ],
+  "warehouse_ids": [
+   "WH-05",
+   "WH-08"
+  ]
+ },
+ {
+  "supplier_id": "SUP-024",
+  "name": "Rivière",
+  "country": "Espagne",
+  "category": "Pharmacie",
+  "rating": 3.9,
+  "lead_time_days": 28,
+  "contacts": [
+   {
+    "name": "Thomas Raynaud",
+    "role": "Logistique",
+    "email": "mathildeleroux@courtois.com",
+    "phone": "02 35 31 71 27"
+   },
+   {
+    "name": "Pierre Munoz Le Legros",
+    "role": "Commercial",
+    "email": "pgeorges@courtois.com",
+    "phone": "03 51 98 21 46"
+   }
+  ],
+  "certifications": [
+   "ISO 45001",
+   "ISO 14001",
+   "HACCP"
+  ],
+  "warehouse_ids": [
+   "WH-06",
+   "WH-13"
+  ]
+ },
+ {
+  "supplier_id": "SUP-025",
+  "name": "Guillou",
+  "country": "France",
+  "category": "Textile",
+  "rating": 3.2,
+  "lead_time_days": 26,
+  "contacts": [
+   {
+    "name": "Adrien-Guy Pages",
+    "role": "Logistique",
+    "email": "virginie99@gerard.fr",
+    "phone": "04 85 58 86 75"
+   },
+   {
+    "name": "Georges du Rey",
+    "role": "Qualité",
+    "email": "ubertrand@munoz.fr",
+    "phone": "02 85 70 28 95"
+   },
+   {
+    "name": "Matthieu Roussel",
+    "role": "Commercial",
+    "email": "ugarcia@lejeune.com",
+    "phone": "04 13 59 61 58"
+   }
+  ],
+  "certifications": [
+   "ISO 9001"
+  ],
+  "warehouse_ids": [
+   "WH-12",
+   "WH-07"
+  ]
+ },
+ {
+  "supplier_id": "SUP-026",
+  "name": "Prévost",
+  "country": "Portugal",
+  "category": "Bâtiment",
+  "rating": 4.4,
+  "lead_time_days": 29,
+  "contacts": [
+   {
+    "name": "Alex Maurice",
+    "role": "Qualité",
+    "email": "huetlouise@dumas.com",
+    "phone": "02 38 17 24 00"
+   },
+   {
+    "name": "Andrée Cousin",
+    "role": "Qualité",
+    "email": "alix62@laporte.com",
+    "phone": "+33 3 25 19 69 37"
+   }
+  ],
+  "certifications": [
+   "HACCP",
+   "ISO 9001",
+   "GDP"
+  ],
+  "warehouse_ids": [
+   "WH-04",
+   "WH-07",
+   "WH-12"
+  ]
+ },
+ {
+  "supplier_id": "SUP-027",
+  "name": "Grondin Pinto et Fils",
+  "country": "Espagne",
+  "category": "Textile",
+  "rating": 4.2,
+  "lead_time_days": 18,
+  "contacts": [
+   {
+    "name": "Michel-Gilbert Martineau",
+    "role": "Qualité",
+    "email": "turpinsebastien@legrand.org",
+    "phone": "03 85 74 36 71"
+   },
+   {
+    "name": "Laurent Masse-Pelletier",
+    "role": "Qualité",
+    "email": "martine40@paris.com",
+    "phone": "+33 (0)7 94 39 53 39"
+   }
+  ],
+  "certifications": [
+   "HACCP",
+   "GDP"
+  ],
+  "warehouse_ids": [
+   "WH-06",
+   "WH-12",
+   "WH-08"
+  ]
+ },
+ {
+  "supplier_id": "SUP-028",
+  "name": "Potier",
+  "country": "France",
+  "category": "Textile",
+  "rating": 3.1,
+  "lead_time_days": 10,
+  "contacts": [
+   {
+    "name": "Thomas Pereira",
+    "role": "Commercial",
+    "email": "ruizsimone@fontaine.fr",
+    "phone": "+33 2 34 45 62 32"
+   },
+   {
+    "name": "Mathilde Laporte-Charrier",
+    "role": "Logistique",
+    "email": "veronique24@collet.fr",
+    "phone": "+33 (0)6 38 12 36 85"
+   },
+   {
+    "name": "Louis Garcia",
+    "role": "Commercial",
+    "email": "elise17@maillet.org",
+    "phone": "05 08 13 70 98"
+   }
+  ],
+  "certifications": [
+   "ISO 14001"
+  ],
+  "warehouse_ids": [
+   "WH-12",
+   "WH-08"
+  ]
+ },
+ {
+  "supplier_id": "SUP-029",
+  "name": "Bourdon",
+  "country": "France",
+  "category": "Automobile",
+  "rating": 4.0,
+  "lead_time_days": 31,
+  "contacts": [
+   {
+    "name": "Tristan Andre-Bousquet",
+    "role": "Qualité",
+    "email": "tbonnin@ferreira.com",
+    "phone": "+33 (0)1 69 47 11 38"
+   },
+   {
+    "name": "Léon De Sousa",
+    "role": "Logistique",
+    "email": "marguerite86@legros.fr",
+    "phone": "04 32 05 37 73"
+   },
+   {
+    "name": "Capucine Torres",
+    "role": "Commercial",
+    "email": "emilie50@baron.net",
+    "phone": "+33 (0)6 31 13 90 05"
+   }
+  ],
+  "certifications": [
+   "ISO 45001"
+  ],
+  "warehouse_ids": [
+   "WH-06",
+   "WH-03"
+  ]
+ },
+ {
+  "supplier_id": "SUP-030",
+  "name": "Marchand Moreno S.A.",
+  "country": "France",
+  "category": "Alimentaire",
+  "rating": 4.3,
+  "lead_time_days": 11,
+  "contacts": [
+   {
+    "name": "Robert Guillaume",
+    "role": "Commercial",
+    "email": "sylvierey@becker.com",
+    "phone": "+33 (0)4 27 22 84 21"
+   },
+   {
+    "name": "Christophe Garcia",
+    "role": "Commercial",
+    "email": "sophie39@durand.com",
+    "phone": "0177268117"
+   }
+  ],
+  "certifications": [
+   "IATF 16949",
+   "ISO 14001"
+  ],
+  "warehouse_ids": [
+   "WH-14",
+   "WH-13",
+   "WH-08",
+   "WH-02"
+  ]
+ },
+ {
+  "supplier_id": "SUP-031",
+  "name": "Merle",
+  "country": "Maroc",
+  "category": "Bâtiment",
+  "rating": 3.2,
+  "lead_time_days": 9,
+  "contacts": [
+   {
+    "name": "Catherine Sauvage",
+    "role": "Logistique",
+    "email": "laetitiabertrand@albert.com",
+    "phone": "+33 (0)6 95 66 17 71"
+   },
+   {
+    "name": "Isaac Raynaud",
+    "role": "Commercial",
+    "email": "christophemarchand@ferrand.fr",
+    "phone": "04 49 78 96 11"
+   }
+  ],
+  "certifications": [],
+  "warehouse_ids": [
+   "WH-14",
+   "WH-08",
+   "WH-02"
+  ]
+ },
+ {
+  "supplier_id": "SUP-032",
+  "name": "Perret Sauvage S.A.",
+  "country": "Maroc",
+  "category": "Pharmacie",
+  "rating": 3.7,
+  "lead_time_days": 11,
+  "contacts": [
+   {
+    "name": "Maggie De Sousa",
+    "role": "Qualité",
+    "email": "ulegros@bouvier.fr",
+    "phone": "0516271111"
+   },
+   {
+    "name": "Brigitte Vallet",
+    "role": "Commercial",
+    "email": "suzanne28@coste.fr",
+    "phone": "+33 (0)5 56 56 04 94"
+   },
+   {
+    "name": "Caroline Verdier",
+    "role": "Commercial",
+    "email": "honoredescamps@hubert.com",
+    "phone": "0498149368"
+   }
+  ],
+  "certifications": [
+   "GDP"
+  ],
+  "warehouse_ids": [
+   "WH-02",
+   "WH-04",
+   "WH-15"
+  ]
+ },
+ {
+  "supplier_id": "SUP-033",
+  "name": "Raynaud et Fils",
+  "country": "Turquie",
+  "category": "Bâtiment",
+  "rating": 4.0,
+  "lead_time_days": 26,
+  "contacts": [
+   {
+    "name": "Alexandre-Éric Maillard",
+    "role": "Qualité",
+    "email": "yves50@meunier.fr",
+    "phone": "+33 (0)2 72 01 83 66"
+   }
+  ],
+  "certifications": [
+   "HACCP",
+   "IATF 16949",
+   "ISO 45001"
+  ],
+  "warehouse_ids": [
+   "WH-07",
+   "WH-05",
+   "WH-10",
+   "WH-13"
+  ]
+ },
+ {
+  "supplier_id": "SUP-034",
+  "name": "Leblanc",
+  "country": "Maroc",
+  "category": "Bâtiment",
+  "rating": 4.9,
+  "lead_time_days": 3,
+  "contacts": [
+   {
+    "name": "Julien Langlois",
+    "role": "Qualité",
+    "email": "philippine99@roux.com",
+    "phone": "+33 (0)2 29 47 67 97"
+   }
+  ],
+  "certifications": [
+   "ISO 45001"
+  ],
+  "warehouse_ids": [
+   "WH-02",
+   "WH-03",
+   "WH-04",
+   "WH-14"
+  ]
+ },
+ {
+  "supplier_id": "SUP-035",
+  "name": "Maillard",
+  "country": "Maroc",
+  "category": "Électronique",
+  "rating": 2.5,
+  "lead_time_days": 9,
+  "contacts": [
+   {
+    "name": "Pierre de Barre",
+    "role": "Qualité",
+    "email": "smasson@laine.org",
+    "phone": "+33 (0)3 66 69 00 34"
+   },
+   {
+    "name": "Daniel Le Charpentier",
+    "role": "Logistique",
+    "email": "georges07@roger.com",
+    "phone": "03 71 88 51 60"
+   },
+   {
+    "name": "Agnès Jacques",
+    "role": "Logistique",
+    "email": "bouvierhortense@baudry.fr",
+    "phone": "04 43 16 05 29"
+   }
+  ],
+  "certifications": [],
+  "warehouse_ids": [
+   "WH-05",
+   "WH-12"
+  ]
+ },
+ {
+  "supplier_id": "SUP-036",
+  "name": "Blot",
+  "country": "France",
+  "category": "Automobile",
+  "rating": 4.6,
+  "lead_time_days": 9,
+  "contacts": [
+   {
+    "name": "Aurore Nguyen",
+    "role": "Commercial",
+    "email": "bergerbernadette@hardy.com",
+    "phone": "04 67 53 52 18"
+   },
+   {
+    "name": "Rémy Gros",
+    "role": "Logistique",
+    "email": "philippineleveque@petitjean.com",
+    "phone": "+33 2 41 24 32 92"
+   },
+   {
+    "name": "Emmanuel Leleu",
+    "role": "Qualité",
+    "email": "wbarthelemy@bazin.fr",
+    "phone": "0285717744"
+   }
+  ],
+  "certifications": [
+   "HACCP"
+  ],
+  "warehouse_ids": [
+   "WH-09",
+   "WH-04"
+  ]
+ },
+ {
+  "supplier_id": "SUP-037",
+  "name": "Benard S.A.S.",
+  "country": "Maroc",
+  "category": "Textile",
+  "rating": 4.6,
+  "lead_time_days": 3,
+  "contacts": [
+   {
+    "name": "Honoré Pinto",
+    "role": "Commercial",
+    "email": "dmorel@renault.com",
+    "phone": "+33 (0)5 31 79 80 79"
+   }
+  ],
+  "certifications": [
+   "GDP",
+   "IATF 16949"
+  ],
+  "warehouse_ids": [
+   "WH-08",
+   "WH-02",
+   "WH-15"
+  ]
+ },
+ {
+  "supplier_id": "SUP-038",
+  "name": "Lebrun Texier S.A.R.L.",
+  "country": "France",
+  "category": "Automobile",
+  "rating": 3.5,
+  "lead_time_days": 15,
+  "contacts": [
+   {
+    "name": "Clémence de Lebreton",
+    "role": "Qualité",
+    "email": "le-goffmichele@bodin.com",
+    "phone": "+33 (0)3 83 77 88 92"
+   },
+   {
+    "name": "Michelle Carre",
+    "role": "Logistique",
+    "email": "xlejeune@potier.com",
+    "phone": "0188518644"
+   },
+   {
+    "name": "Clémence Le Roux de Guillon",
+    "role": "Logistique",
+    "email": "adeleruiz@dumont.com",
+    "phone": "0517528168"
+   }
+  ],
+  "certifications": [],
+  "warehouse_ids": [
+   "WH-01",
+   "WH-07",
+   "WH-12",
+   "WH-06"
+  ]
+ },
+ {
+  "supplier_id": "SUP-039",
+  "name": "Moreau",
+  "country": "France",
+  "category": "Alimentaire",
+  "rating": 2.7,
+  "lead_time_days": 28,
+  "contacts": [
+   {
+    "name": "Marcelle Arnaud",
+    "role": "Qualité",
+    "email": "zachariegosselin@olivier.net",
+    "phone": "+33 2 96 14 18 88"
+   },
+   {
+    "name": "Vincent Marques",
+    "role": "Commercial",
+    "email": "jeanninemallet@goncalves.com",
+    "phone": "01 73 65 37 94"
+   },
+   {
+    "name": "Hortense Joubert",
+    "role": "Qualité",
+    "email": "thierrylelievre@tessier.fr",
+    "phone": "04 34 68 86 23"
+   }
+  ],
+  "certifications": [
+   "GDP",
+   "ISO 9001"
+  ],
+  "warehouse_ids": [
+   "WH-08",
+   "WH-09"
+  ]
+ },
+ {
+  "supplier_id": "SUP-040",
+  "name": "Deschamps Roux et Fils",
+  "country": "Portugal",
+  "category": "Textile",
+  "rating": 3.0,
+  "lead_time_days": 25,
+  "contacts": [
+   {
+    "name": "Michelle Lenoir",
+    "role": "Qualité",
+    "email": "mendescamille@jacquet.com",
+    "phone": "0628261375"
+   },
+   {
+    "name": "Marc Vincent",
+    "role": "Logistique",
+    "email": "xgaudin@collin.net",
+    "phone": "+33 (0)4 72 15 22 04"
+   }
+  ],
+  "certifications": [],
+  "warehouse_ids": [
+   "WH-06",
+   "WH-07",
+   "WH-15"
+  ]
+ }
+]

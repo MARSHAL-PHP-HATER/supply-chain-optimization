@@ -1,0 +1,1202 @@
+[
+ {
+  "sku": "SKU-0001",
+  "name": "Textile Peuple 1",
+  "category": "Textile",
+  "unit_price": 83.05,
+  "weight_kg": 25.75,
+  "supplier_id": "SUP-025"
+ },
+ {
+  "sku": "SKU-0002",
+  "name": "Pharmacie Vieux 2",
+  "category": "Pharmacie",
+  "unit_price": 176.48,
+  "weight_kg": 8.72,
+  "supplier_id": "SUP-014"
+ },
+ {
+  "sku": "SKU-0003",
+  "name": "Bâtiment Corde 3",
+  "category": "Bâtiment",
+  "unit_price": 29.13,
+  "weight_kg": 2.73,
+  "supplier_id": "SUP-026"
+ },
+ {
+  "sku": "SKU-0004",
+  "name": "Textile Voir 4",
+  "category": "Textile",
+  "unit_price": 20.98,
+  "weight_kg": 23.2,
+  "supplier_id": "SUP-040"
+ },
+ {
+  "sku": "SKU-0005",
+  "name": "Bâtiment Personne 5",
+  "category": "Bâtiment",
+  "unit_price": 332.6,
+  "weight_kg": 0.13,
+  "supplier_id": "SUP-033"
+ },
+ {
+  "sku": "SKU-0006",
+  "name": "Pharmacie Parent 6",
+  "category": "Pharmacie",
+  "unit_price": 109.18,
+  "weight_kg": 5.71,
+  "supplier_id": "SUP-013"
+ },
+ {
+  "sku": "SKU-0007",
+  "name": "Bâtiment Six 7",
+  "category": "Bâtiment",
+  "unit_price": 306.23,
+  "weight_kg": 18.8,
+  "supplier_id": "SUP-019"
+ },
+ {
+  "sku": "SKU-0008",
+  "name": "Électronique Accomplir 8",
+  "category": "Électronique",
+  "unit_price": 262.34,
+  "weight_kg": 4.02,
+  "supplier_id": "SUP-012"
+ },
+ {
+  "sku": "SKU-0009",
+  "name": "Pharmacie Ça 9",
+  "category": "Pharmacie",
+  "unit_price": 221.4,
+  "weight_kg": 14.59,
+  "supplier_id": "SUP-006"
+ },
+ {
+  "sku": "SKU-0010",
+  "name": "Automobile Aller 10",
+  "category": "Automobile",
+  "unit_price": 434.03,
+  "weight_kg": 7.25,
+  "supplier_id": "SUP-004"
+ },
+ {
+  "sku": "SKU-0011",
+  "name": "Textile Exister 11",
+  "category": "Textile",
+  "unit_price": 69.69,
+  "weight_kg": 16.61,
+  "supplier_id": "SUP-002"
+ },
+ {
+  "sku": "SKU-0012",
+  "name": "Électronique Elle 12",
+  "category": "Électronique",
+  "unit_price": 893.26,
+  "weight_kg": 27.4,
+  "supplier_id": "SUP-035"
+ },
+ {
+  "sku": "SKU-0013",
+  "name": "Alimentaire Créer 13",
+  "category": "Alimentaire",
+  "unit_price": 40.62,
+  "weight_kg": 4.7,
+  "supplier_id": "SUP-016"
+ },
+ {
+  "sku": "SKU-0014",
+  "name": "Bâtiment Regarder 14",
+  "category": "Bâtiment",
+  "unit_price": 286.58,
+  "weight_kg": 12.52,
+  "supplier_id": "SUP-031"
+ },
+ {
+  "sku": "SKU-0015",
+  "name": "Pharmacie Seulement 15",
+  "category": "Pharmacie",
+  "unit_price": 68.5,
+  "weight_kg": 16.58,
+  "supplier_id": "SUP-014"
+ },
+ {
+  "sku": "SKU-0016",
+  "name": "Électronique Quart 16",
+  "category": "Électronique",
+  "unit_price": 832.03,
+  "weight_kg": 15.3,
+  "supplier_id": "SUP-011"
+ },
+ {
+  "sku": "SKU-0017",
+  "name": "Alimentaire Nord 17",
+  "category": "Alimentaire",
+  "unit_price": 20.19,
+  "weight_kg": 23.72,
+  "supplier_id": "SUP-022"
+ },
+ {
+  "sku": "SKU-0018",
+  "name": "Textile Chose 18",
+  "category": "Textile",
+  "unit_price": 112.64,
+  "weight_kg": 15.28,
+  "supplier_id": "SUP-040"
+ },
+ {
+  "sku": "SKU-0019",
+  "name": "Alimentaire Français 19",
+  "category": "Alimentaire",
+  "unit_price": 20.56,
+  "weight_kg": 9.03,
+  "supplier_id": "SUP-030"
+ },
+ {
+  "sku": "SKU-0020",
+  "name": "Électronique Escalier 20",
+  "category": "Électronique",
+  "unit_price": 418.5,
+  "weight_kg": 14.58,
+  "supplier_id": "SUP-012"
+ },
+ {
+  "sku": "SKU-0021",
+  "name": "Bâtiment Glisser 21",
+  "category": "Bâtiment",
+  "unit_price": 308.71,
+  "weight_kg": 11.38,
+  "supplier_id": "SUP-026"
+ },
+ {
+  "sku": "SKU-0022",
+  "name": "Électronique Commencer 22",
+  "category": "Électronique",
+  "unit_price": 883.27,
+  "weight_kg": 7.24,
+  "supplier_id": "SUP-035"
+ },
+ {
+  "sku": "SKU-0023",
+  "name": "Électronique Auprès 23",
+  "category": "Électronique",
+  "unit_price": 774.73,
+  "weight_kg": 12.38,
+  "supplier_id": "SUP-012"
+ },
+ {
+  "sku": "SKU-0024",
+  "name": "Automobile Espèce 24",
+  "category": "Automobile",
+  "unit_price": 341.62,
+  "weight_kg": 27.41,
+  "supplier_id": "SUP-021"
+ },
+ {
+  "sku": "SKU-0025",
+  "name": "Pharmacie Noir 25",
+  "category": "Pharmacie",
+  "unit_price": 247.22,
+  "weight_kg": 23.79,
+  "supplier_id": "SUP-024"
+ },
+ {
+  "sku": "SKU-0026",
+  "name": "Électronique Supérieur 26",
+  "category": "Électronique",
+  "unit_price": 460.94,
+  "weight_kg": 1.21,
+  "supplier_id": "SUP-012"
+ },
+ {
+  "sku": "SKU-0027",
+  "name": "Alimentaire Sommet 27",
+  "category": "Alimentaire",
+  "unit_price": 53.08,
+  "weight_kg": 13.27,
+  "supplier_id": "SUP-039"
+ },
+ {
+  "sku": "SKU-0028",
+  "name": "Pharmacie Passé 28",
+  "category": "Pharmacie",
+  "unit_price": 13.68,
+  "weight_kg": 4.41,
+  "supplier_id": "SUP-032"
+ },
+ {
+  "sku": "SKU-0029",
+  "name": "Automobile Battre 29",
+  "category": "Automobile",
+  "unit_price": 679.57,
+  "weight_kg": 2.34,
+  "supplier_id": "SUP-038"
+ },
+ {
+  "sku": "SKU-0030",
+  "name": "Textile Chose 30",
+  "category": "Textile",
+  "unit_price": 45.92,
+  "weight_kg": 20.81,
+  "supplier_id": "SUP-037"
+ },
+ {
+  "sku": "SKU-0031",
+  "name": "Alimentaire Précipiter 31",
+  "category": "Alimentaire",
+  "unit_price": 51.85,
+  "weight_kg": 25.59,
+  "supplier_id": "SUP-039"
+ },
+ {
+  "sku": "SKU-0032",
+  "name": "Pharmacie Second 32",
+  "category": "Pharmacie",
+  "unit_price": 238.99,
+  "weight_kg": 18.84,
+  "supplier_id": "SUP-032"
+ },
+ {
+  "sku": "SKU-0033",
+  "name": "Pharmacie Raison 33",
+  "category": "Pharmacie",
+  "unit_price": 219.37,
+  "weight_kg": 1.17,
+  "supplier_id": "SUP-006"
+ },
+ {
+  "sku": "SKU-0034",
+  "name": "Électronique Ailleurs 34",
+  "category": "Électronique",
+  "unit_price": 579.11,
+  "weight_kg": 27.64,
+  "supplier_id": "SUP-011"
+ },
+ {
+  "sku": "SKU-0035",
+  "name": "Automobile Sous 35",
+  "category": "Automobile",
+  "unit_price": 81.46,
+  "weight_kg": 29.35,
+  "supplier_id": "SUP-038"
+ },
+ {
+  "sku": "SKU-0036",
+  "name": "Automobile Professeur 36",
+  "category": "Automobile",
+  "unit_price": 498.65,
+  "weight_kg": 3.11,
+  "supplier_id": "SUP-004"
+ },
+ {
+  "sku": "SKU-0037",
+  "name": "Automobile Révolution 37",
+  "category": "Automobile",
+  "unit_price": 223.64,
+  "weight_kg": 0.97,
+  "supplier_id": "SUP-005"
+ },
+ {
+  "sku": "SKU-0038",
+  "name": "Alimentaire Et 38",
+  "category": "Alimentaire",
+  "unit_price": 21.14,
+  "weight_kg": 11.31,
+  "supplier_id": "SUP-010"
+ },
+ {
+  "sku": "SKU-0039",
+  "name": "Électronique Couper 39",
+  "category": "Électronique",
+  "unit_price": 492.11,
+  "weight_kg": 17.02,
+  "supplier_id": "SUP-011"
+ },
+ {
+  "sku": "SKU-0040",
+  "name": "Électronique Froid 40",
+  "category": "Électronique",
+  "unit_price": 182.31,
+  "weight_kg": 18.32,
+  "supplier_id": "SUP-035"
+ },
+ {
+  "sku": "SKU-0041",
+  "name": "Bâtiment Obliger 41",
+  "category": "Bâtiment",
+  "unit_price": 278.01,
+  "weight_kg": 14.98,
+  "supplier_id": "SUP-033"
+ },
+ {
+  "sku": "SKU-0042",
+  "name": "Électronique Abri 42",
+  "category": "Électronique",
+  "unit_price": 232.0,
+  "weight_kg": 19.17,
+  "supplier_id": "SUP-035"
+ },
+ {
+  "sku": "SKU-0043",
+  "name": "Textile Situation 43",
+  "category": "Textile",
+  "unit_price": 82.69,
+  "weight_kg": 26.98,
+  "supplier_id": "SUP-027"
+ },
+ {
+  "sku": "SKU-0044",
+  "name": "Textile Le 44",
+  "category": "Textile",
+  "unit_price": 83.89,
+  "weight_kg": 4.82,
+  "supplier_id": "SUP-027"
+ },
+ {
+  "sku": "SKU-0045",
+  "name": "Textile Essayer 45",
+  "category": "Textile",
+  "unit_price": 118.62,
+  "weight_kg": 9.04,
+  "supplier_id": "SUP-027"
+ },
+ {
+  "sku": "SKU-0046",
+  "name": "Automobile Retrouver 46",
+  "category": "Automobile",
+  "unit_price": 190.07,
+  "weight_kg": 25.37,
+  "supplier_id": "SUP-004"
+ },
+ {
+  "sku": "SKU-0047",
+  "name": "Pharmacie Nerveux 47",
+  "category": "Pharmacie",
+  "unit_price": 214.8,
+  "weight_kg": 3.29,
+  "supplier_id": "SUP-014"
+ },
+ {
+  "sku": "SKU-0048",
+  "name": "Bâtiment Dire 48",
+  "category": "Bâtiment",
+  "unit_price": 153.2,
+  "weight_kg": 8.95,
+  "supplier_id": "SUP-034"
+ },
+ {
+  "sku": "SKU-0049",
+  "name": "Textile Tout 49",
+  "category": "Textile",
+  "unit_price": 10.46,
+  "weight_kg": 24.92,
+  "supplier_id": "SUP-027"
+ },
+ {
+  "sku": "SKU-0050",
+  "name": "Textile Trait 50",
+  "category": "Textile",
+  "unit_price": 8.91,
+  "weight_kg": 25.97,
+  "supplier_id": "SUP-040"
+ },
+ {
+  "sku": "SKU-0051",
+  "name": "Automobile Cas 51",
+  "category": "Automobile",
+  "unit_price": 682.05,
+  "weight_kg": 27.33,
+  "supplier_id": "SUP-036"
+ },
+ {
+  "sku": "SKU-0052",
+  "name": "Pharmacie Puisque 52",
+  "category": "Pharmacie",
+  "unit_price": 209.88,
+  "weight_kg": 27.1,
+  "supplier_id": "SUP-032"
+ },
+ {
+  "sku": "SKU-0053",
+  "name": "Électronique Lire 53",
+  "category": "Électronique",
+  "unit_price": 558.15,
+  "weight_kg": 10.63,
+  "supplier_id": "SUP-011"
+ },
+ {
+  "sku": "SKU-0054",
+  "name": "Bâtiment Bien 54",
+  "category": "Bâtiment",
+  "unit_price": 111.49,
+  "weight_kg": 22.69,
+  "supplier_id": "SUP-034"
+ },
+ {
+  "sku": "SKU-0055",
+  "name": "Automobile Quand 55",
+  "category": "Automobile",
+  "unit_price": 590.07,
+  "weight_kg": 18.88,
+  "supplier_id": "SUP-036"
+ },
+ {
+  "sku": "SKU-0056",
+  "name": "Automobile Reconnaître 56",
+  "category": "Automobile",
+  "unit_price": 46.81,
+  "weight_kg": 23.68,
+  "supplier_id": "SUP-001"
+ },
+ {
+  "sku": "SKU-0057",
+  "name": "Bâtiment Prêt 57",
+  "category": "Bâtiment",
+  "unit_price": 155.47,
+  "weight_kg": 4.03,
+  "supplier_id": "SUP-026"
+ },
+ {
+  "sku": "SKU-0058",
+  "name": "Textile Prêt 58",
+  "category": "Textile",
+  "unit_price": 91.72,
+  "weight_kg": 5.35,
+  "supplier_id": "SUP-020"
+ },
+ {
+  "sku": "SKU-0059",
+  "name": "Bâtiment Remonter 59",
+  "category": "Bâtiment",
+  "unit_price": 352.44,
+  "weight_kg": 11.04,
+  "supplier_id": "SUP-033"
+ },
+ {
+  "sku": "SKU-0060",
+  "name": "Textile Âme 60",
+  "category": "Textile",
+  "unit_price": 101.01,
+  "weight_kg": 7.78,
+  "supplier_id": "SUP-040"
+ },
+ {
+  "sku": "SKU-0061",
+  "name": "Pharmacie Mémoire 61",
+  "category": "Pharmacie",
+  "unit_price": 242.17,
+  "weight_kg": 8.92,
+  "supplier_id": "SUP-032"
+ },
+ {
+  "sku": "SKU-0062",
+  "name": "Textile Perte 62",
+  "category": "Textile",
+  "unit_price": 98.07,
+  "weight_kg": 14.1,
+  "supplier_id": "SUP-002"
+ },
+ {
+  "sku": "SKU-0063",
+  "name": "Électronique Attendre 63",
+  "category": "Électronique",
+  "unit_price": 686.11,
+  "weight_kg": 6.85,
+  "supplier_id": "SUP-035"
+ },
+ {
+  "sku": "SKU-0064",
+  "name": "Bâtiment Succès 64",
+  "category": "Bâtiment",
+  "unit_price": 155.82,
+  "weight_kg": 23.74,
+  "supplier_id": "SUP-019"
+ },
+ {
+  "sku": "SKU-0065",
+  "name": "Textile Médecin 65",
+  "category": "Textile",
+  "unit_price": 68.1,
+  "weight_kg": 13.7,
+  "supplier_id": "SUP-037"
+ },
+ {
+  "sku": "SKU-0066",
+  "name": "Automobile Maintenant 66",
+  "category": "Automobile",
+  "unit_price": 477.19,
+  "weight_kg": 17.58,
+  "supplier_id": "SUP-038"
+ },
+ {
+  "sku": "SKU-0067",
+  "name": "Automobile Examiner 67",
+  "category": "Automobile",
+  "unit_price": 659.4,
+  "weight_kg": 3.34,
+  "supplier_id": "SUP-004"
+ },
+ {
+  "sku": "SKU-0068",
+  "name": "Pharmacie Ailleurs 68",
+  "category": "Pharmacie",
+  "unit_price": 16.01,
+  "weight_kg": 26.54,
+  "supplier_id": "SUP-017"
+ },
+ {
+  "sku": "SKU-0069",
+  "name": "Textile Lèvre 69",
+  "category": "Textile",
+  "unit_price": 110.51,
+  "weight_kg": 6.72,
+  "supplier_id": "SUP-002"
+ },
+ {
+  "sku": "SKU-0070",
+  "name": "Automobile Bien 70",
+  "category": "Automobile",
+  "unit_price": 580.22,
+  "weight_kg": 27.29,
+  "supplier_id": "SUP-005"
+ },
+ {
+  "sku": "SKU-0071",
+  "name": "Automobile Joindre 71",
+  "category": "Automobile",
+  "unit_price": 297.64,
+  "weight_kg": 4.28,
+  "supplier_id": "SUP-001"
+ },
+ {
+  "sku": "SKU-0072",
+  "name": "Textile Essuyer 72",
+  "category": "Textile",
+  "unit_price": 119.54,
+  "weight_kg": 3.57,
+  "supplier_id": "SUP-020"
+ },
+ {
+  "sku": "SKU-0073",
+  "name": "Bâtiment Tirer 73",
+  "category": "Bâtiment",
+  "unit_price": 67.23,
+  "weight_kg": 13.66,
+  "supplier_id": "SUP-034"
+ },
+ {
+  "sku": "SKU-0074",
+  "name": "Automobile Souffrir 74",
+  "category": "Automobile",
+  "unit_price": 493.61,
+  "weight_kg": 16.25,
+  "supplier_id": "SUP-029"
+ },
+ {
+  "sku": "SKU-0075",
+  "name": "Automobile Chasser 75",
+  "category": "Automobile",
+  "unit_price": 514.09,
+  "weight_kg": 26.57,
+  "supplier_id": "SUP-036"
+ },
+ {
+  "sku": "SKU-0076",
+  "name": "Alimentaire Rond 76",
+  "category": "Alimentaire",
+  "unit_price": 50.85,
+  "weight_kg": 18.51,
+  "supplier_id": "SUP-016"
+ },
+ {
+  "sku": "SKU-0077",
+  "name": "Alimentaire Inspirer 77",
+  "category": "Alimentaire",
+  "unit_price": 42.97,
+  "weight_kg": 6.6,
+  "supplier_id": "SUP-030"
+ },
+ {
+  "sku": "SKU-0078",
+  "name": "Électronique Considérer 78",
+  "category": "Électronique",
+  "unit_price": 774.24,
+  "weight_kg": 3.07,
+  "supplier_id": "SUP-012"
+ },
+ {
+  "sku": "SKU-0079",
+  "name": "Bâtiment Attention 79",
+  "category": "Bâtiment",
+  "unit_price": 362.15,
+  "weight_kg": 19.38,
+  "supplier_id": "SUP-019"
+ },
+ {
+  "sku": "SKU-0080",
+  "name": "Pharmacie Le 80",
+  "category": "Pharmacie",
+  "unit_price": 76.21,
+  "weight_kg": 29.05,
+  "supplier_id": "SUP-032"
+ },
+ {
+  "sku": "SKU-0081",
+  "name": "Pharmacie Réel 81",
+  "category": "Pharmacie",
+  "unit_price": 32.0,
+  "weight_kg": 6.44,
+  "supplier_id": "SUP-024"
+ },
+ {
+  "sku": "SKU-0082",
+  "name": "Bâtiment Inventer 82",
+  "category": "Bâtiment",
+  "unit_price": 388.87,
+  "weight_kg": 1.61,
+  "supplier_id": "SUP-026"
+ },
+ {
+  "sku": "SKU-0083",
+  "name": "Électronique Système 83",
+  "category": "Électronique",
+  "unit_price": 890.27,
+  "weight_kg": 23.63,
+  "supplier_id": "SUP-011"
+ },
+ {
+  "sku": "SKU-0084",
+  "name": "Alimentaire Dès 84",
+  "category": "Alimentaire",
+  "unit_price": 50.64,
+  "weight_kg": 16.67,
+  "supplier_id": "SUP-015"
+ },
+ {
+  "sku": "SKU-0085",
+  "name": "Électronique Vaste 85",
+  "category": "Électronique",
+  "unit_price": 315.85,
+  "weight_kg": 4.51,
+  "supplier_id": "SUP-009"
+ },
+ {
+  "sku": "SKU-0086",
+  "name": "Textile Pendre 86",
+  "category": "Textile",
+  "unit_price": 104.14,
+  "weight_kg": 4.43,
+  "supplier_id": "SUP-020"
+ },
+ {
+  "sku": "SKU-0087",
+  "name": "Bâtiment Vieux 87",
+  "category": "Bâtiment",
+  "unit_price": 111.5,
+  "weight_kg": 5.32,
+  "supplier_id": "SUP-034"
+ },
+ {
+  "sku": "SKU-0088",
+  "name": "Alimentaire Plan 88",
+  "category": "Alimentaire",
+  "unit_price": 12.25,
+  "weight_kg": 10.81,
+  "supplier_id": "SUP-015"
+ },
+ {
+  "sku": "SKU-0089",
+  "name": "Bâtiment Sourire 89",
+  "category": "Bâtiment",
+  "unit_price": 139.65,
+  "weight_kg": 5.31,
+  "supplier_id": "SUP-019"
+ },
+ {
+  "sku": "SKU-0090",
+  "name": "Électronique Devant 90",
+  "category": "Électronique",
+  "unit_price": 675.29,
+  "weight_kg": 15.83,
+  "supplier_id": "SUP-009"
+ },
+ {
+  "sku": "SKU-0091",
+  "name": "Pharmacie Contenir 91",
+  "category": "Pharmacie",
+  "unit_price": 117.59,
+  "weight_kg": 10.92,
+  "supplier_id": "SUP-017"
+ },
+ {
+  "sku": "SKU-0092",
+  "name": "Alimentaire Beau 92",
+  "category": "Alimentaire",
+  "unit_price": 29.86,
+  "weight_kg": 6.72,
+  "supplier_id": "SUP-003"
+ },
+ {
+  "sku": "SKU-0093",
+  "name": "Automobile Passer 93",
+  "category": "Automobile",
+  "unit_price": 552.59,
+  "weight_kg": 26.02,
+  "supplier_id": "SUP-029"
+ },
+ {
+  "sku": "SKU-0094",
+  "name": "Textile Arrière 94",
+  "category": "Textile",
+  "unit_price": 59.3,
+  "weight_kg": 28.92,
+  "supplier_id": "SUP-002"
+ },
+ {
+  "sku": "SKU-0095",
+  "name": "Pharmacie Fumée 95",
+  "category": "Pharmacie",
+  "unit_price": 213.35,
+  "weight_kg": 12.85,
+  "supplier_id": "SUP-006"
+ },
+ {
+  "sku": "SKU-0096",
+  "name": "Pharmacie Dresser 96",
+  "category": "Pharmacie",
+  "unit_price": 180.98,
+  "weight_kg": 13.36,
+  "supplier_id": "SUP-006"
+ },
+ {
+  "sku": "SKU-0097",
+  "name": "Textile Attendre 97",
+  "category": "Textile",
+  "unit_price": 76.13,
+  "weight_kg": 2.06,
+  "supplier_id": "SUP-025"
+ },
+ {
+  "sku": "SKU-0098",
+  "name": "Bâtiment Douter 98",
+  "category": "Bâtiment",
+  "unit_price": 258.73,
+  "weight_kg": 16.5,
+  "supplier_id": "SUP-026"
+ },
+ {
+  "sku": "SKU-0099",
+  "name": "Pharmacie Assurer 99",
+  "category": "Pharmacie",
+  "unit_price": 248.71,
+  "weight_kg": 15.96,
+  "supplier_id": "SUP-014"
+ },
+ {
+  "sku": "SKU-0100",
+  "name": "Bâtiment Hésiter 100",
+  "category": "Bâtiment",
+  "unit_price": 248.09,
+  "weight_kg": 3.07,
+  "supplier_id": "SUP-034"
+ },
+ {
+  "sku": "SKU-0101",
+  "name": "Alimentaire Habiter 101",
+  "category": "Alimentaire",
+  "unit_price": 51.9,
+  "weight_kg": 19.56,
+  "supplier_id": "SUP-039"
+ },
+ {
+  "sku": "SKU-0102",
+  "name": "Automobile Professeur 102",
+  "category": "Automobile",
+  "unit_price": 608.53,
+  "weight_kg": 12.96,
+  "supplier_id": "SUP-004"
+ },
+ {
+  "sku": "SKU-0103",
+  "name": "Pharmacie Million 103",
+  "category": "Pharmacie",
+  "unit_price": 91.34,
+  "weight_kg": 13.66,
+  "supplier_id": "SUP-014"
+ },
+ {
+  "sku": "SKU-0104",
+  "name": "Automobile Réclamer 104",
+  "category": "Automobile",
+  "unit_price": 84.66,
+  "weight_kg": 12.86,
+  "supplier_id": "SUP-036"
+ },
+ {
+  "sku": "SKU-0105",
+  "name": "Textile Phrase 105",
+  "category": "Textile",
+  "unit_price": 49.92,
+  "weight_kg": 4.66,
+  "supplier_id": "SUP-027"
+ },
+ {
+  "sku": "SKU-0106",
+  "name": "Alimentaire Éviter 106",
+  "category": "Alimentaire",
+  "unit_price": 10.02,
+  "weight_kg": 2.65,
+  "supplier_id": "SUP-022"
+ },
+ {
+  "sku": "SKU-0107",
+  "name": "Alimentaire Arrêter 107",
+  "category": "Alimentaire",
+  "unit_price": 45.95,
+  "weight_kg": 11.24,
+  "supplier_id": "SUP-010"
+ },
+ {
+  "sku": "SKU-0108",
+  "name": "Bâtiment Tantôt 108",
+  "category": "Bâtiment",
+  "unit_price": 38.09,
+  "weight_kg": 28.7,
+  "supplier_id": "SUP-033"
+ },
+ {
+  "sku": "SKU-0109",
+  "name": "Textile Distance 109",
+  "category": "Textile",
+  "unit_price": 83.04,
+  "weight_kg": 12.38,
+  "supplier_id": "SUP-040"
+ },
+ {
+  "sku": "SKU-0110",
+  "name": "Automobile Fou 110",
+  "category": "Automobile",
+  "unit_price": 659.97,
+  "weight_kg": 12.75,
+  "supplier_id": "SUP-036"
+ },
+ {
+  "sku": "SKU-0111",
+  "name": "Alimentaire Lèvre 111",
+  "category": "Alimentaire",
+  "unit_price": 58.26,
+  "weight_kg": 18.05,
+  "supplier_id": "SUP-018"
+ },
+ {
+  "sku": "SKU-0112",
+  "name": "Alimentaire Auprès 112",
+  "category": "Alimentaire",
+  "unit_price": 36.79,
+  "weight_kg": 6.46,
+  "supplier_id": "SUP-030"
+ },
+ {
+  "sku": "SKU-0113",
+  "name": "Électronique Terrible 113",
+  "category": "Électronique",
+  "unit_price": 767.13,
+  "weight_kg": 10.57,
+  "supplier_id": "SUP-012"
+ },
+ {
+  "sku": "SKU-0114",
+  "name": "Alimentaire Inquiétude 114",
+  "category": "Alimentaire",
+  "unit_price": 46.94,
+  "weight_kg": 17.27,
+  "supplier_id": "SUP-022"
+ },
+ {
+  "sku": "SKU-0115",
+  "name": "Bâtiment Fil 115",
+  "category": "Bâtiment",
+  "unit_price": 390.2,
+  "weight_kg": 24.57,
+  "supplier_id": "SUP-033"
+ },
+ {
+  "sku": "SKU-0116",
+  "name": "Automobile Compagnon 116",
+  "category": "Automobile",
+  "unit_price": 457.04,
+  "weight_kg": 0.88,
+  "supplier_id": "SUP-036"
+ },
+ {
+  "sku": "SKU-0117",
+  "name": "Automobile Lui 117",
+  "category": "Automobile",
+  "unit_price": 201.86,
+  "weight_kg": 5.49,
+  "supplier_id": "SUP-036"
+ },
+ {
+  "sku": "SKU-0118",
+  "name": "Textile Or 118",
+  "category": "Textile",
+  "unit_price": 111.21,
+  "weight_kg": 10.6,
+  "supplier_id": "SUP-020"
+ },
+ {
+  "sku": "SKU-0119",
+  "name": "Électronique Minute 119",
+  "category": "Électronique",
+  "unit_price": 522.7,
+  "weight_kg": 12.08,
+  "supplier_id": "SUP-011"
+ },
+ {
+  "sku": "SKU-0120",
+  "name": "Automobile Où 120",
+  "category": "Automobile",
+  "unit_price": 450.56,
+  "weight_kg": 1.02,
+  "supplier_id": "SUP-036"
+ },
+ {
+  "sku": "SKU-0121",
+  "name": "Bâtiment Me 121",
+  "category": "Bâtiment",
+  "unit_price": 97.83,
+  "weight_kg": 12.65,
+  "supplier_id": "SUP-026"
+ },
+ {
+  "sku": "SKU-0122",
+  "name": "Électronique Inviter 122",
+  "category": "Électronique",
+  "unit_price": 351.95,
+  "weight_kg": 21.68,
+  "supplier_id": "SUP-009"
+ },
+ {
+  "sku": "SKU-0123",
+  "name": "Alimentaire Dimanche 123",
+  "category": "Alimentaire",
+  "unit_price": 13.56,
+  "weight_kg": 22.66,
+  "supplier_id": "SUP-003"
+ },
+ {
+  "sku": "SKU-0124",
+  "name": "Automobile Pourtant 124",
+  "category": "Automobile",
+  "unit_price": 75.48,
+  "weight_kg": 13.35,
+  "supplier_id": "SUP-021"
+ },
+ {
+  "sku": "SKU-0125",
+  "name": "Pharmacie Vêtir 125",
+  "category": "Pharmacie",
+  "unit_price": 155.7,
+  "weight_kg": 12.48,
+  "supplier_id": "SUP-008"
+ },
+ {
+  "sku": "SKU-0126",
+  "name": "Bâtiment Poussière 126",
+  "category": "Bâtiment",
+  "unit_price": 58.82,
+  "weight_kg": 12.95,
+  "supplier_id": "SUP-026"
+ },
+ {
+  "sku": "SKU-0127",
+  "name": "Automobile Lueur 127",
+  "category": "Automobile",
+  "unit_price": 481.37,
+  "weight_kg": 14.65,
+  "supplier_id": "SUP-036"
+ },
+ {
+  "sku": "SKU-0128",
+  "name": "Textile Propos 128",
+  "category": "Textile",
+  "unit_price": 13.09,
+  "weight_kg": 11.92,
+  "supplier_id": "SUP-028"
+ },
+ {
+  "sku": "SKU-0129",
+  "name": "Alimentaire Faveur 129",
+  "category": "Alimentaire",
+  "unit_price": 5.42,
+  "weight_kg": 9.11,
+  "supplier_id": "SUP-015"
+ },
+ {
+  "sku": "SKU-0130",
+  "name": "Électronique Campagne 130",
+  "category": "Électronique",
+  "unit_price": 694.82,
+  "weight_kg": 8.75,
+  "supplier_id": "SUP-009"
+ },
+ {
+  "sku": "SKU-0131",
+  "name": "Alimentaire Nourrir 131",
+  "category": "Alimentaire",
+  "unit_price": 32.36,
+  "weight_kg": 12.98,
+  "supplier_id": "SUP-010"
+ },
+ {
+  "sku": "SKU-0132",
+  "name": "Pharmacie But 132",
+  "category": "Pharmacie",
+  "unit_price": 137.82,
+  "weight_kg": 6.98,
+  "supplier_id": "SUP-017"
+ },
+ {
+  "sku": "SKU-0133",
+  "name": "Automobile Obtenir 133",
+  "category": "Automobile",
+  "unit_price": 568.22,
+  "weight_kg": 2.26,
+  "supplier_id": "SUP-038"
+ },
+ {
+  "sku": "SKU-0134",
+  "name": "Automobile Sembler 134",
+  "category": "Automobile",
+  "unit_price": 48.77,
+  "weight_kg": 0.66,
+  "supplier_id": "SUP-001"
+ },
+ {
+  "sku": "SKU-0135",
+  "name": "Textile Détail 135",
+  "category": "Textile",
+  "unit_price": 72.49,
+  "weight_kg": 17.24,
+  "supplier_id": "SUP-037"
+ },
+ {
+  "sku": "SKU-0136",
+  "name": "Automobile Réduire 136",
+  "category": "Automobile",
+  "unit_price": 304.03,
+  "weight_kg": 3.54,
+  "supplier_id": "SUP-001"
+ },
+ {
+  "sku": "SKU-0137",
+  "name": "Textile Fumer 137",
+  "category": "Textile",
+  "unit_price": 27.25,
+  "weight_kg": 28.43,
+  "supplier_id": "SUP-027"
+ },
+ {
+  "sku": "SKU-0138",
+  "name": "Automobile Hôtel 138",
+  "category": "Automobile",
+  "unit_price": 645.44,
+  "weight_kg": 2.74,
+  "supplier_id": "SUP-038"
+ },
+ {
+  "sku": "SKU-0139",
+  "name": "Alimentaire Charger 139",
+  "category": "Alimentaire",
+  "unit_price": 18.38,
+  "weight_kg": 17.71,
+  "supplier_id": "SUP-039"
+ },
+ {
+  "sku": "SKU-0140",
+  "name": "Alimentaire Cabinet 140",
+  "category": "Alimentaire",
+  "unit_price": 26.77,
+  "weight_kg": 9.38,
+  "supplier_id": "SUP-018"
+ },
+ {
+  "sku": "SKU-0141",
+  "name": "Électronique Important 141",
+  "category": "Électronique",
+  "unit_price": 319.77,
+  "weight_kg": 5.13,
+  "supplier_id": "SUP-009"
+ },
+ {
+  "sku": "SKU-0142",
+  "name": "Bâtiment Ton 142",
+  "category": "Bâtiment",
+  "unit_price": 211.33,
+  "weight_kg": 27.19,
+  "supplier_id": "SUP-026"
+ },
+ {
+  "sku": "SKU-0143",
+  "name": "Textile Garde 143",
+  "category": "Textile",
+  "unit_price": 89.47,
+  "weight_kg": 24.59,
+  "supplier_id": "SUP-040"
+ },
+ {
+  "sku": "SKU-0144",
+  "name": "Électronique Grave 144",
+  "category": "Électronique",
+  "unit_price": 235.55,
+  "weight_kg": 4.48,
+  "supplier_id": "SUP-011"
+ },
+ {
+  "sku": "SKU-0145",
+  "name": "Électronique Par 145",
+  "category": "Électronique",
+  "unit_price": 554.09,
+  "weight_kg": 22.83,
+  "supplier_id": "SUP-009"
+ },
+ {
+  "sku": "SKU-0146",
+  "name": "Électronique Sens 146",
+  "category": "Électronique",
+  "unit_price": 857.62,
+  "weight_kg": 18.88,
+  "supplier_id": "SUP-035"
+ },
+ {
+  "sku": "SKU-0147",
+  "name": "Bâtiment Nouveau 147",
+  "category": "Bâtiment",
+  "unit_price": 307.55,
+  "weight_kg": 13.52,
+  "supplier_id": "SUP-033"
+ },
+ {
+  "sku": "SKU-0148",
+  "name": "Automobile Déjà 148",
+  "category": "Automobile",
+  "unit_price": 452.0,
+  "weight_kg": 18.77,
+  "supplier_id": "SUP-038"
+ },
+ {
+  "sku": "SKU-0149",
+  "name": "Automobile Vers 149",
+  "category": "Automobile",
+  "unit_price": 234.97,
+  "weight_kg": 13.25,
+  "supplier_id": "SUP-021"
+ },
+ {
+  "sku": "SKU-0150",
+  "name": "Pharmacie Palais 150",
+  "category": "Pharmacie",
+  "unit_price": 161.53,
+  "weight_kg": 23.91,
+  "supplier_id": "SUP-017"
+ }
+]

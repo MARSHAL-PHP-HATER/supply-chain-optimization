@@ -1,0 +1,5402 @@
+[
+ {
+  "customer_id": "CUS-0001",
+  "name": "Cohen",
+  "segment": "industry",
+  "email": "petitjeanadrienne@paris.com",
+  "city": "Errachidia",
+  "region": "Drâa-Tafilalet",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -4.3881,
+    31.8957
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-13",
+  "created_at": "2023-08-31T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0002",
+  "name": "Leconte et Fils",
+  "segment": "retail",
+  "email": "gmarchal@martinez.fr",
+  "city": "Dakhla",
+  "region": "Dakhla-Oued Ed-Dahab",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -15.8683,
+    23.7415
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-15",
+  "created_at": "2025-01-29T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0003",
+  "name": "Marchand SA",
+  "segment": "industry",
+  "email": "reneeimbert@etienne.fr",
+  "city": "Tanger Med",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.4576,
+    35.9471
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-02",
+  "created_at": "2025-04-14T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0004",
+  "name": "Texier S.A.",
+  "segment": "wholesale",
+  "email": "xlemaitre@ledoux.com",
+  "city": "Dakhla",
+  "region": "Dakhla-Oued Ed-Dahab",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -15.9134,
+    23.6069
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-15",
+  "created_at": "2024-05-03T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0005",
+  "name": "Laporte Poulain S.A.R.L.",
+  "segment": "retail",
+  "email": "manon43@michel.com",
+  "city": "Tiznit",
+  "region": "Souss-Massa",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.7326,
+    29.755
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-06",
+  "created_at": "2023-03-20T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0006",
+  "name": "Paul",
+  "segment": "retail",
+  "email": "hguilbert@becker.org",
+  "city": "Agadir",
+  "region": "Souss-Massa",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.5283,
+    30.4984
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-06",
+  "created_at": "2025-05-11T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0007",
+  "name": "Benoit",
+  "segment": "industry",
+  "email": "marine73@dufour.fr",
+  "city": "Marrakech",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.9316,
+    31.6755
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-05",
+  "created_at": "2023-07-29T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0008",
+  "name": "Delannoy Hebert SA",
+  "segment": "retail",
+  "email": "margot51@ribeiro.com",
+  "city": "Essaouira",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.8274,
+    31.5638
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-12",
+  "created_at": "2023-10-15T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0009",
+  "name": "Étienne Grégoire S.A.",
+  "segment": "wholesale",
+  "email": "bourgeoissophie@gomez.fr",
+  "city": "Al Hoceïma",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -4.0103,
+    35.2808
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-14",
+  "created_at": "2023-07-13T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0010",
+  "name": "Bigot",
+  "segment": "retail",
+  "email": "juliettefernandez@ruiz.fr",
+  "city": "Settat",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.6198,
+    32.9268
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-01",
+  "created_at": "2024-10-17T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0011",
+  "name": "Lecoq",
+  "segment": "industry",
+  "email": "ebruneau@prevost.fr",
+  "city": "Casablanca",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.5204,
+    33.6025
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-01",
+  "created_at": "2023-12-15T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0012",
+  "name": "Bazin",
+  "segment": "industry",
+  "email": "gilbert89@lecoq.com",
+  "city": "Meknès",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.6142,
+    33.8792
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-09",
+  "created_at": "2024-02-15T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0013",
+  "name": "Paul S.A.",
+  "segment": "retail",
+  "email": "jacques25@perrot.com",
+  "city": "Tiznit",
+  "region": "Souss-Massa",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.6777,
+    29.6081
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-06",
+  "created_at": "2025-05-09T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0014",
+  "name": "Pierre",
+  "segment": "industry",
+  "email": "gilbert49@gaudin.com",
+  "city": "Dakhla",
+  "region": "Dakhla-Oued Ed-Dahab",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -15.9263,
+    23.6268
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-15",
+  "created_at": "2024-08-29T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0015",
+  "name": "Picard Delmas S.A.S.",
+  "segment": "retail",
+  "email": "zoe90@faure.org",
+  "city": "Al Hoceïma",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -3.8637,
+    35.3336
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-14",
+  "created_at": "2026-04-04T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0016",
+  "name": "Gosselin Masse S.A.R.L.",
+  "segment": "industry",
+  "email": "mahelorraine@clerc.org",
+  "city": "Mohammedia",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.4273,
+    33.757
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-01",
+  "created_at": "2024-09-21T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0017",
+  "name": "Moulin",
+  "segment": "retail",
+  "email": "dleger@lagarde.com",
+  "city": "Berkane",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.2893,
+    34.8931
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-07",
+  "created_at": "2024-09-22T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0018",
+  "name": "Legros",
+  "segment": "wholesale",
+  "email": "nbarthelemy@seguin.com",
+  "city": "Laâyoune",
+  "region": "Laâyoune-Sakia El Hamra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -13.2294,
+    27.1533
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-15",
+  "created_at": "2024-02-18T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0019",
+  "name": "Wagner",
+  "segment": "retail",
+  "email": "nath56@samson.com",
+  "city": "Casablanca",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.6622,
+    33.5704
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-01",
+  "created_at": "2026-05-28T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0020",
+  "name": "Guillot",
+  "segment": "wholesale",
+  "email": "rriviere@hoarau.com",
+  "city": "Mohammedia",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.4426,
+    33.6323
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-01",
+  "created_at": "2023-02-17T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0021",
+  "name": "Girard SARL",
+  "segment": "retail",
+  "email": "achauvet@leroux.fr",
+  "city": "Laâyoune",
+  "region": "Laâyoune-Sakia El Hamra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -13.234,
+    27.1329
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-15",
+  "created_at": "2023-01-19T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0022",
+  "name": "Ledoux Leroux S.A.R.L.",
+  "segment": "industry",
+  "email": "tdidier@simon.com",
+  "city": "Al Hoceïma",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -3.9218,
+    35.2458
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-14",
+  "created_at": "2026-09-17T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0023",
+  "name": "Bodin",
+  "segment": "retail",
+  "email": "nguillot@rousseau.com",
+  "city": "Tanger Med",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.4853,
+    35.7986
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-10",
+  "created_at": "2023-04-22T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0024",
+  "name": "Costa",
+  "segment": "retail",
+  "email": "irenault@nicolas.com",
+  "city": "Rabat",
+  "region": "Rabat-Salé-Kénitra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.9106,
+    34.0982
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-03",
+  "created_at": "2025-10-29T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0025",
+  "name": "Petitjean",
+  "segment": "retail",
+  "email": "paulette65@marechal.net",
+  "city": "Essaouira",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.7573,
+    31.5299
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-12",
+  "created_at": "2026-05-10T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0026",
+  "name": "Lenoir",
+  "segment": "wholesale",
+  "email": "david68@salmon.org",
+  "city": "Nador",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.8314,
+    35.1598
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-14",
+  "created_at": "2025-08-09T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0027",
+  "name": "Rodriguez SA",
+  "segment": "retail",
+  "email": "ybesson@pascal.fr",
+  "city": "Khouribga",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.8511,
+    32.9102
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-13",
+  "created_at": "2025-11-23T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0028",
+  "name": "Philippe Marion S.A.S.",
+  "segment": "retail",
+  "email": "ccharrier@morel.fr",
+  "city": "Guercif",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -3.3407,
+    34.3145
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-14",
+  "created_at": "2024-09-18T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0029",
+  "name": "Paul",
+  "segment": "industry",
+  "email": "mgerard@millet.com",
+  "city": "Berkane",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.4167,
+    34.8464
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-07",
+  "created_at": "2025-12-30T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0030",
+  "name": "Chauvet",
+  "segment": "industry",
+  "email": "jeanne58@neveu.org",
+  "city": "Oujda",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -1.8297,
+    34.6155
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-07",
+  "created_at": "2023-11-09T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0031",
+  "name": "Durand",
+  "segment": "industry",
+  "email": "vincent16@pages.com",
+  "city": "Kénitra",
+  "region": "Rabat-Salé-Kénitra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.5481,
+    34.1786
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-08",
+  "created_at": "2023-01-12T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0032",
+  "name": "Aubry",
+  "segment": "retail",
+  "email": "michelleroux@picard.fr",
+  "city": "Ouarzazate",
+  "region": "Drâa-Tafilalet",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.9159,
+    30.9244
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-05",
+  "created_at": "2025-07-20T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0033",
+  "name": "Bazin Berger SA",
+  "segment": "industry",
+  "email": "aubertalfred@bouvier.fr",
+  "city": "Al Hoceïma",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -3.9638,
+    35.3079
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-14",
+  "created_at": "2024-06-13T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0034",
+  "name": "Pasquier Blot S.A.",
+  "segment": "retail",
+  "email": "xcharrier@guyon.com",
+  "city": "Meknès",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.4968,
+    33.8409
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-09",
+  "created_at": "2023-06-25T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0035",
+  "name": "Paul Guillaume S.A.S.",
+  "segment": "industry",
+  "email": "margaud78@bouvier.com",
+  "city": "Khouribga",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.0089,
+    32.8416
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-13",
+  "created_at": "2023-08-06T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0036",
+  "name": "Rossi",
+  "segment": "retail",
+  "email": "emilie54@olivier.net",
+  "city": "Kénitra",
+  "region": "Rabat-Salé-Kénitra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.605,
+    34.264
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-08",
+  "created_at": "2024-07-17T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0037",
+  "name": "Pascal",
+  "segment": "industry",
+  "email": "maurice44@blot.fr",
+  "city": "Dakhla",
+  "region": "Dakhla-Oued Ed-Dahab",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -15.9748,
+    23.6013
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-15",
+  "created_at": "2025-05-15T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0038",
+  "name": "Lévêque",
+  "segment": "industry",
+  "email": "sebastien19@delaunay.fr",
+  "city": "Ouarzazate",
+  "region": "Drâa-Tafilalet",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.8676,
+    30.9329
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-05",
+  "created_at": "2025-09-10T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0039",
+  "name": "Charpentier Dupont SARL",
+  "segment": "retail",
+  "email": "perrotcapucine@letellier.fr",
+  "city": "Khouribga",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.8985,
+    32.9004
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-13",
+  "created_at": "2023-09-13T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0040",
+  "name": "Renaud Tanguy SARL",
+  "segment": "wholesale",
+  "email": "guillaume19@berger.net",
+  "city": "Al Hoceïma",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -3.9787,
+    35.2008
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-14",
+  "created_at": "2026-01-23T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0041",
+  "name": "Roux Roussel S.A.R.L.",
+  "segment": "industry",
+  "email": "michelle71@thomas.fr",
+  "city": "Kénitra",
+  "region": "Rabat-Salé-Kénitra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.5907,
+    34.3096
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-08",
+  "created_at": "2026-04-10T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0042",
+  "name": "Martel",
+  "segment": "industry",
+  "email": "olivieherve@renault.com",
+  "city": "Nador",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.8728,
+    35.1717
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-14",
+  "created_at": "2025-12-07T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0043",
+  "name": "Gilles S.A.S.",
+  "segment": "retail",
+  "email": "elisabethrousset@roger.com",
+  "city": "Berkane",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.4189,
+    35.0129
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-14",
+  "created_at": "2024-03-11T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0044",
+  "name": "Chauvin S.A.R.L.",
+  "segment": "wholesale",
+  "email": "oceanecharpentier@petit.com",
+  "city": "Ouarzazate",
+  "region": "Drâa-Tafilalet",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.9374,
+    30.8376
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-05",
+  "created_at": "2023-06-03T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0045",
+  "name": "Jacquet",
+  "segment": "wholesale",
+  "email": "iclerc@lucas.fr",
+  "city": "Rabat",
+  "region": "Rabat-Salé-Kénitra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.7539,
+    34.0649
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-03",
+  "created_at": "2022-11-05T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0046",
+  "name": "Olivier",
+  "segment": "industry",
+  "email": "remyisaac@jourdan.org",
+  "city": "Fès",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -4.936,
+    34.1191
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-04",
+  "created_at": "2024-05-16T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0047",
+  "name": "Garcia Gallet SARL",
+  "segment": "industry",
+  "email": "helene32@launay.fr",
+  "city": "Casablanca",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.5586,
+    33.5103
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-01",
+  "created_at": "2025-09-29T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0048",
+  "name": "Maréchal et Fils",
+  "segment": "industry",
+  "email": "gonzalezguillaume@breton.net",
+  "city": "Rabat",
+  "region": "Rabat-Salé-Kénitra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.8379,
+    34.0768
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-03",
+  "created_at": "2023-05-22T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0049",
+  "name": "Bertin S.A.R.L.",
+  "segment": "industry",
+  "email": "carolinechretien@boulanger.org",
+  "city": "El Jadida",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -8.5381,
+    33.2948
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-11",
+  "created_at": "2025-12-14T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0050",
+  "name": "Bertin et Fils",
+  "segment": "wholesale",
+  "email": "marine30@turpin.com",
+  "city": "Agadir",
+  "region": "Souss-Massa",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.5441,
+    30.5294
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-06",
+  "created_at": "2024-07-24T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0051",
+  "name": "Torres",
+  "segment": "retail",
+  "email": "marie14@bonneau.net",
+  "city": "Béni Mellal",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.3126,
+    32.3435
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-13",
+  "created_at": "2023-10-03T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0052",
+  "name": "Lucas Martel S.A.",
+  "segment": "industry",
+  "email": "mletellier@legros.fr",
+  "city": "Settat",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.6082,
+    33.0452
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-01",
+  "created_at": "2024-11-20T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0053",
+  "name": "Ledoux Hoarau et Fils",
+  "segment": "wholesale",
+  "email": "lainecaroline@garnier.com",
+  "city": "Mohammedia",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.2874,
+    33.6353
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-01",
+  "created_at": "2023-08-12T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0054",
+  "name": "Lévy S.A.S.",
+  "segment": "retail",
+  "email": "henrietteregnier@gaillard.fr",
+  "city": "Casablanca",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.6086,
+    33.5222
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-01",
+  "created_at": "2024-01-06T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0055",
+  "name": "Bazin S.A.",
+  "segment": "industry",
+  "email": "grobin@lefevre.fr",
+  "city": "Settat",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.6966,
+    32.968
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-01",
+  "created_at": "2023-10-27T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0056",
+  "name": "Blanchet Legros S.A.R.L.",
+  "segment": "industry",
+  "email": "vaillantcelina@ramos.com",
+  "city": "Nouaceur",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.4968,
+    33.4088
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-01",
+  "created_at": "2025-06-21T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0057",
+  "name": "Adam",
+  "segment": "wholesale",
+  "email": "valletmartin@lambert.fr",
+  "city": "Guercif",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -3.3682,
+    34.3222
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-14",
+  "created_at": "2024-02-18T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0058",
+  "name": "Allard SA",
+  "segment": "retail",
+  "email": "georgesarthur@lejeune.com",
+  "city": "Kénitra",
+  "region": "Rabat-Salé-Kénitra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.6035,
+    34.2116
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-08",
+  "created_at": "2025-01-24T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0059",
+  "name": "Gosselin Clerc et Fils",
+  "segment": "retail",
+  "email": "ybesson@hoareau.fr",
+  "city": "Khouribga",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.9067,
+    32.9811
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-13",
+  "created_at": "2025-06-11T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0060",
+  "name": "Normand et Fils",
+  "segment": "wholesale",
+  "email": "marcelleleveque@colin.fr",
+  "city": "Settat",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.5853,
+    32.9186
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-01",
+  "created_at": "2023-09-23T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0061",
+  "name": "Petitjean Hubert SA",
+  "segment": "industry",
+  "email": "legercelina@rossi.fr",
+  "city": "Safi",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.2693,
+    32.2953
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-12",
+  "created_at": "2025-10-23T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0062",
+  "name": "Hoarau Jacques SARL",
+  "segment": "industry",
+  "email": "robertroche@david.fr",
+  "city": "Béni Mellal",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.4201,
+    32.3398
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-13",
+  "created_at": "2025-05-07T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0063",
+  "name": "Guillot S.A.",
+  "segment": "industry",
+  "email": "rousseljeannine@cohen.com",
+  "city": "Nador",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.863,
+    35.1158
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-14",
+  "created_at": "2025-12-17T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0064",
+  "name": "Traore Bertrand S.A.R.L.",
+  "segment": "industry",
+  "email": "irey@faivre.com",
+  "city": "Oujda",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -1.9943,
+    34.604
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-07",
+  "created_at": "2023-05-24T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0065",
+  "name": "Rey",
+  "segment": "retail",
+  "email": "hortense95@hernandez.net",
+  "city": "Casablanca",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.5817,
+    33.6228
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-01",
+  "created_at": "2024-10-02T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0066",
+  "name": "Ribeiro",
+  "segment": "industry",
+  "email": "charles89@toussaint.fr",
+  "city": "Taza",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -3.9129,
+    34.2085
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-04",
+  "created_at": "2024-01-31T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0067",
+  "name": "Barre et Fils",
+  "segment": "wholesale",
+  "email": "uhardy@lejeune.com",
+  "city": "Safi",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.1568,
+    32.3969
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-12",
+  "created_at": "2025-08-04T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0068",
+  "name": "Mallet",
+  "segment": "wholesale",
+  "email": "olivietanguy@guillot.net",
+  "city": "Meknès",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.4901,
+    33.8008
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-09",
+  "created_at": "2024-01-07T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0069",
+  "name": "Neveu",
+  "segment": "retail",
+  "email": "susanbarthelemy@guilbert.fr",
+  "city": "Tiznit",
+  "region": "Souss-Massa",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.6927,
+    29.6787
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-06",
+  "created_at": "2026-02-28T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0070",
+  "name": "Chevallier Berger SARL",
+  "segment": "industry",
+  "email": "vincentjourdan@lebreton.com",
+  "city": "Larache",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.2483,
+    35.1531
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-02",
+  "created_at": "2024-09-15T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0071",
+  "name": "Roux Royer S.A.R.L.",
+  "segment": "wholesale",
+  "email": "legrandlaurent@voisin.org",
+  "city": "Oujda",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -1.8874,
+    34.6451
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-07",
+  "created_at": "2023-10-05T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0072",
+  "name": "Lecomte S.A.",
+  "segment": "industry",
+  "email": "letellierolivie@berger.net",
+  "city": "Nouaceur",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.5957,
+    33.3174
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-01",
+  "created_at": "2024-10-13T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0073",
+  "name": "Dupuis",
+  "segment": "industry",
+  "email": "philippine46@joubert.fr",
+  "city": "Safi",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.2979,
+    32.2998
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-12",
+  "created_at": "2024-10-15T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0074",
+  "name": "Bertin",
+  "segment": "retail",
+  "email": "denise77@mace.fr",
+  "city": "Essaouira",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.834,
+    31.4659
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-12",
+  "created_at": "2026-04-11T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0075",
+  "name": "Lemaître Bouvier S.A.R.L.",
+  "segment": "wholesale",
+  "email": "thibaultmatthieu@durand.fr",
+  "city": "Mohammedia",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.3689,
+    33.7508
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-01",
+  "created_at": "2026-01-07T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0076",
+  "name": "Brunet",
+  "segment": "wholesale",
+  "email": "vincentrolland@colas.net",
+  "city": "Tétouan",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.4681,
+    35.5746
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-10",
+  "created_at": "2026-01-30T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0077",
+  "name": "Dias",
+  "segment": "industry",
+  "email": "pierre77@roy.fr",
+  "city": "Taza",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -4.05,
+    34.2671
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-04",
+  "created_at": "2024-08-08T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0078",
+  "name": "Joly Fouquet S.A.S.",
+  "segment": "wholesale",
+  "email": "igonzalez@hardy.com",
+  "city": "Oujda",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -1.998,
+    34.7181
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-07",
+  "created_at": "2023-04-22T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0079",
+  "name": "Salmon SA",
+  "segment": "wholesale",
+  "email": "odos-santos@mercier.com",
+  "city": "Oujda",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -1.9431,
+    34.67
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-07",
+  "created_at": "2023-09-11T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0080",
+  "name": "Bodin Pineau SARL",
+  "segment": "wholesale",
+  "email": "mauricelucie@delmas.fr",
+  "city": "Nouaceur",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.6076,
+    33.3388
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-01",
+  "created_at": "2023-08-08T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0081",
+  "name": "Robert S.A.S.",
+  "segment": "wholesale",
+  "email": "brichard@regnier.org",
+  "city": "Safi",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.2831,
+    32.3959
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-12",
+  "created_at": "2024-04-30T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0082",
+  "name": "Gaudin et Fils",
+  "segment": "industry",
+  "email": "gcolin@hardy.net",
+  "city": "Agadir",
+  "region": "Souss-Massa",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.6427,
+    30.4062
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-06",
+  "created_at": "2025-11-23T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0083",
+  "name": "Legendre Laine SARL",
+  "segment": "wholesale",
+  "email": "rene61@lebon.fr",
+  "city": "Guercif",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -3.3375,
+    34.2144
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-14",
+  "created_at": "2026-05-23T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0084",
+  "name": "Grenier Jean SARL",
+  "segment": "industry",
+  "email": "guibertmanon@morin.fr",
+  "city": "El Jadida",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -8.5473,
+    33.2287
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-11",
+  "created_at": "2022-11-08T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0085",
+  "name": "Courtois",
+  "segment": "wholesale",
+  "email": "olefevre@boutin.com",
+  "city": "Mohammedia",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.4009,
+    33.7111
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-01",
+  "created_at": "2023-07-18T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0086",
+  "name": "Gay",
+  "segment": "retail",
+  "email": "genevieve18@rolland.fr",
+  "city": "Errachidia",
+  "region": "Drâa-Tafilalet",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -4.4832,
+    31.9128
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-13",
+  "created_at": "2025-07-09T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0087",
+  "name": "Lambert",
+  "segment": "retail",
+  "email": "pottierroger@colin.com",
+  "city": "Nouaceur",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.5499,
+    33.4581
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-01",
+  "created_at": "2025-11-25T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0088",
+  "name": "Coste Meunier et Fils",
+  "segment": "wholesale",
+  "email": "tgarnier@thibault.fr",
+  "city": "Essaouira",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.8572,
+    31.4306
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-12",
+  "created_at": "2026-09-09T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0089",
+  "name": "Jacob",
+  "segment": "retail",
+  "email": "sophielagarde@charrier.fr",
+  "city": "Essaouira",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.6708,
+    31.5148
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-12",
+  "created_at": "2023-05-16T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0090",
+  "name": "Perrin S.A.R.L.",
+  "segment": "wholesale",
+  "email": "virginiesanchez@texier.fr",
+  "city": "Tétouan",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.2837,
+    35.4969
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-10",
+  "created_at": "2025-07-20T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0091",
+  "name": "Martinez",
+  "segment": "retail",
+  "email": "sabine77@hamon.fr",
+  "city": "Tanger Med",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.5114,
+    35.9375
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-02",
+  "created_at": "2023-11-19T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0092",
+  "name": "Bazin Mary et Fils",
+  "segment": "wholesale",
+  "email": "xclement@hoarau.com",
+  "city": "El Jadida",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -8.4773,
+    33.1657
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-11",
+  "created_at": "2024-03-20T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0093",
+  "name": "Royer S.A.",
+  "segment": "industry",
+  "email": "ymendes@rousset.fr",
+  "city": "Mohammedia",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.453,
+    33.6997
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-01",
+  "created_at": "2023-07-10T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0094",
+  "name": "Robin SA",
+  "segment": "industry",
+  "email": "capucine54@payet.com",
+  "city": "Larache",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.1228,
+    35.2162
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-02",
+  "created_at": "2023-11-25T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0095",
+  "name": "Pons",
+  "segment": "retail",
+  "email": "bhenry@monnier.com",
+  "city": "Benguerir",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.9537,
+    32.3218
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-05",
+  "created_at": "2024-05-11T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0096",
+  "name": "Collin",
+  "segment": "wholesale",
+  "email": "kleinantoinette@merle.com",
+  "city": "Benguerir",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.998,
+    32.2132
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-05",
+  "created_at": "2026-11-01T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0097",
+  "name": "Masse Dijoux S.A.",
+  "segment": "retail",
+  "email": "iroy@hernandez.org",
+  "city": "Meknès",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.5562,
+    33.8588
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-09",
+  "created_at": "2024-02-28T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0098",
+  "name": "Rodrigues",
+  "segment": "wholesale",
+  "email": "brunbernadette@de.org",
+  "city": "Benguerir",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.9639,
+    32.1418
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-05",
+  "created_at": "2026-10-18T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0099",
+  "name": "Garnier",
+  "segment": "wholesale",
+  "email": "philippe37@albert.org",
+  "city": "Dakhla",
+  "region": "Dakhla-Oued Ed-Dahab",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -15.8836,
+    23.6177
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-15",
+  "created_at": "2025-06-08T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0100",
+  "name": "Delaunay SARL",
+  "segment": "wholesale",
+  "email": "cboulanger@perret.com",
+  "city": "El Jadida",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -8.4808,
+    33.303
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-11",
+  "created_at": "2025-05-12T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0101",
+  "name": "Lebrun",
+  "segment": "industry",
+  "email": "christianebouvier@chauvin.fr",
+  "city": "Agadir",
+  "region": "Souss-Massa",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.6521,
+    30.4144
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-06",
+  "created_at": "2025-03-28T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0102",
+  "name": "Germain Mallet SARL",
+  "segment": "retail",
+  "email": "hmarchal@allain.com",
+  "city": "Mohammedia",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.3093,
+    33.6726
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-01",
+  "created_at": "2025-03-18T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0103",
+  "name": "Neveu",
+  "segment": "wholesale",
+  "email": "brigitteklein@lejeune.fr",
+  "city": "Kénitra",
+  "region": "Rabat-Salé-Kénitra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.5565,
+    34.2874
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-08",
+  "created_at": "2025-10-13T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0104",
+  "name": "Couturier Bailly S.A.",
+  "segment": "industry",
+  "email": "margaux26@legrand.fr",
+  "city": "Taza",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -4.1001,
+    34.1139
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-04",
+  "created_at": "2025-10-17T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0105",
+  "name": "Guillon",
+  "segment": "wholesale",
+  "email": "gjoubert@devaux.com",
+  "city": "Oujda",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -1.985,
+    34.6364
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-07",
+  "created_at": "2025-07-13T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0106",
+  "name": "Boutin",
+  "segment": "wholesale",
+  "email": "nicolaspauline@descamps.com",
+  "city": "Agadir",
+  "region": "Souss-Massa",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.6013,
+    30.3601
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-06",
+  "created_at": "2025-02-01T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0107",
+  "name": "Thibault et Fils",
+  "segment": "retail",
+  "email": "vchretien@gautier.com",
+  "city": "Guelmim",
+  "region": "Guelmim-Oued Noun",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -10.0673,
+    29.0896
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-06",
+  "created_at": "2026-05-21T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0108",
+  "name": "Poirier S.A.",
+  "segment": "retail",
+  "email": "carolinebesson@barthelemy.com",
+  "city": "Tétouan",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.3149,
+    35.4912
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-10",
+  "created_at": "2025-10-26T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0109",
+  "name": "Laurent",
+  "segment": "wholesale",
+  "email": "sduval@clement.com",
+  "city": "Béni Mellal",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.41,
+    32.4191
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-13",
+  "created_at": "2026-02-25T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0110",
+  "name": "Lévêque Langlois SARL",
+  "segment": "retail",
+  "email": "hleclerc@leveque.fr",
+  "city": "Tanger Med",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.405,
+    35.867
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-10",
+  "created_at": "2025-09-20T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0111",
+  "name": "Navarro et Fils",
+  "segment": "industry",
+  "email": "ejulien@bertrand.com",
+  "city": "Larache",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.2312,
+    35.2371
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-02",
+  "created_at": "2024-03-08T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0112",
+  "name": "Le Goff et Fils",
+  "segment": "wholesale",
+  "email": "labbesusanne@traore.com",
+  "city": "Berkane",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.3576,
+    34.9563
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-07",
+  "created_at": "2023-04-23T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0113",
+  "name": "Rémy Vaillant S.A.R.L.",
+  "segment": "retail",
+  "email": "zgrondin@lombard.com",
+  "city": "Rabat",
+  "region": "Rabat-Salé-Kénitra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.8301,
+    34.0689
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-03",
+  "created_at": "2024-02-20T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0114",
+  "name": "Riou Descamps S.A.R.L.",
+  "segment": "industry",
+  "email": "vleroy@lebreton.fr",
+  "city": "Benguerir",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.8725,
+    32.1797
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-05",
+  "created_at": "2026-03-15T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0115",
+  "name": "Fischer S.A.",
+  "segment": "retail",
+  "email": "rogerchretien@verdier.com",
+  "city": "Tanger Med",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.5351,
+    35.9166
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-02",
+  "created_at": "2023-07-23T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0116",
+  "name": "Germain",
+  "segment": "retail",
+  "email": "celinenoel@leconte.fr",
+  "city": "Kénitra",
+  "region": "Rabat-Salé-Kénitra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.6314,
+    34.2392
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-08",
+  "created_at": "2022-12-23T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0117",
+  "name": "Godard",
+  "segment": "retail",
+  "email": "zbourdon@leveque.fr",
+  "city": "Tétouan",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.4521,
+    35.5543
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-10",
+  "created_at": "2026-04-28T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0118",
+  "name": "Maillet Munoz SARL",
+  "segment": "industry",
+  "email": "mailletgregoire@lemaire.net",
+  "city": "Guercif",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -3.2606,
+    34.3162
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-14",
+  "created_at": "2026-07-02T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0119",
+  "name": "Ferreira",
+  "segment": "retail",
+  "email": "alixlemonnier@gros.com",
+  "city": "Tiznit",
+  "region": "Souss-Massa",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.6897,
+    29.7289
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-06",
+  "created_at": "2024-02-06T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0120",
+  "name": "Briand",
+  "segment": "industry",
+  "email": "clairebousquet@berthelot.org",
+  "city": "Laâyoune",
+  "region": "Laâyoune-Sakia El Hamra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -13.1883,
+    27.1133
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-15",
+  "created_at": "2024-05-17T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0121",
+  "name": "Lemoine Gomes S.A.R.L.",
+  "segment": "industry",
+  "email": "pelletieralain@dufour.net",
+  "city": "Béni Mellal",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.3844,
+    32.2443
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-13",
+  "created_at": "2025-06-06T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0122",
+  "name": "Guilbert",
+  "segment": "wholesale",
+  "email": "rlejeune@legros.fr",
+  "city": "Rabat",
+  "region": "Rabat-Salé-Kénitra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.8525,
+    34.0171
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-03",
+  "created_at": "2025-10-09T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0123",
+  "name": "Brun",
+  "segment": "wholesale",
+  "email": "morenoantoine@klein.net",
+  "city": "Safi",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.2753,
+    32.3087
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-12",
+  "created_at": "2023-06-24T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0124",
+  "name": "Roy",
+  "segment": "wholesale",
+  "email": "vmoreno@dias.com",
+  "city": "El Jadida",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -8.579,
+    33.1738
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-11",
+  "created_at": "2023-10-19T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0125",
+  "name": "Royer S.A.S.",
+  "segment": "industry",
+  "email": "elodie07@lamy.net",
+  "city": "Dakhla",
+  "region": "Dakhla-Oued Ed-Dahab",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -15.9048,
+    23.6708
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-15",
+  "created_at": "2025-10-18T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0126",
+  "name": "David",
+  "segment": "industry",
+  "email": "wcharles@navarro.net",
+  "city": "Tanger",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.8272,
+    35.7839
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-02",
+  "created_at": "2025-01-14T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0127",
+  "name": "Gallet Pruvost et Fils",
+  "segment": "wholesale",
+  "email": "mathilde96@chauvet.net",
+  "city": "Marrakech",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -8.0022,
+    31.6617
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-05",
+  "created_at": "2023-11-24T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0128",
+  "name": "Colas SARL",
+  "segment": "wholesale",
+  "email": "jeannine82@fischer.org",
+  "city": "Guelmim",
+  "region": "Guelmim-Oued Noun",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -10.1292,
+    29.0431
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-06",
+  "created_at": "2024-07-15T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0129",
+  "name": "Baudry",
+  "segment": "retail",
+  "email": "denise12@lopez.org",
+  "city": "Taza",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -4.0054,
+    34.1321
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-04",
+  "created_at": "2026-02-09T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0130",
+  "name": "Boutin Payet S.A.",
+  "segment": "wholesale",
+  "email": "michelelebrun@samson.fr",
+  "city": "Safi",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.2996,
+    32.3747
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-12",
+  "created_at": "2026-04-13T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0131",
+  "name": "Verdier Lefort SARL",
+  "segment": "industry",
+  "email": "cmallet@couturier.fr",
+  "city": "Rabat",
+  "region": "Rabat-Salé-Kénitra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.7727,
+    34.0342
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-03",
+  "created_at": "2023-11-21T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0132",
+  "name": "Lemonnier",
+  "segment": "industry",
+  "email": "cecile75@becker.com",
+  "city": "Nouaceur",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.6459,
+    33.2798
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-01",
+  "created_at": "2026-10-06T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0133",
+  "name": "Bousquet",
+  "segment": "retail",
+  "email": "claude18@carpentier.fr",
+  "city": "Nador",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.8443,
+    35.2011
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-14",
+  "created_at": "2023-04-03T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0134",
+  "name": "Costa Royer SARL",
+  "segment": "wholesale",
+  "email": "yves89@moreno.com",
+  "city": "Fès",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -4.9513,
+    34.0022
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-04",
+  "created_at": "2022-11-12T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0135",
+  "name": "Perrin et Fils",
+  "segment": "retail",
+  "email": "hdurand@besnard.fr",
+  "city": "Fès",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.0468,
+    34.0947
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-04",
+  "created_at": "2025-02-17T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0136",
+  "name": "Lagarde Payet et Fils",
+  "segment": "retail",
+  "email": "hugues41@deschamps.com",
+  "city": "Marrakech",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.9179,
+    31.7189
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-05",
+  "created_at": "2025-07-16T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0137",
+  "name": "Chartier",
+  "segment": "retail",
+  "email": "bernarddelaunay@pages.net",
+  "city": "Berkane",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.3148,
+    34.8579
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-07",
+  "created_at": "2023-09-15T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0138",
+  "name": "Bègue",
+  "segment": "industry",
+  "email": "fischeretienne@benoit.com",
+  "city": "Khouribga",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.8567,
+    32.9392
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-13",
+  "created_at": "2023-01-20T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0139",
+  "name": "Allain Jean S.A.S.",
+  "segment": "retail",
+  "email": "apetit@mathieu.fr",
+  "city": "Larache",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.1646,
+    35.2305
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-02",
+  "created_at": "2025-10-28T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0140",
+  "name": "Martel Guérin S.A.",
+  "segment": "industry",
+  "email": "ublanc@henry.fr",
+  "city": "Essaouira",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.7385,
+    31.5109
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-12",
+  "created_at": "2024-11-10T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0141",
+  "name": "Dos Santos",
+  "segment": "wholesale",
+  "email": "wbecker@clerc.com",
+  "city": "Taza",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -3.9106,
+    34.22
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-04",
+  "created_at": "2023-04-15T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0142",
+  "name": "Bourdon et Fils",
+  "segment": "retail",
+  "email": "brigittemarty@techer.fr",
+  "city": "Ouarzazate",
+  "region": "Drâa-Tafilalet",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.9253,
+    30.9852
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-05",
+  "created_at": "2024-09-24T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0143",
+  "name": "Carpentier",
+  "segment": "wholesale",
+  "email": "rousselguillaume@pruvost.fr",
+  "city": "Nouaceur",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.5995,
+    33.342
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-01",
+  "created_at": "2026-08-23T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0144",
+  "name": "Gilbert",
+  "segment": "wholesale",
+  "email": "sophie23@imbert.com",
+  "city": "Settat",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.6165,
+    33.0192
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-01",
+  "created_at": "2025-02-24T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0145",
+  "name": "Lenoir Brunel S.A.S.",
+  "segment": "industry",
+  "email": "renee04@paul.net",
+  "city": "Laâyoune",
+  "region": "Laâyoune-Sakia El Hamra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -13.237,
+    27.093
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-15",
+  "created_at": "2023-09-25T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0146",
+  "name": "Collet",
+  "segment": "retail",
+  "email": "dupuisclemence@marie.net",
+  "city": "Tétouan",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.3779,
+    35.4989
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-10",
+  "created_at": "2025-05-08T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0147",
+  "name": "Diaz",
+  "segment": "wholesale",
+  "email": "evrardalexandre@prevost.com",
+  "city": "Dakhla",
+  "region": "Dakhla-Oued Ed-Dahab",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -16.01,
+    23.7579
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-15",
+  "created_at": "2026-04-27T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0148",
+  "name": "Colas",
+  "segment": "retail",
+  "email": "ipoulain@ledoux.com",
+  "city": "Essaouira",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.8265,
+    31.5238
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-12",
+  "created_at": "2024-02-17T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0149",
+  "name": "Garcia SARL",
+  "segment": "industry",
+  "email": "augustinlopez@guillou.org",
+  "city": "Safi",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.1602,
+    32.2977
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-12",
+  "created_at": "2023-07-01T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0150",
+  "name": "Briand",
+  "segment": "wholesale",
+  "email": "operez@lopes.com",
+  "city": "Benguerir",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.8883,
+    32.1475
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-05",
+  "created_at": "2026-07-10T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0151",
+  "name": "Meyer Regnier SARL",
+  "segment": "wholesale",
+  "email": "ocoste@ruiz.fr",
+  "city": "Guercif",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -3.2966,
+    34.1996
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-14",
+  "created_at": "2025-07-25T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0152",
+  "name": "Boyer Moulin SA",
+  "segment": "retail",
+  "email": "dferreira@ruiz.com",
+  "city": "Casablanca",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.5636,
+    33.5968
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-01",
+  "created_at": "2023-11-24T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0153",
+  "name": "Richard et Fils",
+  "segment": "wholesale",
+  "email": "martinedubois@mahe.org",
+  "city": "Rabat",
+  "region": "Rabat-Salé-Kénitra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.827,
+    33.9839
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-03",
+  "created_at": "2025-12-23T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0154",
+  "name": "Guichard Marchand et Fils",
+  "segment": "wholesale",
+  "email": "nath10@gilbert.org",
+  "city": "Fès",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -4.9005,
+    34.0647
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-04",
+  "created_at": "2025-08-04T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0155",
+  "name": "Charles et Fils",
+  "segment": "retail",
+  "email": "mahececile@lefevre.fr",
+  "city": "Ouarzazate",
+  "region": "Drâa-Tafilalet",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.9111,
+    30.878
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-05",
+  "created_at": "2026-05-16T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0156",
+  "name": "Tessier Barbier SARL",
+  "segment": "wholesale",
+  "email": "baudrymargot@dumas.com",
+  "city": "Al Hoceïma",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -4.0301,
+    35.2643
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-14",
+  "created_at": "2026-05-11T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0157",
+  "name": "Richard S.A.",
+  "segment": "retail",
+  "email": "georgesaimee@gerard.com",
+  "city": "Essaouira",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.7152,
+    31.5104
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-12",
+  "created_at": "2024-02-21T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0158",
+  "name": "Lenoir et Fils",
+  "segment": "retail",
+  "email": "uhubert@delattre.org",
+  "city": "Béni Mellal",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.3296,
+    32.3376
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-13",
+  "created_at": "2025-06-23T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0159",
+  "name": "Masse SARL",
+  "segment": "industry",
+  "email": "gaudinmargot@colin.com",
+  "city": "Marrakech",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -8.024,
+    31.5833
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-05",
+  "created_at": "2026-03-16T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0160",
+  "name": "Muller",
+  "segment": "wholesale",
+  "email": "xcarre@millet.com",
+  "city": "Khouribga",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.9403,
+    32.8747
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-13",
+  "created_at": "2023-07-04T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0161",
+  "name": "Petit",
+  "segment": "wholesale",
+  "email": "luc49@rousset.net",
+  "city": "Tanger",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.8661,
+    35.8139
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-02",
+  "created_at": "2023-05-05T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0162",
+  "name": "Tessier",
+  "segment": "retail",
+  "email": "xleleu@peron.com",
+  "city": "Tétouan",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.2852,
+    35.5681
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-10",
+  "created_at": "2022-12-29T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0163",
+  "name": "Lejeune SA",
+  "segment": "retail",
+  "email": "elodieperrot@daniel.fr",
+  "city": "Dakhla",
+  "region": "Dakhla-Oued Ed-Dahab",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -15.9143,
+    23.6112
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-15",
+  "created_at": "2026-07-13T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0164",
+  "name": "Duval",
+  "segment": "wholesale",
+  "email": "eleonoregomez@marin.com",
+  "city": "Tanger Med",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.4147,
+    35.9798
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-02",
+  "created_at": "2024-11-28T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0165",
+  "name": "Mendès Guyot SA",
+  "segment": "wholesale",
+  "email": "grondincamille@bonnin.fr",
+  "city": "Kénitra",
+  "region": "Rabat-Salé-Kénitra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.5858,
+    34.221
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-08",
+  "created_at": "2023-10-27T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0166",
+  "name": "Letellier",
+  "segment": "wholesale",
+  "email": "blinetienne@diaz.com",
+  "city": "Nador",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.9253,
+    35.1108
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-14",
+  "created_at": "2023-05-06T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0167",
+  "name": "Dupré",
+  "segment": "wholesale",
+  "email": "noelklein@gomes.fr",
+  "city": "Tétouan",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.3363,
+    35.619
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-10",
+  "created_at": "2025-05-27T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0168",
+  "name": "Prévost",
+  "segment": "industry",
+  "email": "omaillard@renaud.com",
+  "city": "El Jadida",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -8.5699,
+    33.172
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-11",
+  "created_at": "2026-07-16T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0169",
+  "name": "Gautier Gaillard S.A.R.L.",
+  "segment": "wholesale",
+  "email": "abouvier@regnier.net",
+  "city": "Larache",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.2483,
+    35.221
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-02",
+  "created_at": "2023-02-13T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0170",
+  "name": "Le Gall",
+  "segment": "industry",
+  "email": "haubry@barbier.org",
+  "city": "Dakhla",
+  "region": "Dakhla-Oued Ed-Dahab",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -16.0562,
+    23.7529
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-15",
+  "created_at": "2025-07-16T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0171",
+  "name": "Fabre SARL",
+  "segment": "wholesale",
+  "email": "ericmendes@hamon.com",
+  "city": "Berkane",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.2781,
+    34.9217
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-07",
+  "created_at": "2023-06-28T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0172",
+  "name": "Bertin",
+  "segment": "wholesale",
+  "email": "antoinelebon@berthelot.net",
+  "city": "Agadir",
+  "region": "Souss-Massa",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.5999,
+    30.3673
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-06",
+  "created_at": "2026-08-12T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0173",
+  "name": "Pinto SA",
+  "segment": "wholesale",
+  "email": "gerardrichard@valette.com",
+  "city": "Tanger Med",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.539,
+    35.9745
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-02",
+  "created_at": "2025-12-15T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0174",
+  "name": "Maréchal Guichard et Fils",
+  "segment": "industry",
+  "email": "guillonjacqueline@sanchez.com",
+  "city": "Tanger",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.8296,
+    35.7294
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-02",
+  "created_at": "2025-07-06T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0175",
+  "name": "Philippe et Fils",
+  "segment": "wholesale",
+  "email": "frodriguez@riviere.com",
+  "city": "Mohammedia",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.3548,
+    33.7524
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-01",
+  "created_at": "2023-09-22T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0176",
+  "name": "Girard",
+  "segment": "wholesale",
+  "email": "henriettelesage@mahe.com",
+  "city": "Mohammedia",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.4116,
+    33.6351
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-01",
+  "created_at": "2026-05-06T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0177",
+  "name": "Normand",
+  "segment": "industry",
+  "email": "wgiraud@lemoine.fr",
+  "city": "Berkane",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.2844,
+    34.9241
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-07",
+  "created_at": "2024-06-30T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0178",
+  "name": "Fontaine Bonneau S.A.S.",
+  "segment": "wholesale",
+  "email": "madeleinecollet@bouchet.fr",
+  "city": "Tanger Med",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.5147,
+    35.9046
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-02",
+  "created_at": "2024-04-26T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0179",
+  "name": "Fernandez SARL",
+  "segment": "industry",
+  "email": "ados-santos@weiss.com",
+  "city": "Meknès",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.6223,
+    33.8314
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-09",
+  "created_at": "2026-01-23T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0180",
+  "name": "Delannoy",
+  "segment": "retail",
+  "email": "christiane87@moreno.fr",
+  "city": "Benguerir",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.8703,
+    32.2777
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-05",
+  "created_at": "2026-01-08T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0181",
+  "name": "Dupuy",
+  "segment": "industry",
+  "email": "andrejulien@martinez.com",
+  "city": "El Jadida",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -8.4985,
+    33.2235
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-11",
+  "created_at": "2025-10-20T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0182",
+  "name": "Laporte",
+  "segment": "retail",
+  "email": "pauline93@roussel.net",
+  "city": "Taza",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -4.0809,
+    34.2779
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-04",
+  "created_at": "2024-07-07T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0183",
+  "name": "Joubert",
+  "segment": "industry",
+  "email": "salmonmatthieu@monnier.com",
+  "city": "Khouribga",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.8609,
+    32.8507
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-13",
+  "created_at": "2025-12-25T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0184",
+  "name": "Gomez Allain SARL",
+  "segment": "industry",
+  "email": "jeanne05@thibault.org",
+  "city": "Béni Mellal",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.4231,
+    32.2614
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-13",
+  "created_at": "2023-06-10T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0185",
+  "name": "Marin Morel SA",
+  "segment": "retail",
+  "email": "reyjosette@lefebvre.com",
+  "city": "Laâyoune",
+  "region": "Laâyoune-Sakia El Hamra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -13.2538,
+    27.1693
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-15",
+  "created_at": "2026-05-23T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0186",
+  "name": "Bonneau",
+  "segment": "wholesale",
+  "email": "susandumont@wagner.com",
+  "city": "Al Hoceïma",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -3.8708,
+    35.1768
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-14",
+  "created_at": "2025-10-21T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0187",
+  "name": "Lopez",
+  "segment": "retail",
+  "email": "caronjacqueline@becker.fr",
+  "city": "Berkane",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.3925,
+    34.9183
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-07",
+  "created_at": "2026-08-27T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0188",
+  "name": "Besson et Fils",
+  "segment": "wholesale",
+  "email": "gcoste@hernandez.fr",
+  "city": "Khouribga",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.007,
+    32.9429
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-01",
+  "created_at": "2025-08-03T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0189",
+  "name": "Barbier Foucher S.A.R.L.",
+  "segment": "wholesale",
+  "email": "udelahaye@neveu.fr",
+  "city": "Béni Mellal",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.4468,
+    32.3916
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-13",
+  "created_at": "2022-12-24T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0190",
+  "name": "Chartier Pruvost S.A.",
+  "segment": "wholesale",
+  "email": "ule-gall@rodriguez.com",
+  "city": "Taza",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -3.9325,
+    34.2834
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-04",
+  "created_at": "2026-08-08T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0191",
+  "name": "Boutin S.A.S.",
+  "segment": "industry",
+  "email": "kpires@vidal.fr",
+  "city": "Berkane",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.3412,
+    34.964
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-07",
+  "created_at": "2023-12-01T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0192",
+  "name": "Riou Moreno SA",
+  "segment": "retail",
+  "email": "vblanchard@gomez.fr",
+  "city": "Oujda",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -1.8446,
+    34.6703
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-07",
+  "created_at": "2023-12-05T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0193",
+  "name": "Bousquet Blanc et Fils",
+  "segment": "wholesale",
+  "email": "caroline04@menard.fr",
+  "city": "Essaouira",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.8621,
+    31.6068
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-12",
+  "created_at": "2025-10-09T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0194",
+  "name": "Nicolas",
+  "segment": "wholesale",
+  "email": "rousseaualice@peron.fr",
+  "city": "Settat",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.5431,
+    32.9879
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-01",
+  "created_at": "2025-11-26T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0195",
+  "name": "Pasquier Teixeira S.A.R.L.",
+  "segment": "industry",
+  "email": "emilie61@verdier.net",
+  "city": "Ouarzazate",
+  "region": "Drâa-Tafilalet",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.8062,
+    30.8789
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-05",
+  "created_at": "2024-03-27T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0196",
+  "name": "Sauvage Legrand SA",
+  "segment": "retail",
+  "email": "alphonse54@legrand.com",
+  "city": "Errachidia",
+  "region": "Drâa-Tafilalet",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -4.4199,
+    31.8481
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-13",
+  "created_at": "2024-08-18T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0197",
+  "name": "Renard",
+  "segment": "wholesale",
+  "email": "levyeric@valentin.fr",
+  "city": "Khouribga",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.005,
+    32.8547
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-13",
+  "created_at": "2024-04-14T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0198",
+  "name": "Perret et Fils",
+  "segment": "industry",
+  "email": "juliegay@vincent.net",
+  "city": "Agadir",
+  "region": "Souss-Massa",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.5617,
+    30.38
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-06",
+  "created_at": "2026-02-21T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0199",
+  "name": "Lejeune Grenier S.A.S.",
+  "segment": "wholesale",
+  "email": "margaud44@pereira.fr",
+  "city": "Agadir",
+  "region": "Souss-Massa",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.6101,
+    30.3528
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-06",
+  "created_at": "2023-11-25T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0200",
+  "name": "Vincent Alves SA",
+  "segment": "industry",
+  "email": "sfernandez@bourgeois.com",
+  "city": "Berkane",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.225,
+    34.9654
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-07",
+  "created_at": "2024-09-17T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0201",
+  "name": "Leclerc S.A.",
+  "segment": "wholesale",
+  "email": "edouard71@chauvin.fr",
+  "city": "Berkane",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.3858,
+    34.8288
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-07",
+  "created_at": "2025-12-04T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0202",
+  "name": "Peltier",
+  "segment": "wholesale",
+  "email": "eric86@lemaitre.com",
+  "city": "Tétouan",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.3276,
+    35.5158
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-10",
+  "created_at": "2025-02-06T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0203",
+  "name": "Bertrand",
+  "segment": "retail",
+  "email": "brigitte74@royer.com",
+  "city": "Errachidia",
+  "region": "Drâa-Tafilalet",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -4.4839,
+    31.8878
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-13",
+  "created_at": "2026-10-25T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0204",
+  "name": "Clément et Fils",
+  "segment": "wholesale",
+  "email": "susan86@lenoir.fr",
+  "city": "Nouaceur",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.5905,
+    33.2724
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-01",
+  "created_at": "2023-06-05T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0205",
+  "name": "Baudry",
+  "segment": "wholesale",
+  "email": "christelleribeiro@delaunay.com",
+  "city": "Guelmim",
+  "region": "Guelmim-Oued Noun",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -10.0422,
+    28.9376
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-06",
+  "created_at": "2024-07-15T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0206",
+  "name": "Mathieu Boulay S.A.R.L.",
+  "segment": "retail",
+  "email": "jacqueslecomte@marchand.com",
+  "city": "Errachidia",
+  "region": "Drâa-Tafilalet",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -4.4,
+    31.8459
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-13",
+  "created_at": "2023-05-12T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0207",
+  "name": "Renaud",
+  "segment": "industry",
+  "email": "victoirevalentin@julien.com",
+  "city": "Nador",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -3.0003,
+    35.0798
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-14",
+  "created_at": "2026-08-18T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0208",
+  "name": "Chevallier S.A.S.",
+  "segment": "industry",
+  "email": "ucourtois@dijoux.fr",
+  "city": "Tétouan",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.3366,
+    35.6508
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-10",
+  "created_at": "2024-12-23T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0209",
+  "name": "Bonnin S.A.S.",
+  "segment": "retail",
+  "email": "amarie@caron.com",
+  "city": "Agadir",
+  "region": "Souss-Massa",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.6166,
+    30.3398
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-06",
+  "created_at": "2023-01-25T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0210",
+  "name": "Thibault SA",
+  "segment": "industry",
+  "email": "elise56@jacob.fr",
+  "city": "Settat",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.5817,
+    33.0222
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-01",
+  "created_at": "2024-04-13T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0211",
+  "name": "Morel",
+  "segment": "wholesale",
+  "email": "robertantoine@maurice.fr",
+  "city": "Dakhla",
+  "region": "Dakhla-Oued Ed-Dahab",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -16.0414,
+    23.7663
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-15",
+  "created_at": "2024-10-08T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0212",
+  "name": "Delaunay SARL",
+  "segment": "industry",
+  "email": "benoitvallet@royer.fr",
+  "city": "Berkane",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.2683,
+    34.9841
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-07",
+  "created_at": "2025-03-12T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0213",
+  "name": "Marques SARL",
+  "segment": "wholesale",
+  "email": "roger71@lucas.fr",
+  "city": "Al Hoceïma",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -3.9011,
+    35.1769
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-14",
+  "created_at": "2023-11-18T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0214",
+  "name": "Royer",
+  "segment": "industry",
+  "email": "ptexier@roche.net",
+  "city": "Khouribga",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.8708,
+    32.8949
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-13",
+  "created_at": "2026-03-23T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0215",
+  "name": "Traore",
+  "segment": "industry",
+  "email": "hthierry@lefevre.com",
+  "city": "Agadir",
+  "region": "Souss-Massa",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.5623,
+    30.4267
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-06",
+  "created_at": "2024-06-10T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0216",
+  "name": "Langlois et Fils",
+  "segment": "industry",
+  "email": "xdufour@giraud.net",
+  "city": "Taza",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -3.995,
+    34.1619
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-04",
+  "created_at": "2026-02-09T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0217",
+  "name": "Menard SA",
+  "segment": "wholesale",
+  "email": "xgirard@paris.fr",
+  "city": "Guelmim",
+  "region": "Guelmim-Oued Noun",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -10.0336,
+    28.9939
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-06",
+  "created_at": "2023-06-02T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0218",
+  "name": "Bazin SA",
+  "segment": "retail",
+  "email": "alixcamus@schmitt.fr",
+  "city": "Laâyoune",
+  "region": "Laâyoune-Sakia El Hamra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -13.1041,
+    27.1917
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-15",
+  "created_at": "2026-09-13T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0219",
+  "name": "Barre",
+  "segment": "retail",
+  "email": "virginiepoirier@jacquet.fr",
+  "city": "Larache",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.2264,
+    35.2151
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-02",
+  "created_at": "2024-07-07T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0220",
+  "name": "Goncalves S.A.S.",
+  "segment": "industry",
+  "email": "matthieujourdan@labbe.fr",
+  "city": "Rabat",
+  "region": "Rabat-Salé-Kénitra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.8279,
+    33.9868
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-03",
+  "created_at": "2026-10-09T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0221",
+  "name": "Valette et Fils",
+  "segment": "retail",
+  "email": "reynaudgilles@brunel.org",
+  "city": "Béni Mellal",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.4091,
+    32.378
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-13",
+  "created_at": "2025-02-25T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0222",
+  "name": "Mendès",
+  "segment": "wholesale",
+  "email": "audrey65@fleury.net",
+  "city": "Taza",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -4.0872,
+    34.2634
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-04",
+  "created_at": "2024-08-12T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0223",
+  "name": "Hernandez",
+  "segment": "wholesale",
+  "email": "gmary@gros.fr",
+  "city": "Tanger",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.8612,
+    35.8264
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-02",
+  "created_at": "2024-03-05T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0224",
+  "name": "Léger",
+  "segment": "industry",
+  "email": "leducchristophe@baron.fr",
+  "city": "Rabat",
+  "region": "Rabat-Salé-Kénitra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.8437,
+    34.0491
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-03",
+  "created_at": "2023-10-29T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0225",
+  "name": "Bertin",
+  "segment": "industry",
+  "email": "laurent28@boyer.fr",
+  "city": "Guercif",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -3.2972,
+    34.2225
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-14",
+  "created_at": "2023-11-30T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0226",
+  "name": "Mace Michel et Fils",
+  "segment": "industry",
+  "email": "qcollet@lebon.fr",
+  "city": "Benguerir",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.9144,
+    32.253
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-05",
+  "created_at": "2025-09-01T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0227",
+  "name": "Guillon et Fils",
+  "segment": "wholesale",
+  "email": "zachariepages@torres.fr",
+  "city": "Guercif",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -3.2824,
+    34.2899
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-14",
+  "created_at": "2025-12-31T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0228",
+  "name": "Guillou",
+  "segment": "wholesale",
+  "email": "camille28@cousin.com",
+  "city": "Mohammedia",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.4122,
+    33.7581
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-01",
+  "created_at": "2023-08-20T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0229",
+  "name": "Pages",
+  "segment": "wholesale",
+  "email": "maggiedaniel@louis.net",
+  "city": "Berkane",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.3966,
+    34.8575
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-07",
+  "created_at": "2022-11-09T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0230",
+  "name": "De Oliveira",
+  "segment": "retail",
+  "email": "alix49@barthelemy.com",
+  "city": "Rabat",
+  "region": "Rabat-Salé-Kénitra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.9226,
+    33.9743
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-03",
+  "created_at": "2024-04-20T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0231",
+  "name": "Vincent",
+  "segment": "retail",
+  "email": "georgesleon@bazin.org",
+  "city": "Benguerir",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.9895,
+    32.1832
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-05",
+  "created_at": "2026-08-17T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0232",
+  "name": "Vincent",
+  "segment": "retail",
+  "email": "guillaumebourgeois@lejeune.fr",
+  "city": "Béni Mellal",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.3712,
+    32.4227
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-13",
+  "created_at": "2024-01-12T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0233",
+  "name": "Gomes Auger S.A.",
+  "segment": "industry",
+  "email": "coulonxavier@bouvier.com",
+  "city": "Tétouan",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.2853,
+    35.518
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-10",
+  "created_at": "2024-12-31T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0234",
+  "name": "Paris",
+  "segment": "industry",
+  "email": "patriciabecker@verdier.fr",
+  "city": "Tétouan",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.4503,
+    35.6339
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-10",
+  "created_at": "2025-09-07T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0235",
+  "name": "Dumont S.A.S.",
+  "segment": "industry",
+  "email": "bcouturier@gilbert.fr",
+  "city": "Rabat",
+  "region": "Rabat-Salé-Kénitra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.7973,
+    34.0119
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-03",
+  "created_at": "2026-10-24T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0236",
+  "name": "Thomas",
+  "segment": "industry",
+  "email": "joubertluc@garcia.fr",
+  "city": "Benguerir",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.9126,
+    32.3265
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-05",
+  "created_at": "2024-12-19T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0237",
+  "name": "Moreau Labbé SA",
+  "segment": "industry",
+  "email": "mauricelemonnier@langlois.com",
+  "city": "Larache",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.2294,
+    35.2678
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-02",
+  "created_at": "2026-09-16T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0238",
+  "name": "Jacob S.A.S.",
+  "segment": "retail",
+  "email": "jacques10@charpentier.fr",
+  "city": "Benguerir",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -8.008,
+    32.2678
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-05",
+  "created_at": "2025-03-25T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0239",
+  "name": "Gay",
+  "segment": "industry",
+  "email": "zachariecamus@hamel.net",
+  "city": "Mohammedia",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.3254,
+    33.6965
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-01",
+  "created_at": "2025-04-22T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0240",
+  "name": "Antoine Moreau S.A.",
+  "segment": "industry",
+  "email": "nathaliepayet@peron.com",
+  "city": "Tétouan",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.4471,
+    35.5115
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-10",
+  "created_at": "2025-09-04T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0241",
+  "name": "Poulain et Fils",
+  "segment": "industry",
+  "email": "malletlucie@pires.com",
+  "city": "Tiznit",
+  "region": "Souss-Massa",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.7758,
+    29.7099
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-06",
+  "created_at": "2023-08-14T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0242",
+  "name": "Peltier SA",
+  "segment": "wholesale",
+  "email": "rousseaumarie@delattre.fr",
+  "city": "Tanger Med",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.5377,
+    35.8243
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-02",
+  "created_at": "2026-07-21T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0243",
+  "name": "Lévy SARL",
+  "segment": "retail",
+  "email": "jboutin@lemonnier.com",
+  "city": "Meknès",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.4693,
+    33.7958
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-09",
+  "created_at": "2024-09-07T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0244",
+  "name": "De Oliveira",
+  "segment": "industry",
+  "email": "dupredorothee@loiseau.com",
+  "city": "Fès",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.0216,
+    33.9472
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-04",
+  "created_at": "2023-05-19T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0245",
+  "name": "Duval",
+  "segment": "industry",
+  "email": "carregabriel@mahe.net",
+  "city": "Tiznit",
+  "region": "Souss-Massa",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.6665,
+    29.6625
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-06",
+  "created_at": "2024-03-23T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0246",
+  "name": "Barbe",
+  "segment": "industry",
+  "email": "agathefischer@collet.com",
+  "city": "Meknès",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.4895,
+    33.8086
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-09",
+  "created_at": "2026-04-16T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0247",
+  "name": "Lévy S.A.R.L.",
+  "segment": "wholesale",
+  "email": "marieleduc@huet.com",
+  "city": "Larache",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.1211,
+    35.1521
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-02",
+  "created_at": "2025-07-15T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0248",
+  "name": "Leconte SA",
+  "segment": "wholesale",
+  "email": "baudrymarguerite@gerard.com",
+  "city": "Laâyoune",
+  "region": "Laâyoune-Sakia El Hamra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -13.1209,
+    27.0787
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-15",
+  "created_at": "2024-08-21T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0249",
+  "name": "Ramos et Fils",
+  "segment": "wholesale",
+  "email": "boucherlucy@pineau.fr",
+  "city": "Safi",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.207,
+    32.3399
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-12",
+  "created_at": "2024-02-07T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0250",
+  "name": "Roussel S.A.",
+  "segment": "wholesale",
+  "email": "charpentieragnes@launay.com",
+  "city": "Tanger",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.8774,
+    35.6731
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-02",
+  "created_at": "2025-11-17T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0251",
+  "name": "Thierry SA",
+  "segment": "retail",
+  "email": "dos-santosmargaud@boulanger.org",
+  "city": "Settat",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.5991,
+    33.0536
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-01",
+  "created_at": "2024-07-24T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0252",
+  "name": "Guichard SARL",
+  "segment": "wholesale",
+  "email": "gabrielmarechal@pineau.org",
+  "city": "Oujda",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -1.8801,
+    34.6452
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-07",
+  "created_at": "2024-08-03T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0253",
+  "name": "Blot",
+  "segment": "retail",
+  "email": "pde-oliveira@marie.com",
+  "city": "Khouribga",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.9613,
+    32.8377
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-13",
+  "created_at": "2024-09-06T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0254",
+  "name": "Duval Delattre S.A.S.",
+  "segment": "industry",
+  "email": "rcolas@arnaud.fr",
+  "city": "Marrakech",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.9472,
+    31.5981
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-05",
+  "created_at": "2024-05-24T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0255",
+  "name": "Raymond",
+  "segment": "industry",
+  "email": "pottiervirginie@guillet.fr",
+  "city": "Guercif",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -3.4128,
+    34.2389
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-14",
+  "created_at": "2022-11-05T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0256",
+  "name": "Lambert",
+  "segment": "wholesale",
+  "email": "bertinmarcelle@richard.net",
+  "city": "Guelmim",
+  "region": "Guelmim-Oued Noun",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -10.0408,
+    28.9129
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-06",
+  "created_at": "2024-05-04T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0257",
+  "name": "Paul",
+  "segment": "industry",
+  "email": "lesagemargaud@leduc.fr",
+  "city": "Safi",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.2588,
+    32.2616
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-12",
+  "created_at": "2022-12-29T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0258",
+  "name": "Pascal Raymond SA",
+  "segment": "retail",
+  "email": "weisshugues@costa.com",
+  "city": "Berkane",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.291,
+    34.8855
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-07",
+  "created_at": "2025-08-13T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0259",
+  "name": "Hamel S.A.R.L.",
+  "segment": "industry",
+  "email": "olivier54@guillou.fr",
+  "city": "Meknès",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.4693,
+    33.9675
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-09",
+  "created_at": "2026-01-05T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0260",
+  "name": "Huet",
+  "segment": "industry",
+  "email": "jacquescapucine@blanc.fr",
+  "city": "Tétouan",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.4117,
+    35.5706
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-10",
+  "created_at": "2025-09-27T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0261",
+  "name": "Gomes",
+  "segment": "industry",
+  "email": "mahenoemi@henry.fr",
+  "city": "Nador",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.9667,
+    35.2063
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-14",
+  "created_at": "2024-05-25T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0262",
+  "name": "Pascal S.A.S.",
+  "segment": "industry",
+  "email": "robinsophie@gregoire.net",
+  "city": "Tiznit",
+  "region": "Souss-Massa",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.7135,
+    29.7981
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-06",
+  "created_at": "2026-02-13T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0263",
+  "name": "Leblanc",
+  "segment": "retail",
+  "email": "valerie03@remy.fr",
+  "city": "Settat",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.5398,
+    32.9125
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-01",
+  "created_at": "2022-11-22T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0264",
+  "name": "Auger",
+  "segment": "retail",
+  "email": "gnoel@bernard.org",
+  "city": "Tiznit",
+  "region": "Souss-Massa",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.7736,
+    29.6219
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-06",
+  "created_at": "2024-05-31T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0265",
+  "name": "Boutin",
+  "segment": "wholesale",
+  "email": "lambertjacques@joly.fr",
+  "city": "Essaouira",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.7276,
+    31.535
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-12",
+  "created_at": "2024-05-24T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0266",
+  "name": "Adam S.A.S.",
+  "segment": "retail",
+  "email": "laurentmathieu@fabre.fr",
+  "city": "Nador",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.935,
+    35.2025
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-14",
+  "created_at": "2024-10-25T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0267",
+  "name": "Auger Maillot SA",
+  "segment": "industry",
+  "email": "olambert@leleu.fr",
+  "city": "Khouribga",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.8105,
+    32.8209
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-13",
+  "created_at": "2026-01-30T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0268",
+  "name": "Didier Thomas S.A.S.",
+  "segment": "industry",
+  "email": "lenoiraurore@gregoire.com",
+  "city": "Casablanca",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.6869,
+    33.4843
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-01",
+  "created_at": "2023-02-23T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0269",
+  "name": "Foucher Rodriguez SA",
+  "segment": "retail",
+  "email": "mdescamps@bodin.fr",
+  "city": "Ouarzazate",
+  "region": "Drâa-Tafilalet",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.9628,
+    31.015
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-05",
+  "created_at": "2024-04-12T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0270",
+  "name": "Raynaud",
+  "segment": "wholesale",
+  "email": "robertchauvin@cousin.fr",
+  "city": "Ouarzazate",
+  "region": "Drâa-Tafilalet",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.8991,
+    30.9446
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-05",
+  "created_at": "2024-09-05T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0271",
+  "name": "Dos Santos Pasquier S.A.S.",
+  "segment": "retail",
+  "email": "zoe85@bourgeois.org",
+  "city": "Tiznit",
+  "region": "Souss-Massa",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.745,
+    29.6451
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-06",
+  "created_at": "2025-07-05T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0272",
+  "name": "Maillet",
+  "segment": "wholesale",
+  "email": "mathildedelahaye@gaudin.fr",
+  "city": "Mohammedia",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.3708,
+    33.6722
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-01",
+  "created_at": "2026-08-16T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0273",
+  "name": "Samson SARL",
+  "segment": "wholesale",
+  "email": "kguillon@parent.org",
+  "city": "Al Hoceïma",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -4.0174,
+    35.291
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-14",
+  "created_at": "2026-01-15T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0274",
+  "name": "Richard",
+  "segment": "industry",
+  "email": "laurentalex@vincent.net",
+  "city": "Mohammedia",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.4644,
+    33.683
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-01",
+  "created_at": "2025-06-17T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0275",
+  "name": "Hamel",
+  "segment": "industry",
+  "email": "sebastiennormand@rodrigues.com",
+  "city": "Al Hoceïma",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -3.9073,
+    35.2761
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-14",
+  "created_at": "2023-01-01T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0276",
+  "name": "Martins",
+  "segment": "industry",
+  "email": "pelletiersylvie@henry.net",
+  "city": "Benguerir",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.8693,
+    32.2626
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-05",
+  "created_at": "2024-03-16T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0277",
+  "name": "Gomez",
+  "segment": "industry",
+  "email": "marine06@delattre.fr",
+  "city": "Larache",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.1562,
+    35.1925
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-02",
+  "created_at": "2024-06-22T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0278",
+  "name": "Richard et Fils",
+  "segment": "wholesale",
+  "email": "luc97@couturier.fr",
+  "city": "Tiznit",
+  "region": "Souss-Massa",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.6704,
+    29.7921
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-06",
+  "created_at": "2026-08-21T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0279",
+  "name": "Diallo Pages S.A.",
+  "segment": "retail",
+  "email": "caroline21@giraud.com",
+  "city": "Benguerir",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.9373,
+    32.2854
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-05",
+  "created_at": "2023-08-05T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0280",
+  "name": "Fournier",
+  "segment": "wholesale",
+  "email": "jlopes@dumont.com",
+  "city": "El Jadida",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -8.4787,
+    33.2746
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-11",
+  "created_at": "2025-03-24T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0281",
+  "name": "Thomas",
+  "segment": "wholesale",
+  "email": "chantal20@breton.org",
+  "city": "Guelmim",
+  "region": "Guelmim-Oued Noun",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -10.0589,
+    28.9065
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-06",
+  "created_at": "2026-02-03T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0282",
+  "name": "Baudry",
+  "segment": "industry",
+  "email": "david58@gonzalez.com",
+  "city": "Mohammedia",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.4286,
+    33.645
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-01",
+  "created_at": "2023-06-14T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0283",
+  "name": "Devaux",
+  "segment": "industry",
+  "email": "wmorin@benoit.fr",
+  "city": "Safi",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.1922,
+    32.382
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-12",
+  "created_at": "2024-10-05T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0284",
+  "name": "Cousin",
+  "segment": "wholesale",
+  "email": "odettemaurice@guilbert.com",
+  "city": "Safi",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.1998,
+    32.2523
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-12",
+  "created_at": "2023-11-17T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0285",
+  "name": "Laroche SARL",
+  "segment": "retail",
+  "email": "pguillot@fournier.fr",
+  "city": "Rabat",
+  "region": "Rabat-Salé-Kénitra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.9231,
+    33.9886
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-03",
+  "created_at": "2024-01-21T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0286",
+  "name": "Collin SARL",
+  "segment": "wholesale",
+  "email": "andre85@coulon.com",
+  "city": "Khouribga",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.9624,
+    32.9441
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-13",
+  "created_at": "2025-08-27T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0287",
+  "name": "Gilles",
+  "segment": "retail",
+  "email": "tristanbuisson@pereira.com",
+  "city": "Tiznit",
+  "region": "Souss-Massa",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.7771,
+    29.6109
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-06",
+  "created_at": "2025-11-23T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0288",
+  "name": "Lacroix et Fils",
+  "segment": "industry",
+  "email": "mariannelamy@leclerc.fr",
+  "city": "Larache",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.1897,
+    35.1697
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-02",
+  "created_at": "2024-09-15T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0289",
+  "name": "Letellier et Fils",
+  "segment": "wholesale",
+  "email": "andrejacques@morel.com",
+  "city": "Berkane",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.391,
+    34.9149
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-07",
+  "created_at": "2025-03-20T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0290",
+  "name": "Vincent S.A.",
+  "segment": "industry",
+  "email": "frederique19@poirier.fr",
+  "city": "Errachidia",
+  "region": "Drâa-Tafilalet",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -4.4569,
+    31.9064
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-13",
+  "created_at": "2026-04-16T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0291",
+  "name": "Lesage",
+  "segment": "industry",
+  "email": "alfred61@clerc.com",
+  "city": "Tiznit",
+  "region": "Souss-Massa",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.7436,
+    29.7912
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-06",
+  "created_at": "2024-12-15T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0292",
+  "name": "Bonnin SA",
+  "segment": "industry",
+  "email": "constance14@seguin.com",
+  "city": "Mohammedia",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.4603,
+    33.6434
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-01",
+  "created_at": "2024-04-01T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0293",
+  "name": "Salmon",
+  "segment": "retail",
+  "email": "zweber@reynaud.net",
+  "city": "Tanger Med",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.4823,
+    35.9369
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-02",
+  "created_at": "2023-01-14T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0294",
+  "name": "Letellier Michaud S.A.S.",
+  "segment": "retail",
+  "email": "luce24@dubois.com",
+  "city": "Safi",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.3379,
+    32.2627
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-12",
+  "created_at": "2026-10-08T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0295",
+  "name": "Dupont SA",
+  "segment": "wholesale",
+  "email": "jtanguy@schneider.fr",
+  "city": "Khouribga",
+  "region": "Béni Mellal-Khénifra",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.9892,
+    32.8095
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-13",
+  "created_at": "2025-08-09T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0296",
+  "name": "Pasquier Imbert S.A.S.",
+  "segment": "industry",
+  "email": "isaacgonzalez@chauvet.com",
+  "city": "Settat",
+  "region": "Casablanca-Settat",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.7132,
+    32.9504
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-01",
+  "created_at": "2026-07-08T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0297",
+  "name": "Leconte Duhamel SA",
+  "segment": "industry",
+  "email": "jimbert@charpentier.com",
+  "city": "Nador",
+  "region": "Oriental",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.9024,
+    35.2601
+   ]
+  },
+  "credit_limit": 5000,
+  "warehouse_id": "WH-14",
+  "created_at": "2026-05-09T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0298",
+  "name": "Perrin",
+  "segment": "industry",
+  "email": "moniqueblin@remy.fr",
+  "city": "Meknès",
+  "region": "Fès-Meknès",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.4972,
+    33.8652
+   ]
+  },
+  "credit_limit": 20000,
+  "warehouse_id": "WH-09",
+  "created_at": "2026-03-19T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0299",
+  "name": "Leconte Bègue S.A.",
+  "segment": "retail",
+  "email": "jacquetlaure@leclercq.fr",
+  "city": "Safi",
+  "region": "Marrakech-Safi",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.2466,
+    32.2507
+   ]
+  },
+  "credit_limit": 100000,
+  "warehouse_id": "WH-12",
+  "created_at": "2025-04-14T00:00:00Z"
+ },
+ {
+  "customer_id": "CUS-0300",
+  "name": "Boulanger",
+  "segment": "wholesale",
+  "email": "marine92@gomes.fr",
+  "city": "Ouarzazate",
+  "region": "Drâa-Tafilalet",
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.8565,
+    30.9584
+   ]
+  },
+  "credit_limit": 50000,
+  "warehouse_id": "WH-05",
+  "created_at": "2025-12-05T00:00:00Z"
+ }
+]

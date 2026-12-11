@@ -1,0 +1,7202 @@
+[
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0015",
+  "quantity": 96,
+  "reorder_level": 118,
+  "unit_cost": 47.95,
+  "last_restock": "2026-10-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0091",
+  "quantity": 258,
+  "reorder_level": 58,
+  "unit_cost": 82.31,
+  "last_restock": "2026-10-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0130",
+  "quantity": 83,
+  "reorder_level": 56,
+  "unit_cost": 486.37,
+  "last_restock": "2026-08-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0019",
+  "quantity": 358,
+  "reorder_level": 99,
+  "unit_cost": 14.39,
+  "last_restock": "2026-09-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0080",
+  "quantity": 715,
+  "reorder_level": 120,
+  "unit_cost": 53.35,
+  "last_restock": "2026-11-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0119",
+  "quantity": 609,
+  "reorder_level": 41,
+  "unit_cost": 365.89,
+  "last_restock": "2026-10-22T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0116",
+  "quantity": 572,
+  "reorder_level": 116,
+  "unit_cost": 319.93,
+  "last_restock": "2026-09-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0010",
+  "quantity": 336,
+  "reorder_level": 52,
+  "unit_cost": 303.82,
+  "last_restock": "2026-09-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0150",
+  "quantity": 719,
+  "reorder_level": 43,
+  "unit_cost": 113.07,
+  "last_restock": "2026-09-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0095",
+  "quantity": 686,
+  "reorder_level": 128,
+  "unit_cost": 149.34,
+  "last_restock": "2026-09-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0074",
+  "quantity": 370,
+  "reorder_level": 24,
+  "unit_cost": 345.53,
+  "last_restock": "2026-10-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0020",
+  "quantity": 316,
+  "reorder_level": 66,
+  "unit_cost": 292.95,
+  "last_restock": "2026-11-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0024",
+  "quantity": 349,
+  "reorder_level": 144,
+  "unit_cost": 239.13,
+  "last_restock": "2026-11-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0148",
+  "quantity": 231,
+  "reorder_level": 55,
+  "unit_cost": 316.4,
+  "last_restock": "2026-11-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0099",
+  "quantity": 79,
+  "reorder_level": 95,
+  "unit_cost": 174.1,
+  "last_restock": "2026-08-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0145",
+  "quantity": 103,
+  "reorder_level": 149,
+  "unit_cost": 387.86,
+  "last_restock": "2026-08-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0011",
+  "quantity": 552,
+  "reorder_level": 29,
+  "unit_cost": 48.78,
+  "last_restock": "2026-09-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0144",
+  "quantity": 344,
+  "reorder_level": 53,
+  "unit_cost": 164.88,
+  "last_restock": "2026-09-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0049",
+  "quantity": 385,
+  "reorder_level": 59,
+  "unit_cost": 7.32,
+  "last_restock": "2026-11-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0083",
+  "quantity": 185,
+  "reorder_level": 62,
+  "unit_cost": 623.19,
+  "last_restock": "2026-08-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0122",
+  "quantity": 448,
+  "reorder_level": 31,
+  "unit_cost": 246.36,
+  "last_restock": "2026-10-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0129",
+  "quantity": 373,
+  "reorder_level": 80,
+  "unit_cost": 3.79,
+  "last_restock": "2026-10-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0039",
+  "quantity": 625,
+  "reorder_level": 92,
+  "unit_cost": 344.48,
+  "last_restock": "2026-08-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0123",
+  "quantity": 766,
+  "reorder_level": 134,
+  "unit_cost": 9.49,
+  "last_restock": "2026-11-01T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0008",
+  "quantity": 546,
+  "reorder_level": 81,
+  "unit_cost": 183.64,
+  "last_restock": "2026-10-22T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0058",
+  "quantity": 480,
+  "reorder_level": 69,
+  "unit_cost": 64.2,
+  "last_restock": "2026-10-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0014",
+  "quantity": 694,
+  "reorder_level": 132,
+  "unit_cost": 200.61,
+  "last_restock": "2026-10-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0104",
+  "quantity": 787,
+  "reorder_level": 92,
+  "unit_cost": 59.26,
+  "last_restock": "2026-08-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0133",
+  "quantity": 391,
+  "reorder_level": 148,
+  "unit_cost": 397.75,
+  "last_restock": "2026-09-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0108",
+  "quantity": 428,
+  "reorder_level": 61,
+  "unit_cost": 26.66,
+  "last_restock": "2026-08-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0044",
+  "quantity": 204,
+  "reorder_level": 55,
+  "unit_cost": 58.72,
+  "last_restock": "2026-08-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0092",
+  "quantity": 256,
+  "reorder_level": 33,
+  "unit_cost": 20.9,
+  "last_restock": "2026-09-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0134",
+  "quantity": 492,
+  "reorder_level": 115,
+  "unit_cost": 34.14,
+  "last_restock": "2026-09-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0065",
+  "quantity": 105,
+  "reorder_level": 51,
+  "unit_cost": 47.67,
+  "last_restock": "2026-10-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0131",
+  "quantity": 85,
+  "reorder_level": 61,
+  "unit_cost": 22.65,
+  "last_restock": "2026-10-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0023",
+  "quantity": 460,
+  "reorder_level": 57,
+  "unit_cost": 542.31,
+  "last_restock": "2026-08-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0006",
+  "quantity": 447,
+  "reorder_level": 43,
+  "unit_cost": 76.43,
+  "last_restock": "2026-08-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0032",
+  "quantity": 227,
+  "reorder_level": 135,
+  "unit_cost": 167.29,
+  "last_restock": "2026-08-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0149",
+  "quantity": 357,
+  "reorder_level": 26,
+  "unit_cost": 164.48,
+  "last_restock": "2026-10-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0057",
+  "quantity": 54,
+  "reorder_level": 121,
+  "unit_cost": 108.83,
+  "last_restock": "2026-09-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0111",
+  "quantity": 382,
+  "reorder_level": 80,
+  "unit_cost": 40.78,
+  "last_restock": "2026-10-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0068",
+  "quantity": 83,
+  "reorder_level": 115,
+  "unit_cost": 11.21,
+  "last_restock": "2026-11-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0067",
+  "quantity": 28,
+  "reorder_level": 101,
+  "unit_cost": 461.58,
+  "last_restock": "2026-08-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0079",
+  "quantity": 101,
+  "reorder_level": 105,
+  "unit_cost": 253.5,
+  "last_restock": "2026-08-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0021",
+  "quantity": 149,
+  "reorder_level": 55,
+  "unit_cost": 216.1,
+  "last_restock": "2026-11-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0047",
+  "quantity": 293,
+  "reorder_level": 140,
+  "unit_cost": 150.36,
+  "last_restock": "2026-09-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0048",
+  "quantity": 142,
+  "reorder_level": 140,
+  "unit_cost": 107.24,
+  "last_restock": "2026-10-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0037",
+  "quantity": 630,
+  "reorder_level": 21,
+  "unit_cost": 156.55,
+  "last_restock": "2026-08-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0050",
+  "quantity": 81,
+  "reorder_level": 24,
+  "unit_cost": 6.24,
+  "last_restock": "2026-10-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0053",
+  "quantity": 220,
+  "reorder_level": 58,
+  "unit_cost": 390.7,
+  "last_restock": "2026-09-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0100",
+  "quantity": 744,
+  "reorder_level": 128,
+  "unit_cost": 173.66,
+  "last_restock": "2026-11-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0120",
+  "quantity": 794,
+  "reorder_level": 93,
+  "unit_cost": 315.39,
+  "last_restock": "2026-10-31T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0087",
+  "quantity": 308,
+  "reorder_level": 51,
+  "unit_cost": 78.05,
+  "last_restock": "2026-11-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0077",
+  "quantity": 244,
+  "reorder_level": 127,
+  "unit_cost": 30.08,
+  "last_restock": "2026-09-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0007",
+  "quantity": 637,
+  "reorder_level": 137,
+  "unit_cost": 214.36,
+  "last_restock": "2026-11-22T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0081",
+  "quantity": 113,
+  "reorder_level": 147,
+  "unit_cost": 22.4,
+  "last_restock": "2026-09-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0137",
+  "quantity": 548,
+  "reorder_level": 24,
+  "unit_cost": 19.07,
+  "last_restock": "2026-09-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0043",
+  "quantity": 527,
+  "reorder_level": 81,
+  "unit_cost": 57.88,
+  "last_restock": "2026-08-31T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0009",
+  "quantity": 147,
+  "reorder_level": 94,
+  "unit_cost": 154.98,
+  "last_restock": "2026-10-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-01",
+  "sku": "SKU-0093",
+  "quantity": 1,
+  "reorder_level": 110,
+  "unit_cost": 386.81,
+  "last_restock": "2026-10-31T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0147",
+  "quantity": 527,
+  "reorder_level": 121,
+  "unit_cost": 215.28,
+  "last_restock": "2026-08-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0107",
+  "quantity": 556,
+  "reorder_level": 141,
+  "unit_cost": 32.16,
+  "last_restock": "2026-10-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0048",
+  "quantity": 37,
+  "reorder_level": 68,
+  "unit_cost": 107.24,
+  "last_restock": "2026-10-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0022",
+  "quantity": 365,
+  "reorder_level": 32,
+  "unit_cost": 618.29,
+  "last_restock": "2026-08-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0135",
+  "quantity": 671,
+  "reorder_level": 104,
+  "unit_cost": 50.74,
+  "last_restock": "2026-10-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0093",
+  "quantity": 127,
+  "reorder_level": 114,
+  "unit_cost": 386.81,
+  "last_restock": "2026-10-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0018",
+  "quantity": 409,
+  "reorder_level": 132,
+  "unit_cost": 78.85,
+  "last_restock": "2026-08-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0146",
+  "quantity": 395,
+  "reorder_level": 106,
+  "unit_cost": 600.33,
+  "last_restock": "2026-11-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0140",
+  "quantity": 508,
+  "reorder_level": 147,
+  "unit_cost": 18.74,
+  "last_restock": "2026-10-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0130",
+  "quantity": 531,
+  "reorder_level": 88,
+  "unit_cost": 486.37,
+  "last_restock": "2026-08-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0141",
+  "quantity": 84,
+  "reorder_level": 128,
+  "unit_cost": 223.84,
+  "last_restock": "2026-11-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0006",
+  "quantity": 440,
+  "reorder_level": 66,
+  "unit_cost": 76.43,
+  "last_restock": "2026-09-22T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0100",
+  "quantity": 300,
+  "reorder_level": 102,
+  "unit_cost": 173.66,
+  "last_restock": "2026-11-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0121",
+  "quantity": 81,
+  "reorder_level": 103,
+  "unit_cost": 68.48,
+  "last_restock": "2026-09-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0012",
+  "quantity": 302,
+  "reorder_level": 98,
+  "unit_cost": 625.28,
+  "last_restock": "2026-10-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0138",
+  "quantity": 617,
+  "reorder_level": 129,
+  "unit_cost": 451.81,
+  "last_restock": "2026-11-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0096",
+  "quantity": 706,
+  "reorder_level": 133,
+  "unit_cost": 126.69,
+  "last_restock": "2026-10-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0065",
+  "quantity": 457,
+  "reorder_level": 30,
+  "unit_cost": 47.67,
+  "last_restock": "2026-08-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0005",
+  "quantity": 361,
+  "reorder_level": 131,
+  "unit_cost": 232.82,
+  "last_restock": "2026-10-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0092",
+  "quantity": 654,
+  "reorder_level": 34,
+  "unit_cost": 20.9,
+  "last_restock": "2026-11-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0144",
+  "quantity": 687,
+  "reorder_level": 123,
+  "unit_cost": 164.88,
+  "last_restock": "2026-10-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0089",
+  "quantity": 525,
+  "reorder_level": 60,
+  "unit_cost": 97.75,
+  "last_restock": "2026-11-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0062",
+  "quantity": 146,
+  "reorder_level": 132,
+  "unit_cost": 68.65,
+  "last_restock": "2026-11-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0094",
+  "quantity": 129,
+  "reorder_level": 37,
+  "unit_cost": 41.51,
+  "last_restock": "2026-10-31T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0085",
+  "quantity": 797,
+  "reorder_level": 113,
+  "unit_cost": 221.09,
+  "last_restock": "2026-10-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0081",
+  "quantity": 392,
+  "reorder_level": 28,
+  "unit_cost": 22.4,
+  "last_restock": "2026-09-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0014",
+  "quantity": 157,
+  "reorder_level": 135,
+  "unit_cost": 200.61,
+  "last_restock": "2026-10-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0099",
+  "quantity": 380,
+  "reorder_level": 133,
+  "unit_cost": 174.1,
+  "last_restock": "2026-08-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0075",
+  "quantity": 78,
+  "reorder_level": 55,
+  "unit_cost": 359.86,
+  "last_restock": "2026-09-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0095",
+  "quantity": 375,
+  "reorder_level": 121,
+  "unit_cost": 149.34,
+  "last_restock": "2026-10-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0097",
+  "quantity": 665,
+  "reorder_level": 91,
+  "unit_cost": 53.29,
+  "last_restock": "2026-10-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0043",
+  "quantity": 116,
+  "reorder_level": 26,
+  "unit_cost": 57.88,
+  "last_restock": "2026-08-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0142",
+  "quantity": 190,
+  "reorder_level": 147,
+  "unit_cost": 147.93,
+  "last_restock": "2026-09-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0139",
+  "quantity": 396,
+  "reorder_level": 50,
+  "unit_cost": 12.87,
+  "last_restock": "2026-10-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0046",
+  "quantity": 793,
+  "reorder_level": 86,
+  "unit_cost": 133.05,
+  "last_restock": "2026-09-01T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0070",
+  "quantity": 456,
+  "reorder_level": 74,
+  "unit_cost": 406.15,
+  "last_restock": "2026-09-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0044",
+  "quantity": 292,
+  "reorder_level": 145,
+  "unit_cost": 58.72,
+  "last_restock": "2026-11-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0105",
+  "quantity": 125,
+  "reorder_level": 54,
+  "unit_cost": 34.94,
+  "last_restock": "2026-08-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0083",
+  "quantity": 75,
+  "reorder_level": 135,
+  "unit_cost": 623.19,
+  "last_restock": "2026-11-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0023",
+  "quantity": 730,
+  "reorder_level": 133,
+  "unit_cost": 542.31,
+  "last_restock": "2026-11-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0149",
+  "quantity": 698,
+  "reorder_level": 101,
+  "unit_cost": 164.48,
+  "last_restock": "2026-09-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0143",
+  "quantity": 355,
+  "reorder_level": 36,
+  "unit_cost": 62.63,
+  "last_restock": "2026-09-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0088",
+  "quantity": 555,
+  "reorder_level": 94,
+  "unit_cost": 8.57,
+  "last_restock": "2026-08-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0060",
+  "quantity": 307,
+  "reorder_level": 60,
+  "unit_cost": 70.71,
+  "last_restock": "2026-08-31T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0090",
+  "quantity": 726,
+  "reorder_level": 64,
+  "unit_cost": 472.7,
+  "last_restock": "2026-08-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0128",
+  "quantity": 370,
+  "reorder_level": 150,
+  "unit_cost": 9.16,
+  "last_restock": "2026-11-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0125",
+  "quantity": 124,
+  "reorder_level": 71,
+  "unit_cost": 108.99,
+  "last_restock": "2026-08-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0024",
+  "quantity": 142,
+  "reorder_level": 80,
+  "unit_cost": 239.13,
+  "last_restock": "2026-08-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0118",
+  "quantity": 505,
+  "reorder_level": 26,
+  "unit_cost": 77.85,
+  "last_restock": "2026-10-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0009",
+  "quantity": 567,
+  "reorder_level": 114,
+  "unit_cost": 154.98,
+  "last_restock": "2026-10-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0131",
+  "quantity": 564,
+  "reorder_level": 53,
+  "unit_cost": 22.65,
+  "last_restock": "2026-09-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0059",
+  "quantity": 88,
+  "reorder_level": 36,
+  "unit_cost": 246.71,
+  "last_restock": "2026-10-22T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0132",
+  "quantity": 407,
+  "reorder_level": 142,
+  "unit_cost": 96.47,
+  "last_restock": "2026-09-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0038",
+  "quantity": 420,
+  "reorder_level": 124,
+  "unit_cost": 14.8,
+  "last_restock": "2026-08-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0026",
+  "quantity": 588,
+  "reorder_level": 38,
+  "unit_cost": 322.66,
+  "last_restock": "2026-11-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0117",
+  "quantity": 324,
+  "reorder_level": 38,
+  "unit_cost": 141.3,
+  "last_restock": "2026-10-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0134",
+  "quantity": 477,
+  "reorder_level": 108,
+  "unit_cost": 34.14,
+  "last_restock": "2026-11-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0137",
+  "quantity": 798,
+  "reorder_level": 66,
+  "unit_cost": 19.07,
+  "last_restock": "2026-08-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0041",
+  "quantity": 132,
+  "reorder_level": 130,
+  "unit_cost": 194.61,
+  "last_restock": "2026-09-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-02",
+  "sku": "SKU-0040",
+  "quantity": 56,
+  "reorder_level": 51,
+  "unit_cost": 127.62,
+  "last_restock": "2026-09-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0040",
+  "quantity": 348,
+  "reorder_level": 56,
+  "unit_cost": 127.62,
+  "last_restock": "2026-10-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0078",
+  "quantity": 735,
+  "reorder_level": 101,
+  "unit_cost": 541.97,
+  "last_restock": "2026-08-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0043",
+  "quantity": 353,
+  "reorder_level": 122,
+  "unit_cost": 57.88,
+  "last_restock": "2026-11-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0042",
+  "quantity": 778,
+  "reorder_level": 114,
+  "unit_cost": 162.4,
+  "last_restock": "2026-09-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0083",
+  "quantity": 575,
+  "reorder_level": 47,
+  "unit_cost": 623.19,
+  "last_restock": "2026-10-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0058",
+  "quantity": 247,
+  "reorder_level": 139,
+  "unit_cost": 64.2,
+  "last_restock": "2026-11-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0089",
+  "quantity": 273,
+  "reorder_level": 135,
+  "unit_cost": 97.75,
+  "last_restock": "2026-10-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0133",
+  "quantity": 144,
+  "reorder_level": 44,
+  "unit_cost": 397.75,
+  "last_restock": "2026-11-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0073",
+  "quantity": 297,
+  "reorder_level": 118,
+  "unit_cost": 47.06,
+  "last_restock": "2026-08-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0021",
+  "quantity": 630,
+  "reorder_level": 127,
+  "unit_cost": 216.1,
+  "last_restock": "2026-10-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0065",
+  "quantity": 163,
+  "reorder_level": 103,
+  "unit_cost": 47.67,
+  "last_restock": "2026-08-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0051",
+  "quantity": 591,
+  "reorder_level": 100,
+  "unit_cost": 477.43,
+  "last_restock": "2026-11-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0071",
+  "quantity": 781,
+  "reorder_level": 60,
+  "unit_cost": 208.35,
+  "last_restock": "2026-09-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0033",
+  "quantity": 527,
+  "reorder_level": 139,
+  "unit_cost": 153.56,
+  "last_restock": "2026-09-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0149",
+  "quantity": 315,
+  "reorder_level": 147,
+  "unit_cost": 164.48,
+  "last_restock": "2026-11-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0024",
+  "quantity": 92,
+  "reorder_level": 120,
+  "unit_cost": 239.13,
+  "last_restock": "2026-09-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0129",
+  "quantity": 468,
+  "reorder_level": 81,
+  "unit_cost": 3.79,
+  "last_restock": "2026-11-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0044",
+  "quantity": 597,
+  "reorder_level": 110,
+  "unit_cost": 58.72,
+  "last_restock": "2026-11-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0150",
+  "quantity": 51,
+  "reorder_level": 92,
+  "unit_cost": 113.07,
+  "last_restock": "2026-09-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0143",
+  "quantity": 611,
+  "reorder_level": 140,
+  "unit_cost": 62.63,
+  "last_restock": "2026-10-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0087",
+  "quantity": 549,
+  "reorder_level": 22,
+  "unit_cost": 78.05,
+  "last_restock": "2026-08-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0011",
+  "quantity": 110,
+  "reorder_level": 130,
+  "unit_cost": 48.78,
+  "last_restock": "2026-11-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0008",
+  "quantity": 270,
+  "reorder_level": 113,
+  "unit_cost": 183.64,
+  "last_restock": "2026-08-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0134",
+  "quantity": 412,
+  "reorder_level": 113,
+  "unit_cost": 34.14,
+  "last_restock": "2026-11-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0006",
+  "quantity": 410,
+  "reorder_level": 33,
+  "unit_cost": 76.43,
+  "last_restock": "2026-09-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0122",
+  "quantity": 575,
+  "reorder_level": 69,
+  "unit_cost": 246.36,
+  "last_restock": "2026-10-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0146",
+  "quantity": 566,
+  "reorder_level": 93,
+  "unit_cost": 600.33,
+  "last_restock": "2026-11-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0099",
+  "quantity": 395,
+  "reorder_level": 149,
+  "unit_cost": 174.1,
+  "last_restock": "2026-10-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0074",
+  "quantity": 782,
+  "reorder_level": 91,
+  "unit_cost": 345.53,
+  "last_restock": "2026-08-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0034",
+  "quantity": 638,
+  "reorder_level": 50,
+  "unit_cost": 405.38,
+  "last_restock": "2026-11-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0084",
+  "quantity": 99,
+  "reorder_level": 120,
+  "unit_cost": 35.45,
+  "last_restock": "2026-10-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0027",
+  "quantity": 347,
+  "reorder_level": 113,
+  "unit_cost": 37.16,
+  "last_restock": "2026-08-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0123",
+  "quantity": 147,
+  "reorder_level": 70,
+  "unit_cost": 9.49,
+  "last_restock": "2026-09-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0125",
+  "quantity": 521,
+  "reorder_level": 122,
+  "unit_cost": 108.99,
+  "last_restock": "2026-09-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0054",
+  "quantity": 41,
+  "reorder_level": 31,
+  "unit_cost": 78.04,
+  "last_restock": "2026-11-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0080",
+  "quantity": 140,
+  "reorder_level": 105,
+  "unit_cost": 53.35,
+  "last_restock": "2026-08-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0082",
+  "quantity": 485,
+  "reorder_level": 136,
+  "unit_cost": 272.21,
+  "last_restock": "2026-11-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0004",
+  "quantity": 620,
+  "reorder_level": 55,
+  "unit_cost": 14.69,
+  "last_restock": "2026-10-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0064",
+  "quantity": 627,
+  "reorder_level": 101,
+  "unit_cost": 109.07,
+  "last_restock": "2026-11-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0081",
+  "quantity": 402,
+  "reorder_level": 96,
+  "unit_cost": 22.4,
+  "last_restock": "2026-09-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0070",
+  "quantity": 344,
+  "reorder_level": 149,
+  "unit_cost": 406.15,
+  "last_restock": "2026-08-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0038",
+  "quantity": 521,
+  "reorder_level": 145,
+  "unit_cost": 14.8,
+  "last_restock": "2026-09-01T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0124",
+  "quantity": 576,
+  "reorder_level": 96,
+  "unit_cost": 52.84,
+  "last_restock": "2026-10-01T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0039",
+  "quantity": 17,
+  "reorder_level": 114,
+  "unit_cost": 344.48,
+  "last_restock": "2026-10-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0062",
+  "quantity": 689,
+  "reorder_level": 48,
+  "unit_cost": 68.65,
+  "last_restock": "2026-10-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0032",
+  "quantity": 597,
+  "reorder_level": 98,
+  "unit_cost": 167.29,
+  "last_restock": "2026-08-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0104",
+  "quantity": 742,
+  "reorder_level": 26,
+  "unit_cost": 59.26,
+  "last_restock": "2026-09-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0088",
+  "quantity": 485,
+  "reorder_level": 87,
+  "unit_cost": 8.57,
+  "last_restock": "2026-09-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0052",
+  "quantity": 794,
+  "reorder_level": 78,
+  "unit_cost": 146.92,
+  "last_restock": "2026-08-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0107",
+  "quantity": 52,
+  "reorder_level": 142,
+  "unit_cost": 32.16,
+  "last_restock": "2026-11-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0059",
+  "quantity": 536,
+  "reorder_level": 117,
+  "unit_cost": 246.71,
+  "last_restock": "2026-11-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0010",
+  "quantity": 697,
+  "reorder_level": 82,
+  "unit_cost": 303.82,
+  "last_restock": "2026-11-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0144",
+  "quantity": 586,
+  "reorder_level": 48,
+  "unit_cost": 164.88,
+  "last_restock": "2026-11-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0128",
+  "quantity": 19,
+  "reorder_level": 132,
+  "unit_cost": 9.16,
+  "last_restock": "2026-10-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0141",
+  "quantity": 428,
+  "reorder_level": 58,
+  "unit_cost": 223.84,
+  "last_restock": "2026-10-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0057",
+  "quantity": 707,
+  "reorder_level": 72,
+  "unit_cost": 108.83,
+  "last_restock": "2026-10-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0116",
+  "quantity": 513,
+  "reorder_level": 140,
+  "unit_cost": 319.93,
+  "last_restock": "2026-08-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0106",
+  "quantity": 753,
+  "reorder_level": 35,
+  "unit_cost": 7.01,
+  "last_restock": "2026-09-01T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0060",
+  "quantity": 141,
+  "reorder_level": 73,
+  "unit_cost": 70.71,
+  "last_restock": "2026-09-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-03",
+  "sku": "SKU-0119",
+  "quantity": 332,
+  "reorder_level": 142,
+  "unit_cost": 365.89,
+  "last_restock": "2026-09-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0097",
+  "quantity": 51,
+  "reorder_level": 77,
+  "unit_cost": 53.29,
+  "last_restock": "2026-09-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0081",
+  "quantity": 238,
+  "reorder_level": 33,
+  "unit_cost": 22.4,
+  "last_restock": "2026-11-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0045",
+  "quantity": 423,
+  "reorder_level": 104,
+  "unit_cost": 83.03,
+  "last_restock": "2026-08-31T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0118",
+  "quantity": 483,
+  "reorder_level": 45,
+  "unit_cost": 77.85,
+  "last_restock": "2026-09-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0137",
+  "quantity": 789,
+  "reorder_level": 55,
+  "unit_cost": 19.07,
+  "last_restock": "2026-11-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0088",
+  "quantity": 563,
+  "reorder_level": 60,
+  "unit_cost": 8.57,
+  "last_restock": "2026-10-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0140",
+  "quantity": 668,
+  "reorder_level": 141,
+  "unit_cost": 18.74,
+  "last_restock": "2026-09-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0091",
+  "quantity": 666,
+  "reorder_level": 71,
+  "unit_cost": 82.31,
+  "last_restock": "2026-08-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0068",
+  "quantity": 294,
+  "reorder_level": 102,
+  "unit_cost": 11.21,
+  "last_restock": "2026-10-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0124",
+  "quantity": 661,
+  "reorder_level": 35,
+  "unit_cost": 52.84,
+  "last_restock": "2026-08-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0050",
+  "quantity": 787,
+  "reorder_level": 42,
+  "unit_cost": 6.24,
+  "last_restock": "2026-09-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0064",
+  "quantity": 587,
+  "reorder_level": 79,
+  "unit_cost": 109.07,
+  "last_restock": "2026-09-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0072",
+  "quantity": 756,
+  "reorder_level": 29,
+  "unit_cost": 83.68,
+  "last_restock": "2026-08-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0077",
+  "quantity": 179,
+  "reorder_level": 126,
+  "unit_cost": 30.08,
+  "last_restock": "2026-08-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0058",
+  "quantity": 180,
+  "reorder_level": 29,
+  "unit_cost": 64.2,
+  "last_restock": "2026-08-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0146",
+  "quantity": 406,
+  "reorder_level": 146,
+  "unit_cost": 600.33,
+  "last_restock": "2026-11-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0074",
+  "quantity": 766,
+  "reorder_level": 94,
+  "unit_cost": 345.53,
+  "last_restock": "2026-08-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0054",
+  "quantity": 38,
+  "reorder_level": 22,
+  "unit_cost": 78.04,
+  "last_restock": "2026-10-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0126",
+  "quantity": 581,
+  "reorder_level": 47,
+  "unit_cost": 41.17,
+  "last_restock": "2026-08-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0082",
+  "quantity": 343,
+  "reorder_level": 92,
+  "unit_cost": 272.21,
+  "last_restock": "2026-10-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0123",
+  "quantity": 656,
+  "reorder_level": 146,
+  "unit_cost": 9.49,
+  "last_restock": "2026-08-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0090",
+  "quantity": 137,
+  "reorder_level": 149,
+  "unit_cost": 472.7,
+  "last_restock": "2026-10-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0071",
+  "quantity": 279,
+  "reorder_level": 69,
+  "unit_cost": 208.35,
+  "last_restock": "2026-08-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0037",
+  "quantity": 115,
+  "reorder_level": 104,
+  "unit_cost": 156.55,
+  "last_restock": "2026-11-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0016",
+  "quantity": 748,
+  "reorder_level": 137,
+  "unit_cost": 582.42,
+  "last_restock": "2026-09-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0134",
+  "quantity": 263,
+  "reorder_level": 67,
+  "unit_cost": 34.14,
+  "last_restock": "2026-11-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0087",
+  "quantity": 754,
+  "reorder_level": 106,
+  "unit_cost": 78.05,
+  "last_restock": "2026-08-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0070",
+  "quantity": 302,
+  "reorder_level": 69,
+  "unit_cost": 406.15,
+  "last_restock": "2026-11-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0049",
+  "quantity": 625,
+  "reorder_level": 123,
+  "unit_cost": 7.32,
+  "last_restock": "2026-08-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0115",
+  "quantity": 437,
+  "reorder_level": 103,
+  "unit_cost": 273.14,
+  "last_restock": "2026-11-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0051",
+  "quantity": 410,
+  "reorder_level": 44,
+  "unit_cost": 477.43,
+  "last_restock": "2026-11-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0105",
+  "quantity": 143,
+  "reorder_level": 142,
+  "unit_cost": 34.94,
+  "last_restock": "2026-10-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0148",
+  "quantity": 254,
+  "reorder_level": 21,
+  "unit_cost": 316.4,
+  "last_restock": "2026-10-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0099",
+  "quantity": 392,
+  "reorder_level": 80,
+  "unit_cost": 174.1,
+  "last_restock": "2026-10-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0103",
+  "quantity": 771,
+  "reorder_level": 88,
+  "unit_cost": 63.94,
+  "last_restock": "2026-10-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0019",
+  "quantity": 309,
+  "reorder_level": 22,
+  "unit_cost": 14.39,
+  "last_restock": "2026-10-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0038",
+  "quantity": 669,
+  "reorder_level": 112,
+  "unit_cost": 14.8,
+  "last_restock": "2026-09-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0006",
+  "quantity": 241,
+  "reorder_level": 35,
+  "unit_cost": 76.43,
+  "last_restock": "2026-09-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0127",
+  "quantity": 121,
+  "reorder_level": 139,
+  "unit_cost": 336.96,
+  "last_restock": "2026-10-22T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0092",
+  "quantity": 163,
+  "reorder_level": 123,
+  "unit_cost": 20.9,
+  "last_restock": "2026-09-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0011",
+  "quantity": 514,
+  "reorder_level": 99,
+  "unit_cost": 48.78,
+  "last_restock": "2026-09-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0147",
+  "quantity": 120,
+  "reorder_level": 95,
+  "unit_cost": 215.28,
+  "last_restock": "2026-10-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0057",
+  "quantity": 629,
+  "reorder_level": 76,
+  "unit_cost": 108.83,
+  "last_restock": "2026-11-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0084",
+  "quantity": 136,
+  "reorder_level": 142,
+  "unit_cost": 35.45,
+  "last_restock": "2026-11-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0033",
+  "quantity": 465,
+  "reorder_level": 115,
+  "unit_cost": 153.56,
+  "last_restock": "2026-10-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0096",
+  "quantity": 718,
+  "reorder_level": 140,
+  "unit_cost": 126.69,
+  "last_restock": "2026-08-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0062",
+  "quantity": 550,
+  "reorder_level": 75,
+  "unit_cost": 68.65,
+  "last_restock": "2026-08-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0028",
+  "quantity": 253,
+  "reorder_level": 40,
+  "unit_cost": 9.58,
+  "last_restock": "2026-09-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0026",
+  "quantity": 457,
+  "reorder_level": 112,
+  "unit_cost": 322.66,
+  "last_restock": "2026-11-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0069",
+  "quantity": 577,
+  "reorder_level": 48,
+  "unit_cost": 77.36,
+  "last_restock": "2026-11-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0035",
+  "quantity": 560,
+  "reorder_level": 149,
+  "unit_cost": 57.02,
+  "last_restock": "2026-11-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0138",
+  "quantity": 586,
+  "reorder_level": 58,
+  "unit_cost": 451.81,
+  "last_restock": "2026-11-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0129",
+  "quantity": 335,
+  "reorder_level": 133,
+  "unit_cost": 3.79,
+  "last_restock": "2026-11-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0100",
+  "quantity": 696,
+  "reorder_level": 72,
+  "unit_cost": 173.66,
+  "last_restock": "2026-08-31T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0018",
+  "quantity": 597,
+  "reorder_level": 145,
+  "unit_cost": 78.85,
+  "last_restock": "2026-11-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0014",
+  "quantity": 522,
+  "reorder_level": 134,
+  "unit_cost": 200.61,
+  "last_restock": "2026-08-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0079",
+  "quantity": 56,
+  "reorder_level": 136,
+  "unit_cost": 253.5,
+  "last_restock": "2026-11-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0076",
+  "quantity": 525,
+  "reorder_level": 126,
+  "unit_cost": 35.59,
+  "last_restock": "2026-10-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0031",
+  "quantity": 577,
+  "reorder_level": 34,
+  "unit_cost": 36.3,
+  "last_restock": "2026-09-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-04",
+  "sku": "SKU-0032",
+  "quantity": 473,
+  "reorder_level": 98,
+  "unit_cost": 167.29,
+  "last_restock": "2026-08-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0006",
+  "quantity": 158,
+  "reorder_level": 90,
+  "unit_cost": 76.43,
+  "last_restock": "2026-11-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0102",
+  "quantity": 742,
+  "reorder_level": 48,
+  "unit_cost": 425.97,
+  "last_restock": "2026-11-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0066",
+  "quantity": 676,
+  "reorder_level": 127,
+  "unit_cost": 334.03,
+  "last_restock": "2026-09-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0001",
+  "quantity": 784,
+  "reorder_level": 24,
+  "unit_cost": 58.13,
+  "last_restock": "2026-10-31T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0056",
+  "quantity": 211,
+  "reorder_level": 37,
+  "unit_cost": 32.77,
+  "last_restock": "2026-11-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0019",
+  "quantity": 608,
+  "reorder_level": 28,
+  "unit_cost": 14.39,
+  "last_restock": "2026-10-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0012",
+  "quantity": 612,
+  "reorder_level": 32,
+  "unit_cost": 625.28,
+  "last_restock": "2026-10-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0109",
+  "quantity": 758,
+  "reorder_level": 31,
+  "unit_cost": 58.13,
+  "last_restock": "2026-10-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0089",
+  "quantity": 449,
+  "reorder_level": 79,
+  "unit_cost": 97.75,
+  "last_restock": "2026-09-22T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0017",
+  "quantity": 222,
+  "reorder_level": 34,
+  "unit_cost": 14.13,
+  "last_restock": "2026-11-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0139",
+  "quantity": 515,
+  "reorder_level": 94,
+  "unit_cost": 12.87,
+  "last_restock": "2026-11-01T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0016",
+  "quantity": 749,
+  "reorder_level": 101,
+  "unit_cost": 582.42,
+  "last_restock": "2026-09-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0018",
+  "quantity": 612,
+  "reorder_level": 102,
+  "unit_cost": 78.85,
+  "last_restock": "2026-10-31T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0121",
+  "quantity": 309,
+  "reorder_level": 56,
+  "unit_cost": 68.48,
+  "last_restock": "2026-09-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0009",
+  "quantity": 533,
+  "reorder_level": 76,
+  "unit_cost": 154.98,
+  "last_restock": "2026-10-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0074",
+  "quantity": 307,
+  "reorder_level": 90,
+  "unit_cost": 345.53,
+  "last_restock": "2026-11-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0105",
+  "quantity": 570,
+  "reorder_level": 64,
+  "unit_cost": 34.94,
+  "last_restock": "2026-09-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0047",
+  "quantity": 695,
+  "reorder_level": 129,
+  "unit_cost": 150.36,
+  "last_restock": "2026-09-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0035",
+  "quantity": 507,
+  "reorder_level": 32,
+  "unit_cost": 57.02,
+  "last_restock": "2026-10-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0108",
+  "quantity": 658,
+  "reorder_level": 117,
+  "unit_cost": 26.66,
+  "last_restock": "2026-08-22T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0096",
+  "quantity": 537,
+  "reorder_level": 101,
+  "unit_cost": 126.69,
+  "last_restock": "2026-09-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0098",
+  "quantity": 426,
+  "reorder_level": 124,
+  "unit_cost": 181.11,
+  "last_restock": "2026-11-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0115",
+  "quantity": 307,
+  "reorder_level": 116,
+  "unit_cost": 273.14,
+  "last_restock": "2026-11-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0112",
+  "quantity": 772,
+  "reorder_level": 141,
+  "unit_cost": 25.75,
+  "last_restock": "2026-10-31T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0118",
+  "quantity": 230,
+  "reorder_level": 96,
+  "unit_cost": 77.85,
+  "last_restock": "2026-08-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0117",
+  "quantity": 724,
+  "reorder_level": 56,
+  "unit_cost": 141.3,
+  "last_restock": "2026-08-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0049",
+  "quantity": 474,
+  "reorder_level": 34,
+  "unit_cost": 7.32,
+  "last_restock": "2026-09-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0124",
+  "quantity": 422,
+  "reorder_level": 126,
+  "unit_cost": 52.84,
+  "last_restock": "2026-09-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0011",
+  "quantity": 542,
+  "reorder_level": 54,
+  "unit_cost": 48.78,
+  "last_restock": "2026-10-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0088",
+  "quantity": 248,
+  "reorder_level": 85,
+  "unit_cost": 8.57,
+  "last_restock": "2026-11-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0085",
+  "quantity": 338,
+  "reorder_level": 40,
+  "unit_cost": 221.09,
+  "last_restock": "2026-08-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0127",
+  "quantity": 460,
+  "reorder_level": 114,
+  "unit_cost": 336.96,
+  "last_restock": "2026-11-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0070",
+  "quantity": 548,
+  "reorder_level": 68,
+  "unit_cost": 406.15,
+  "last_restock": "2026-11-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0138",
+  "quantity": 274,
+  "reorder_level": 116,
+  "unit_cost": 451.81,
+  "last_restock": "2026-09-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0084",
+  "quantity": 619,
+  "reorder_level": 30,
+  "unit_cost": 35.45,
+  "last_restock": "2026-08-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0111",
+  "quantity": 74,
+  "reorder_level": 68,
+  "unit_cost": 40.78,
+  "last_restock": "2026-08-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0045",
+  "quantity": 779,
+  "reorder_level": 75,
+  "unit_cost": 83.03,
+  "last_restock": "2026-09-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0140",
+  "quantity": 213,
+  "reorder_level": 105,
+  "unit_cost": 18.74,
+  "last_restock": "2026-10-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0023",
+  "quantity": 15,
+  "reorder_level": 74,
+  "unit_cost": 542.31,
+  "last_restock": "2026-08-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0069",
+  "quantity": 194,
+  "reorder_level": 50,
+  "unit_cost": 77.36,
+  "last_restock": "2026-08-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0051",
+  "quantity": 772,
+  "reorder_level": 142,
+  "unit_cost": 477.43,
+  "last_restock": "2026-08-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0068",
+  "quantity": 248,
+  "reorder_level": 72,
+  "unit_cost": 11.21,
+  "last_restock": "2026-10-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0141",
+  "quantity": 245,
+  "reorder_level": 102,
+  "unit_cost": 223.84,
+  "last_restock": "2026-08-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0094",
+  "quantity": 289,
+  "reorder_level": 117,
+  "unit_cost": 41.51,
+  "last_restock": "2026-10-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0029",
+  "quantity": 546,
+  "reorder_level": 111,
+  "unit_cost": 475.7,
+  "last_restock": "2026-10-22T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0147",
+  "quantity": 267,
+  "reorder_level": 112,
+  "unit_cost": 215.28,
+  "last_restock": "2026-09-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0097",
+  "quantity": 509,
+  "reorder_level": 139,
+  "unit_cost": 53.29,
+  "last_restock": "2026-11-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0003",
+  "quantity": 739,
+  "reorder_level": 140,
+  "unit_cost": 20.39,
+  "last_restock": "2026-08-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0039",
+  "quantity": 327,
+  "reorder_level": 72,
+  "unit_cost": 344.48,
+  "last_restock": "2026-10-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0060",
+  "quantity": 320,
+  "reorder_level": 125,
+  "unit_cost": 70.71,
+  "last_restock": "2026-11-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0087",
+  "quantity": 576,
+  "reorder_level": 76,
+  "unit_cost": 78.05,
+  "last_restock": "2026-08-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0093",
+  "quantity": 149,
+  "reorder_level": 24,
+  "unit_cost": 386.81,
+  "last_restock": "2026-10-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0126",
+  "quantity": 566,
+  "reorder_level": 126,
+  "unit_cost": 41.17,
+  "last_restock": "2026-10-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0055",
+  "quantity": 156,
+  "reorder_level": 70,
+  "unit_cost": 413.05,
+  "last_restock": "2026-10-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0128",
+  "quantity": 235,
+  "reorder_level": 117,
+  "unit_cost": 9.16,
+  "last_restock": "2026-09-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0123",
+  "quantity": 251,
+  "reorder_level": 147,
+  "unit_cost": 9.49,
+  "last_restock": "2026-09-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0030",
+  "quantity": 670,
+  "reorder_level": 106,
+  "unit_cost": 32.14,
+  "last_restock": "2026-10-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0032",
+  "quantity": 781,
+  "reorder_level": 145,
+  "unit_cost": 167.29,
+  "last_restock": "2026-08-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0059",
+  "quantity": 657,
+  "reorder_level": 145,
+  "unit_cost": 246.71,
+  "last_restock": "2026-10-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-05",
+  "sku": "SKU-0114",
+  "quantity": 172,
+  "reorder_level": 110,
+  "unit_cost": 32.86,
+  "last_restock": "2026-11-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0036",
+  "quantity": 470,
+  "reorder_level": 82,
+  "unit_cost": 349.05,
+  "last_restock": "2026-09-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0140",
+  "quantity": 231,
+  "reorder_level": 96,
+  "unit_cost": 18.74,
+  "last_restock": "2026-09-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0126",
+  "quantity": 82,
+  "reorder_level": 28,
+  "unit_cost": 41.17,
+  "last_restock": "2026-11-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0048",
+  "quantity": 415,
+  "reorder_level": 117,
+  "unit_cost": 107.24,
+  "last_restock": "2026-10-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0139",
+  "quantity": 565,
+  "reorder_level": 141,
+  "unit_cost": 12.87,
+  "last_restock": "2026-11-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0016",
+  "quantity": 652,
+  "reorder_level": 22,
+  "unit_cost": 582.42,
+  "last_restock": "2026-09-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0135",
+  "quantity": 175,
+  "reorder_level": 41,
+  "unit_cost": 50.74,
+  "last_restock": "2026-09-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0009",
+  "quantity": 444,
+  "reorder_level": 104,
+  "unit_cost": 154.98,
+  "last_restock": "2026-09-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0020",
+  "quantity": 97,
+  "reorder_level": 30,
+  "unit_cost": 292.95,
+  "last_restock": "2026-11-01T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0013",
+  "quantity": 216,
+  "reorder_level": 141,
+  "unit_cost": 28.43,
+  "last_restock": "2026-10-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0002",
+  "quantity": 47,
+  "reorder_level": 39,
+  "unit_cost": 123.54,
+  "last_restock": "2026-09-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0106",
+  "quantity": 287,
+  "reorder_level": 28,
+  "unit_cost": 7.01,
+  "last_restock": "2026-11-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0150",
+  "quantity": 322,
+  "reorder_level": 24,
+  "unit_cost": 113.07,
+  "last_restock": "2026-11-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0060",
+  "quantity": 601,
+  "reorder_level": 56,
+  "unit_cost": 70.71,
+  "last_restock": "2026-08-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0018",
+  "quantity": 729,
+  "reorder_level": 121,
+  "unit_cost": 78.85,
+  "last_restock": "2026-08-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0039",
+  "quantity": 78,
+  "reorder_level": 96,
+  "unit_cost": 344.48,
+  "last_restock": "2026-11-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0003",
+  "quantity": 577,
+  "reorder_level": 81,
+  "unit_cost": 20.39,
+  "last_restock": "2026-09-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0056",
+  "quantity": 398,
+  "reorder_level": 104,
+  "unit_cost": 32.77,
+  "last_restock": "2026-10-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0130",
+  "quantity": 773,
+  "reorder_level": 55,
+  "unit_cost": 486.37,
+  "last_restock": "2026-08-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0117",
+  "quantity": 705,
+  "reorder_level": 40,
+  "unit_cost": 141.3,
+  "last_restock": "2026-09-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0096",
+  "quantity": 763,
+  "reorder_level": 108,
+  "unit_cost": 126.69,
+  "last_restock": "2026-11-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0145",
+  "quantity": 100,
+  "reorder_level": 131,
+  "unit_cost": 387.86,
+  "last_restock": "2026-11-01T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0124",
+  "quantity": 77,
+  "reorder_level": 107,
+  "unit_cost": 52.84,
+  "last_restock": "2026-09-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0085",
+  "quantity": 787,
+  "reorder_level": 121,
+  "unit_cost": 221.09,
+  "last_restock": "2026-08-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0063",
+  "quantity": 334,
+  "reorder_level": 27,
+  "unit_cost": 480.28,
+  "last_restock": "2026-09-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0134",
+  "quantity": 279,
+  "reorder_level": 135,
+  "unit_cost": 34.14,
+  "last_restock": "2026-09-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0001",
+  "quantity": 233,
+  "reorder_level": 111,
+  "unit_cost": 58.13,
+  "last_restock": "2026-09-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0069",
+  "quantity": 384,
+  "reorder_level": 130,
+  "unit_cost": 77.36,
+  "last_restock": "2026-11-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0071",
+  "quantity": 696,
+  "reorder_level": 117,
+  "unit_cost": 208.35,
+  "last_restock": "2026-11-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0053",
+  "quantity": 790,
+  "reorder_level": 95,
+  "unit_cost": 390.7,
+  "last_restock": "2026-08-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0149",
+  "quantity": 252,
+  "reorder_level": 38,
+  "unit_cost": 164.48,
+  "last_restock": "2026-11-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0125",
+  "quantity": 274,
+  "reorder_level": 59,
+  "unit_cost": 108.99,
+  "last_restock": "2026-10-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0068",
+  "quantity": 728,
+  "reorder_level": 59,
+  "unit_cost": 11.21,
+  "last_restock": "2026-08-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0093",
+  "quantity": 398,
+  "reorder_level": 101,
+  "unit_cost": 386.81,
+  "last_restock": "2026-10-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0138",
+  "quantity": 109,
+  "reorder_level": 43,
+  "unit_cost": 451.81,
+  "last_restock": "2026-11-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0123",
+  "quantity": 315,
+  "reorder_level": 133,
+  "unit_cost": 9.49,
+  "last_restock": "2026-10-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0037",
+  "quantity": 779,
+  "reorder_level": 89,
+  "unit_cost": 156.55,
+  "last_restock": "2026-11-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0119",
+  "quantity": 135,
+  "reorder_level": 42,
+  "unit_cost": 365.89,
+  "last_restock": "2026-11-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0065",
+  "quantity": 441,
+  "reorder_level": 134,
+  "unit_cost": 47.67,
+  "last_restock": "2026-09-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0105",
+  "quantity": 568,
+  "reorder_level": 124,
+  "unit_cost": 34.94,
+  "last_restock": "2026-11-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0090",
+  "quantity": 26,
+  "reorder_level": 42,
+  "unit_cost": 472.7,
+  "last_restock": "2026-10-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0087",
+  "quantity": 567,
+  "reorder_level": 43,
+  "unit_cost": 78.05,
+  "last_restock": "2026-09-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0133",
+  "quantity": 612,
+  "reorder_level": 103,
+  "unit_cost": 397.75,
+  "last_restock": "2026-08-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0104",
+  "quantity": 394,
+  "reorder_level": 23,
+  "unit_cost": 59.26,
+  "last_restock": "2026-10-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0023",
+  "quantity": 423,
+  "reorder_level": 119,
+  "unit_cost": 542.31,
+  "last_restock": "2026-08-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0014",
+  "quantity": 86,
+  "reorder_level": 82,
+  "unit_cost": 200.61,
+  "last_restock": "2026-09-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0141",
+  "quantity": 533,
+  "reorder_level": 63,
+  "unit_cost": 223.84,
+  "last_restock": "2026-09-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0118",
+  "quantity": 389,
+  "reorder_level": 63,
+  "unit_cost": 77.85,
+  "last_restock": "2026-11-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0142",
+  "quantity": 275,
+  "reorder_level": 97,
+  "unit_cost": 147.93,
+  "last_restock": "2026-10-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0031",
+  "quantity": 504,
+  "reorder_level": 57,
+  "unit_cost": 36.3,
+  "last_restock": "2026-11-22T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0025",
+  "quantity": 171,
+  "reorder_level": 131,
+  "unit_cost": 173.05,
+  "last_restock": "2026-10-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0080",
+  "quantity": 431,
+  "reorder_level": 96,
+  "unit_cost": 53.35,
+  "last_restock": "2026-09-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0103",
+  "quantity": 78,
+  "reorder_level": 112,
+  "unit_cost": 63.94,
+  "last_restock": "2026-10-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0033",
+  "quantity": 252,
+  "reorder_level": 146,
+  "unit_cost": 153.56,
+  "last_restock": "2026-09-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0046",
+  "quantity": 631,
+  "reorder_level": 70,
+  "unit_cost": 133.05,
+  "last_restock": "2026-10-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0035",
+  "quantity": 109,
+  "reorder_level": 54,
+  "unit_cost": 57.02,
+  "last_restock": "2026-10-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0051",
+  "quantity": 6,
+  "reorder_level": 121,
+  "unit_cost": 477.43,
+  "last_restock": "2026-10-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0011",
+  "quantity": 635,
+  "reorder_level": 117,
+  "unit_cost": 48.78,
+  "last_restock": "2026-08-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0147",
+  "quantity": 337,
+  "reorder_level": 132,
+  "unit_cost": 215.28,
+  "last_restock": "2026-10-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-06",
+  "sku": "SKU-0052",
+  "quantity": 440,
+  "reorder_level": 54,
+  "unit_cost": 146.92,
+  "last_restock": "2026-10-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0083",
+  "quantity": 653,
+  "reorder_level": 41,
+  "unit_cost": 623.19,
+  "last_restock": "2026-11-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0052",
+  "quantity": 787,
+  "reorder_level": 83,
+  "unit_cost": 146.92,
+  "last_restock": "2026-09-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0123",
+  "quantity": 680,
+  "reorder_level": 110,
+  "unit_cost": 9.49,
+  "last_restock": "2026-11-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0081",
+  "quantity": 662,
+  "reorder_level": 31,
+  "unit_cost": 22.4,
+  "last_restock": "2026-09-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0046",
+  "quantity": 660,
+  "reorder_level": 122,
+  "unit_cost": 133.05,
+  "last_restock": "2026-08-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0102",
+  "quantity": 339,
+  "reorder_level": 130,
+  "unit_cost": 425.97,
+  "last_restock": "2026-11-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0082",
+  "quantity": 10,
+  "reorder_level": 45,
+  "unit_cost": 272.21,
+  "last_restock": "2026-10-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0075",
+  "quantity": 227,
+  "reorder_level": 150,
+  "unit_cost": 359.86,
+  "last_restock": "2026-08-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0126",
+  "quantity": 531,
+  "reorder_level": 76,
+  "unit_cost": 41.17,
+  "last_restock": "2026-10-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0063",
+  "quantity": 383,
+  "reorder_level": 120,
+  "unit_cost": 480.28,
+  "last_restock": "2026-10-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0084",
+  "quantity": 790,
+  "reorder_level": 148,
+  "unit_cost": 35.45,
+  "last_restock": "2026-11-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0097",
+  "quantity": 353,
+  "reorder_level": 26,
+  "unit_cost": 53.29,
+  "last_restock": "2026-09-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0072",
+  "quantity": 107,
+  "reorder_level": 95,
+  "unit_cost": 83.68,
+  "last_restock": "2026-10-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0101",
+  "quantity": 87,
+  "reorder_level": 49,
+  "unit_cost": 36.33,
+  "last_restock": "2026-08-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0094",
+  "quantity": 747,
+  "reorder_level": 56,
+  "unit_cost": 41.51,
+  "last_restock": "2026-10-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0030",
+  "quantity": 319,
+  "reorder_level": 107,
+  "unit_cost": 32.14,
+  "last_restock": "2026-10-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0149",
+  "quantity": 211,
+  "reorder_level": 143,
+  "unit_cost": 164.48,
+  "last_restock": "2026-10-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0047",
+  "quantity": 487,
+  "reorder_level": 44,
+  "unit_cost": 150.36,
+  "last_restock": "2026-10-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0007",
+  "quantity": 739,
+  "reorder_level": 135,
+  "unit_cost": 214.36,
+  "last_restock": "2026-10-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0119",
+  "quantity": 68,
+  "reorder_level": 96,
+  "unit_cost": 365.89,
+  "last_restock": "2026-11-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0054",
+  "quantity": 727,
+  "reorder_level": 49,
+  "unit_cost": 78.04,
+  "last_restock": "2026-11-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0113",
+  "quantity": 351,
+  "reorder_level": 47,
+  "unit_cost": 536.99,
+  "last_restock": "2026-09-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0143",
+  "quantity": 168,
+  "reorder_level": 82,
+  "unit_cost": 62.63,
+  "last_restock": "2026-09-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0107",
+  "quantity": 178,
+  "reorder_level": 60,
+  "unit_cost": 32.16,
+  "last_restock": "2026-10-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0089",
+  "quantity": 573,
+  "reorder_level": 129,
+  "unit_cost": 97.75,
+  "last_restock": "2026-10-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0009",
+  "quantity": 237,
+  "reorder_level": 123,
+  "unit_cost": 154.98,
+  "last_restock": "2026-09-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0105",
+  "quantity": 188,
+  "reorder_level": 67,
+  "unit_cost": 34.94,
+  "last_restock": "2026-09-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0109",
+  "quantity": 673,
+  "reorder_level": 130,
+  "unit_cost": 58.13,
+  "last_restock": "2026-10-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0145",
+  "quantity": 29,
+  "reorder_level": 70,
+  "unit_cost": 387.86,
+  "last_restock": "2026-10-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0122",
+  "quantity": 606,
+  "reorder_level": 129,
+  "unit_cost": 246.36,
+  "last_restock": "2026-10-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0053",
+  "quantity": 4,
+  "reorder_level": 74,
+  "unit_cost": 390.7,
+  "last_restock": "2026-11-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0087",
+  "quantity": 285,
+  "reorder_level": 36,
+  "unit_cost": 78.05,
+  "last_restock": "2026-09-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0064",
+  "quantity": 104,
+  "reorder_level": 67,
+  "unit_cost": 109.07,
+  "last_restock": "2026-10-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0018",
+  "quantity": 333,
+  "reorder_level": 70,
+  "unit_cost": 78.85,
+  "last_restock": "2026-10-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0144",
+  "quantity": 116,
+  "reorder_level": 87,
+  "unit_cost": 164.88,
+  "last_restock": "2026-09-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0039",
+  "quantity": 501,
+  "reorder_level": 100,
+  "unit_cost": 344.48,
+  "last_restock": "2026-09-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0031",
+  "quantity": 397,
+  "reorder_level": 120,
+  "unit_cost": 36.3,
+  "last_restock": "2026-09-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0033",
+  "quantity": 116,
+  "reorder_level": 109,
+  "unit_cost": 153.56,
+  "last_restock": "2026-10-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0085",
+  "quantity": 468,
+  "reorder_level": 64,
+  "unit_cost": 221.09,
+  "last_restock": "2026-08-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0020",
+  "quantity": 689,
+  "reorder_level": 96,
+  "unit_cost": 292.95,
+  "last_restock": "2026-08-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0092",
+  "quantity": 629,
+  "reorder_level": 41,
+  "unit_cost": 20.9,
+  "last_restock": "2026-09-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0055",
+  "quantity": 137,
+  "reorder_level": 100,
+  "unit_cost": 413.05,
+  "last_restock": "2026-11-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0121",
+  "quantity": 244,
+  "reorder_level": 98,
+  "unit_cost": 68.48,
+  "last_restock": "2026-11-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0049",
+  "quantity": 187,
+  "reorder_level": 115,
+  "unit_cost": 7.32,
+  "last_restock": "2026-09-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0010",
+  "quantity": 144,
+  "reorder_level": 150,
+  "unit_cost": 303.82,
+  "last_restock": "2026-10-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0058",
+  "quantity": 428,
+  "reorder_level": 55,
+  "unit_cost": 64.2,
+  "last_restock": "2026-09-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0077",
+  "quantity": 392,
+  "reorder_level": 128,
+  "unit_cost": 30.08,
+  "last_restock": "2026-11-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0062",
+  "quantity": 498,
+  "reorder_level": 64,
+  "unit_cost": 68.65,
+  "last_restock": "2026-09-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0128",
+  "quantity": 170,
+  "reorder_level": 145,
+  "unit_cost": 9.16,
+  "last_restock": "2026-10-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0134",
+  "quantity": 143,
+  "reorder_level": 67,
+  "unit_cost": 34.14,
+  "last_restock": "2026-10-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0069",
+  "quantity": 461,
+  "reorder_level": 33,
+  "unit_cost": 77.36,
+  "last_restock": "2026-08-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0065",
+  "quantity": 367,
+  "reorder_level": 22,
+  "unit_cost": 47.67,
+  "last_restock": "2026-09-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0142",
+  "quantity": 139,
+  "reorder_level": 69,
+  "unit_cost": 147.93,
+  "last_restock": "2026-08-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0130",
+  "quantity": 393,
+  "reorder_level": 149,
+  "unit_cost": 486.37,
+  "last_restock": "2026-09-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0070",
+  "quantity": 506,
+  "reorder_level": 124,
+  "unit_cost": 406.15,
+  "last_restock": "2026-09-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0005",
+  "quantity": 503,
+  "reorder_level": 126,
+  "unit_cost": 232.82,
+  "last_restock": "2026-09-01T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0133",
+  "quantity": 454,
+  "reorder_level": 145,
+  "unit_cost": 397.75,
+  "last_restock": "2026-11-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0090",
+  "quantity": 84,
+  "reorder_level": 27,
+  "unit_cost": 472.7,
+  "last_restock": "2026-08-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0100",
+  "quantity": 779,
+  "reorder_level": 76,
+  "unit_cost": 173.66,
+  "last_restock": "2026-10-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-07",
+  "sku": "SKU-0104",
+  "quantity": 33,
+  "reorder_level": 90,
+  "unit_cost": 59.26,
+  "last_restock": "2026-11-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0138",
+  "quantity": 296,
+  "reorder_level": 88,
+  "unit_cost": 451.81,
+  "last_restock": "2026-08-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0074",
+  "quantity": 526,
+  "reorder_level": 44,
+  "unit_cost": 345.53,
+  "last_restock": "2026-11-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0044",
+  "quantity": 768,
+  "reorder_level": 125,
+  "unit_cost": 58.72,
+  "last_restock": "2026-08-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0118",
+  "quantity": 60,
+  "reorder_level": 90,
+  "unit_cost": 77.85,
+  "last_restock": "2026-08-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0145",
+  "quantity": 671,
+  "reorder_level": 52,
+  "unit_cost": 387.86,
+  "last_restock": "2026-09-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0127",
+  "quantity": 135,
+  "reorder_level": 83,
+  "unit_cost": 336.96,
+  "last_restock": "2026-11-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0141",
+  "quantity": 728,
+  "reorder_level": 102,
+  "unit_cost": 223.84,
+  "last_restock": "2026-08-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0131",
+  "quantity": 253,
+  "reorder_level": 120,
+  "unit_cost": 22.65,
+  "last_restock": "2026-09-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0029",
+  "quantity": 145,
+  "reorder_level": 88,
+  "unit_cost": 475.7,
+  "last_restock": "2026-09-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0030",
+  "quantity": 424,
+  "reorder_level": 116,
+  "unit_cost": 32.14,
+  "last_restock": "2026-10-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0069",
+  "quantity": 77,
+  "reorder_level": 43,
+  "unit_cost": 77.36,
+  "last_restock": "2026-10-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0094",
+  "quantity": 527,
+  "reorder_level": 91,
+  "unit_cost": 41.51,
+  "last_restock": "2026-09-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0011",
+  "quantity": 377,
+  "reorder_level": 136,
+  "unit_cost": 48.78,
+  "last_restock": "2026-09-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0113",
+  "quantity": 335,
+  "reorder_level": 20,
+  "unit_cost": 536.99,
+  "last_restock": "2026-08-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0056",
+  "quantity": 792,
+  "reorder_level": 43,
+  "unit_cost": 32.77,
+  "last_restock": "2026-08-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0109",
+  "quantity": 469,
+  "reorder_level": 111,
+  "unit_cost": 58.13,
+  "last_restock": "2026-08-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0027",
+  "quantity": 64,
+  "reorder_level": 121,
+  "unit_cost": 37.16,
+  "last_restock": "2026-11-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0064",
+  "quantity": 439,
+  "reorder_level": 74,
+  "unit_cost": 109.07,
+  "last_restock": "2026-09-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0077",
+  "quantity": 274,
+  "reorder_level": 102,
+  "unit_cost": 30.08,
+  "last_restock": "2026-08-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0009",
+  "quantity": 290,
+  "reorder_level": 106,
+  "unit_cost": 154.98,
+  "last_restock": "2026-09-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0116",
+  "quantity": 591,
+  "reorder_level": 53,
+  "unit_cost": 319.93,
+  "last_restock": "2026-09-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0068",
+  "quantity": 496,
+  "reorder_level": 107,
+  "unit_cost": 11.21,
+  "last_restock": "2026-08-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0090",
+  "quantity": 698,
+  "reorder_level": 32,
+  "unit_cost": 472.7,
+  "last_restock": "2026-11-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0111",
+  "quantity": 101,
+  "reorder_level": 137,
+  "unit_cost": 40.78,
+  "last_restock": "2026-11-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0105",
+  "quantity": 127,
+  "reorder_level": 60,
+  "unit_cost": 34.94,
+  "last_restock": "2026-10-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0012",
+  "quantity": 467,
+  "reorder_level": 20,
+  "unit_cost": 625.28,
+  "last_restock": "2026-10-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0057",
+  "quantity": 207,
+  "reorder_level": 53,
+  "unit_cost": 108.83,
+  "last_restock": "2026-08-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0146",
+  "quantity": 665,
+  "reorder_level": 97,
+  "unit_cost": 600.33,
+  "last_restock": "2026-11-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0016",
+  "quantity": 280,
+  "reorder_level": 43,
+  "unit_cost": 582.42,
+  "last_restock": "2026-09-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0100",
+  "quantity": 369,
+  "reorder_level": 84,
+  "unit_cost": 173.66,
+  "last_restock": "2026-11-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0104",
+  "quantity": 380,
+  "reorder_level": 62,
+  "unit_cost": 59.26,
+  "last_restock": "2026-11-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0031",
+  "quantity": 405,
+  "reorder_level": 98,
+  "unit_cost": 36.3,
+  "last_restock": "2026-08-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0134",
+  "quantity": 716,
+  "reorder_level": 79,
+  "unit_cost": 34.14,
+  "last_restock": "2026-10-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0120",
+  "quantity": 671,
+  "reorder_level": 43,
+  "unit_cost": 315.39,
+  "last_restock": "2026-09-01T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0095",
+  "quantity": 97,
+  "reorder_level": 20,
+  "unit_cost": 149.34,
+  "last_restock": "2026-11-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0076",
+  "quantity": 488,
+  "reorder_level": 39,
+  "unit_cost": 35.59,
+  "last_restock": "2026-11-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0089",
+  "quantity": 607,
+  "reorder_level": 77,
+  "unit_cost": 97.75,
+  "last_restock": "2026-09-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0045",
+  "quantity": 696,
+  "reorder_level": 133,
+  "unit_cost": 83.03,
+  "last_restock": "2026-11-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0123",
+  "quantity": 8,
+  "reorder_level": 107,
+  "unit_cost": 9.49,
+  "last_restock": "2026-08-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0091",
+  "quantity": 123,
+  "reorder_level": 128,
+  "unit_cost": 82.31,
+  "last_restock": "2026-09-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0079",
+  "quantity": 135,
+  "reorder_level": 142,
+  "unit_cost": 253.5,
+  "last_restock": "2026-11-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0081",
+  "quantity": 234,
+  "reorder_level": 118,
+  "unit_cost": 22.4,
+  "last_restock": "2026-11-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0055",
+  "quantity": 748,
+  "reorder_level": 46,
+  "unit_cost": 413.05,
+  "last_restock": "2026-11-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0022",
+  "quantity": 320,
+  "reorder_level": 114,
+  "unit_cost": 618.29,
+  "last_restock": "2026-08-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0110",
+  "quantity": 306,
+  "reorder_level": 55,
+  "unit_cost": 461.98,
+  "last_restock": "2026-10-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0018",
+  "quantity": 792,
+  "reorder_level": 54,
+  "unit_cost": 78.85,
+  "last_restock": "2026-09-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0101",
+  "quantity": 693,
+  "reorder_level": 56,
+  "unit_cost": 36.33,
+  "last_restock": "2026-11-22T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0147",
+  "quantity": 543,
+  "reorder_level": 22,
+  "unit_cost": 215.28,
+  "last_restock": "2026-09-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0103",
+  "quantity": 665,
+  "reorder_level": 62,
+  "unit_cost": 63.94,
+  "last_restock": "2026-10-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0008",
+  "quantity": 359,
+  "reorder_level": 74,
+  "unit_cost": 183.64,
+  "last_restock": "2026-09-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0073",
+  "quantity": 766,
+  "reorder_level": 58,
+  "unit_cost": 47.06,
+  "last_restock": "2026-08-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0137",
+  "quantity": 421,
+  "reorder_level": 133,
+  "unit_cost": 19.07,
+  "last_restock": "2026-08-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0140",
+  "quantity": 222,
+  "reorder_level": 42,
+  "unit_cost": 18.74,
+  "last_restock": "2026-08-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0036",
+  "quantity": 102,
+  "reorder_level": 55,
+  "unit_cost": 349.05,
+  "last_restock": "2026-08-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0132",
+  "quantity": 126,
+  "reorder_level": 118,
+  "unit_cost": 96.47,
+  "last_restock": "2026-10-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0098",
+  "quantity": 439,
+  "reorder_level": 100,
+  "unit_cost": 181.11,
+  "last_restock": "2026-08-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0107",
+  "quantity": 143,
+  "reorder_level": 83,
+  "unit_cost": 32.16,
+  "last_restock": "2026-10-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0042",
+  "quantity": 660,
+  "reorder_level": 41,
+  "unit_cost": 162.4,
+  "last_restock": "2026-10-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0112",
+  "quantity": 566,
+  "reorder_level": 92,
+  "unit_cost": 25.75,
+  "last_restock": "2026-08-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-08",
+  "sku": "SKU-0038",
+  "quantity": 707,
+  "reorder_level": 26,
+  "unit_cost": 14.8,
+  "last_restock": "2026-08-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0078",
+  "quantity": 159,
+  "reorder_level": 103,
+  "unit_cost": 541.97,
+  "last_restock": "2026-10-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0053",
+  "quantity": 600,
+  "reorder_level": 36,
+  "unit_cost": 390.7,
+  "last_restock": "2026-10-22T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0133",
+  "quantity": 715,
+  "reorder_level": 131,
+  "unit_cost": 397.75,
+  "last_restock": "2026-08-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0131",
+  "quantity": 244,
+  "reorder_level": 34,
+  "unit_cost": 22.65,
+  "last_restock": "2026-10-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0049",
+  "quantity": 88,
+  "reorder_level": 131,
+  "unit_cost": 7.32,
+  "last_restock": "2026-11-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0101",
+  "quantity": 464,
+  "reorder_level": 34,
+  "unit_cost": 36.33,
+  "last_restock": "2026-10-22T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0076",
+  "quantity": 682,
+  "reorder_level": 64,
+  "unit_cost": 35.59,
+  "last_restock": "2026-11-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0014",
+  "quantity": 12,
+  "reorder_level": 55,
+  "unit_cost": 200.61,
+  "last_restock": "2026-09-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0062",
+  "quantity": 11,
+  "reorder_level": 61,
+  "unit_cost": 68.65,
+  "last_restock": "2026-09-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0127",
+  "quantity": 355,
+  "reorder_level": 86,
+  "unit_cost": 336.96,
+  "last_restock": "2026-11-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0099",
+  "quantity": 380,
+  "reorder_level": 52,
+  "unit_cost": 174.1,
+  "last_restock": "2026-08-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0029",
+  "quantity": 799,
+  "reorder_level": 88,
+  "unit_cost": 475.7,
+  "last_restock": "2026-08-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0142",
+  "quantity": 120,
+  "reorder_level": 27,
+  "unit_cost": 147.93,
+  "last_restock": "2026-10-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0128",
+  "quantity": 439,
+  "reorder_level": 89,
+  "unit_cost": 9.16,
+  "last_restock": "2026-09-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0019",
+  "quantity": 65,
+  "reorder_level": 87,
+  "unit_cost": 14.39,
+  "last_restock": "2026-08-31T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0004",
+  "quantity": 590,
+  "reorder_level": 39,
+  "unit_cost": 14.69,
+  "last_restock": "2026-09-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0093",
+  "quantity": 466,
+  "reorder_level": 150,
+  "unit_cost": 386.81,
+  "last_restock": "2026-10-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0082",
+  "quantity": 56,
+  "reorder_level": 147,
+  "unit_cost": 272.21,
+  "last_restock": "2026-08-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0034",
+  "quantity": 580,
+  "reorder_level": 62,
+  "unit_cost": 405.38,
+  "last_restock": "2026-10-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0100",
+  "quantity": 161,
+  "reorder_level": 85,
+  "unit_cost": 173.66,
+  "last_restock": "2026-08-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0108",
+  "quantity": 105,
+  "reorder_level": 49,
+  "unit_cost": 26.66,
+  "last_restock": "2026-11-01T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0094",
+  "quantity": 758,
+  "reorder_level": 150,
+  "unit_cost": 41.51,
+  "last_restock": "2026-11-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0045",
+  "quantity": 45,
+  "reorder_level": 23,
+  "unit_cost": 83.03,
+  "last_restock": "2026-10-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0098",
+  "quantity": 47,
+  "reorder_level": 140,
+  "unit_cost": 181.11,
+  "last_restock": "2026-10-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0061",
+  "quantity": 392,
+  "reorder_level": 58,
+  "unit_cost": 169.52,
+  "last_restock": "2026-11-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0123",
+  "quantity": 36,
+  "reorder_level": 127,
+  "unit_cost": 9.49,
+  "last_restock": "2026-11-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0140",
+  "quantity": 329,
+  "reorder_level": 83,
+  "unit_cost": 18.74,
+  "last_restock": "2026-10-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0010",
+  "quantity": 737,
+  "reorder_level": 101,
+  "unit_cost": 303.82,
+  "last_restock": "2026-10-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0003",
+  "quantity": 79,
+  "reorder_level": 115,
+  "unit_cost": 20.39,
+  "last_restock": "2026-11-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0144",
+  "quantity": 514,
+  "reorder_level": 33,
+  "unit_cost": 164.88,
+  "last_restock": "2026-11-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0009",
+  "quantity": 228,
+  "reorder_level": 31,
+  "unit_cost": 154.98,
+  "last_restock": "2026-10-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0002",
+  "quantity": 70,
+  "reorder_level": 139,
+  "unit_cost": 123.54,
+  "last_restock": "2026-08-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0132",
+  "quantity": 289,
+  "reorder_level": 99,
+  "unit_cost": 96.47,
+  "last_restock": "2026-10-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0028",
+  "quantity": 88,
+  "reorder_level": 136,
+  "unit_cost": 9.58,
+  "last_restock": "2026-11-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0006",
+  "quantity": 377,
+  "reorder_level": 71,
+  "unit_cost": 76.43,
+  "last_restock": "2026-10-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0008",
+  "quantity": 577,
+  "reorder_level": 97,
+  "unit_cost": 183.64,
+  "last_restock": "2026-08-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0102",
+  "quantity": 637,
+  "reorder_level": 82,
+  "unit_cost": 425.97,
+  "last_restock": "2026-10-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0051",
+  "quantity": 377,
+  "reorder_level": 146,
+  "unit_cost": 477.43,
+  "last_restock": "2026-08-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0065",
+  "quantity": 794,
+  "reorder_level": 70,
+  "unit_cost": 47.67,
+  "last_restock": "2026-08-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0037",
+  "quantity": 559,
+  "reorder_level": 82,
+  "unit_cost": 156.55,
+  "last_restock": "2026-11-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0081",
+  "quantity": 6,
+  "reorder_level": 124,
+  "unit_cost": 22.4,
+  "last_restock": "2026-11-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0092",
+  "quantity": 238,
+  "reorder_level": 108,
+  "unit_cost": 20.9,
+  "last_restock": "2026-09-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0112",
+  "quantity": 710,
+  "reorder_level": 22,
+  "unit_cost": 25.75,
+  "last_restock": "2026-10-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0124",
+  "quantity": 1,
+  "reorder_level": 116,
+  "unit_cost": 52.84,
+  "last_restock": "2026-08-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0054",
+  "quantity": 755,
+  "reorder_level": 98,
+  "unit_cost": 78.04,
+  "last_restock": "2026-11-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0055",
+  "quantity": 210,
+  "reorder_level": 80,
+  "unit_cost": 413.05,
+  "last_restock": "2026-10-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0090",
+  "quantity": 503,
+  "reorder_level": 35,
+  "unit_cost": 472.7,
+  "last_restock": "2026-11-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0052",
+  "quantity": 728,
+  "reorder_level": 91,
+  "unit_cost": 146.92,
+  "last_restock": "2026-11-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0011",
+  "quantity": 44,
+  "reorder_level": 79,
+  "unit_cost": 48.78,
+  "last_restock": "2026-08-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0148",
+  "quantity": 532,
+  "reorder_level": 125,
+  "unit_cost": 316.4,
+  "last_restock": "2026-09-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0069",
+  "quantity": 381,
+  "reorder_level": 137,
+  "unit_cost": 77.36,
+  "last_restock": "2026-08-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0147",
+  "quantity": 86,
+  "reorder_level": 44,
+  "unit_cost": 215.28,
+  "last_restock": "2026-09-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0079",
+  "quantity": 136,
+  "reorder_level": 120,
+  "unit_cost": 253.5,
+  "last_restock": "2026-11-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0020",
+  "quantity": 606,
+  "reorder_level": 35,
+  "unit_cost": 292.95,
+  "last_restock": "2026-10-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0036",
+  "quantity": 678,
+  "reorder_level": 53,
+  "unit_cost": 349.05,
+  "last_restock": "2026-10-31T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0114",
+  "quantity": 298,
+  "reorder_level": 86,
+  "unit_cost": 32.86,
+  "last_restock": "2026-08-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0040",
+  "quantity": 322,
+  "reorder_level": 120,
+  "unit_cost": 127.62,
+  "last_restock": "2026-09-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0095",
+  "quantity": 753,
+  "reorder_level": 103,
+  "unit_cost": 149.34,
+  "last_restock": "2026-10-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0066",
+  "quantity": 463,
+  "reorder_level": 89,
+  "unit_cost": 334.03,
+  "last_restock": "2026-11-01T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-09",
+  "sku": "SKU-0027",
+  "quantity": 76,
+  "reorder_level": 71,
+  "unit_cost": 37.16,
+  "last_restock": "2026-11-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0150",
+  "quantity": 660,
+  "reorder_level": 41,
+  "unit_cost": 113.07,
+  "last_restock": "2026-09-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0028",
+  "quantity": 600,
+  "reorder_level": 86,
+  "unit_cost": 9.58,
+  "last_restock": "2026-08-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0040",
+  "quantity": 76,
+  "reorder_level": 25,
+  "unit_cost": 127.62,
+  "last_restock": "2026-11-22T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0149",
+  "quantity": 202,
+  "reorder_level": 133,
+  "unit_cost": 164.48,
+  "last_restock": "2026-08-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0043",
+  "quantity": 131,
+  "reorder_level": 43,
+  "unit_cost": 57.88,
+  "last_restock": "2026-08-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0116",
+  "quantity": 339,
+  "reorder_level": 51,
+  "unit_cost": 319.93,
+  "last_restock": "2026-11-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0120",
+  "quantity": 472,
+  "reorder_level": 32,
+  "unit_cost": 315.39,
+  "last_restock": "2026-11-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0081",
+  "quantity": 587,
+  "reorder_level": 130,
+  "unit_cost": 22.4,
+  "last_restock": "2026-08-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0105",
+  "quantity": 741,
+  "reorder_level": 121,
+  "unit_cost": 34.94,
+  "last_restock": "2026-09-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0031",
+  "quantity": 30,
+  "reorder_level": 117,
+  "unit_cost": 36.3,
+  "last_restock": "2026-09-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0138",
+  "quantity": 436,
+  "reorder_level": 64,
+  "unit_cost": 451.81,
+  "last_restock": "2026-10-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0092",
+  "quantity": 219,
+  "reorder_level": 67,
+  "unit_cost": 20.9,
+  "last_restock": "2026-10-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0054",
+  "quantity": 286,
+  "reorder_level": 134,
+  "unit_cost": 78.04,
+  "last_restock": "2026-08-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0145",
+  "quantity": 152,
+  "reorder_level": 28,
+  "unit_cost": 387.86,
+  "last_restock": "2026-09-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0079",
+  "quantity": 634,
+  "reorder_level": 82,
+  "unit_cost": 253.5,
+  "last_restock": "2026-09-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0119",
+  "quantity": 302,
+  "reorder_level": 147,
+  "unit_cost": 365.89,
+  "last_restock": "2026-10-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0068",
+  "quantity": 563,
+  "reorder_level": 142,
+  "unit_cost": 11.21,
+  "last_restock": "2026-11-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0141",
+  "quantity": 89,
+  "reorder_level": 91,
+  "unit_cost": 223.84,
+  "last_restock": "2026-10-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0024",
+  "quantity": 140,
+  "reorder_level": 127,
+  "unit_cost": 239.13,
+  "last_restock": "2026-11-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0041",
+  "quantity": 658,
+  "reorder_level": 83,
+  "unit_cost": 194.61,
+  "last_restock": "2026-09-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0078",
+  "quantity": 556,
+  "reorder_level": 24,
+  "unit_cost": 541.97,
+  "last_restock": "2026-10-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0011",
+  "quantity": 800,
+  "reorder_level": 111,
+  "unit_cost": 48.78,
+  "last_restock": "2026-09-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0056",
+  "quantity": 557,
+  "reorder_level": 144,
+  "unit_cost": 32.77,
+  "last_restock": "2026-10-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0107",
+  "quantity": 579,
+  "reorder_level": 148,
+  "unit_cost": 32.16,
+  "last_restock": "2026-10-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0110",
+  "quantity": 397,
+  "reorder_level": 89,
+  "unit_cost": 461.98,
+  "last_restock": "2026-11-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0042",
+  "quantity": 26,
+  "reorder_level": 101,
+  "unit_cost": 162.4,
+  "last_restock": "2026-09-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0019",
+  "quantity": 224,
+  "reorder_level": 27,
+  "unit_cost": 14.39,
+  "last_restock": "2026-08-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0012",
+  "quantity": 797,
+  "reorder_level": 91,
+  "unit_cost": 625.28,
+  "last_restock": "2026-11-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0139",
+  "quantity": 483,
+  "reorder_level": 111,
+  "unit_cost": 12.87,
+  "last_restock": "2026-08-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0032",
+  "quantity": 598,
+  "reorder_level": 79,
+  "unit_cost": 167.29,
+  "last_restock": "2026-11-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0046",
+  "quantity": 102,
+  "reorder_level": 83,
+  "unit_cost": 133.05,
+  "last_restock": "2026-09-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0051",
+  "quantity": 246,
+  "reorder_level": 88,
+  "unit_cost": 477.43,
+  "last_restock": "2026-09-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0066",
+  "quantity": 754,
+  "reorder_level": 34,
+  "unit_cost": 334.03,
+  "last_restock": "2026-08-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0007",
+  "quantity": 224,
+  "reorder_level": 119,
+  "unit_cost": 214.36,
+  "last_restock": "2026-10-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0087",
+  "quantity": 177,
+  "reorder_level": 65,
+  "unit_cost": 78.05,
+  "last_restock": "2026-10-31T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0039",
+  "quantity": 606,
+  "reorder_level": 101,
+  "unit_cost": 344.48,
+  "last_restock": "2026-08-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0034",
+  "quantity": 755,
+  "reorder_level": 111,
+  "unit_cost": 405.38,
+  "last_restock": "2026-08-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0142",
+  "quantity": 605,
+  "reorder_level": 27,
+  "unit_cost": 147.93,
+  "last_restock": "2026-09-01T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0023",
+  "quantity": 717,
+  "reorder_level": 110,
+  "unit_cost": 542.31,
+  "last_restock": "2026-09-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0004",
+  "quantity": 577,
+  "reorder_level": 56,
+  "unit_cost": 14.69,
+  "last_restock": "2026-09-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0052",
+  "quantity": 192,
+  "reorder_level": 146,
+  "unit_cost": 146.92,
+  "last_restock": "2026-09-22T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0058",
+  "quantity": 316,
+  "reorder_level": 64,
+  "unit_cost": 64.2,
+  "last_restock": "2026-09-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0072",
+  "quantity": 38,
+  "reorder_level": 43,
+  "unit_cost": 83.68,
+  "last_restock": "2026-11-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0096",
+  "quantity": 238,
+  "reorder_level": 76,
+  "unit_cost": 126.69,
+  "last_restock": "2026-11-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0071",
+  "quantity": 539,
+  "reorder_level": 142,
+  "unit_cost": 208.35,
+  "last_restock": "2026-11-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0121",
+  "quantity": 339,
+  "reorder_level": 71,
+  "unit_cost": 68.48,
+  "last_restock": "2026-08-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0013",
+  "quantity": 133,
+  "reorder_level": 107,
+  "unit_cost": 28.43,
+  "last_restock": "2026-08-31T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0060",
+  "quantity": 181,
+  "reorder_level": 102,
+  "unit_cost": 70.71,
+  "last_restock": "2026-11-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0014",
+  "quantity": 22,
+  "reorder_level": 57,
+  "unit_cost": 200.61,
+  "last_restock": "2026-09-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0018",
+  "quantity": 721,
+  "reorder_level": 56,
+  "unit_cost": 78.85,
+  "last_restock": "2026-08-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0016",
+  "quantity": 113,
+  "reorder_level": 113,
+  "unit_cost": 582.42,
+  "last_restock": "2026-11-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0002",
+  "quantity": 382,
+  "reorder_level": 121,
+  "unit_cost": 123.54,
+  "last_restock": "2026-09-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0008",
+  "quantity": 103,
+  "reorder_level": 106,
+  "unit_cost": 183.64,
+  "last_restock": "2026-10-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0029",
+  "quantity": 330,
+  "reorder_level": 54,
+  "unit_cost": 475.7,
+  "last_restock": "2026-11-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0017",
+  "quantity": 749,
+  "reorder_level": 131,
+  "unit_cost": 14.13,
+  "last_restock": "2026-08-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0026",
+  "quantity": 654,
+  "reorder_level": 144,
+  "unit_cost": 322.66,
+  "last_restock": "2026-09-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0126",
+  "quantity": 324,
+  "reorder_level": 64,
+  "unit_cost": 41.17,
+  "last_restock": "2026-09-01T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0048",
+  "quantity": 575,
+  "reorder_level": 111,
+  "unit_cost": 107.24,
+  "last_restock": "2026-11-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0088",
+  "quantity": 681,
+  "reorder_level": 64,
+  "unit_cost": 8.57,
+  "last_restock": "2026-10-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-10",
+  "sku": "SKU-0143",
+  "quantity": 314,
+  "reorder_level": 95,
+  "unit_cost": 62.63,
+  "last_restock": "2026-11-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0046",
+  "quantity": 267,
+  "reorder_level": 46,
+  "unit_cost": 133.05,
+  "last_restock": "2026-11-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0001",
+  "quantity": 350,
+  "reorder_level": 63,
+  "unit_cost": 58.13,
+  "last_restock": "2026-08-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0147",
+  "quantity": 384,
+  "reorder_level": 61,
+  "unit_cost": 215.28,
+  "last_restock": "2026-08-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0101",
+  "quantity": 76,
+  "reorder_level": 43,
+  "unit_cost": 36.33,
+  "last_restock": "2026-10-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0146",
+  "quantity": 608,
+  "reorder_level": 143,
+  "unit_cost": 600.33,
+  "last_restock": "2026-09-01T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0009",
+  "quantity": 31,
+  "reorder_level": 130,
+  "unit_cost": 154.98,
+  "last_restock": "2026-09-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0047",
+  "quantity": 168,
+  "reorder_level": 131,
+  "unit_cost": 150.36,
+  "last_restock": "2026-11-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0082",
+  "quantity": 54,
+  "reorder_level": 45,
+  "unit_cost": 272.21,
+  "last_restock": "2026-10-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0057",
+  "quantity": 210,
+  "reorder_level": 68,
+  "unit_cost": 108.83,
+  "last_restock": "2026-10-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0027",
+  "quantity": 713,
+  "reorder_level": 87,
+  "unit_cost": 37.16,
+  "last_restock": "2026-09-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0128",
+  "quantity": 288,
+  "reorder_level": 96,
+  "unit_cost": 9.16,
+  "last_restock": "2026-10-31T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0037",
+  "quantity": 98,
+  "reorder_level": 32,
+  "unit_cost": 156.55,
+  "last_restock": "2026-10-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0085",
+  "quantity": 585,
+  "reorder_level": 145,
+  "unit_cost": 221.09,
+  "last_restock": "2026-11-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0020",
+  "quantity": 55,
+  "reorder_level": 112,
+  "unit_cost": 292.95,
+  "last_restock": "2026-11-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0061",
+  "quantity": 437,
+  "reorder_level": 42,
+  "unit_cost": 169.52,
+  "last_restock": "2026-10-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0089",
+  "quantity": 677,
+  "reorder_level": 142,
+  "unit_cost": 97.75,
+  "last_restock": "2026-11-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0143",
+  "quantity": 99,
+  "reorder_level": 26,
+  "unit_cost": 62.63,
+  "last_restock": "2026-11-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0043",
+  "quantity": 174,
+  "reorder_level": 94,
+  "unit_cost": 57.88,
+  "last_restock": "2026-11-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0023",
+  "quantity": 484,
+  "reorder_level": 49,
+  "unit_cost": 542.31,
+  "last_restock": "2026-10-22T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0086",
+  "quantity": 407,
+  "reorder_level": 140,
+  "unit_cost": 72.9,
+  "last_restock": "2026-09-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0115",
+  "quantity": 676,
+  "reorder_level": 87,
+  "unit_cost": 273.14,
+  "last_restock": "2026-11-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0003",
+  "quantity": 657,
+  "reorder_level": 119,
+  "unit_cost": 20.39,
+  "last_restock": "2026-11-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0068",
+  "quantity": 379,
+  "reorder_level": 117,
+  "unit_cost": 11.21,
+  "last_restock": "2026-10-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0141",
+  "quantity": 191,
+  "reorder_level": 134,
+  "unit_cost": 223.84,
+  "last_restock": "2026-11-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0032",
+  "quantity": 269,
+  "reorder_level": 132,
+  "unit_cost": 167.29,
+  "last_restock": "2026-10-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0135",
+  "quantity": 269,
+  "reorder_level": 77,
+  "unit_cost": 50.74,
+  "last_restock": "2026-08-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0145",
+  "quantity": 275,
+  "reorder_level": 35,
+  "unit_cost": 387.86,
+  "last_restock": "2026-11-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0045",
+  "quantity": 770,
+  "reorder_level": 44,
+  "unit_cost": 83.03,
+  "last_restock": "2026-11-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0033",
+  "quantity": 684,
+  "reorder_level": 108,
+  "unit_cost": 153.56,
+  "last_restock": "2026-08-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0148",
+  "quantity": 554,
+  "reorder_level": 125,
+  "unit_cost": 316.4,
+  "last_restock": "2026-08-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0014",
+  "quantity": 603,
+  "reorder_level": 78,
+  "unit_cost": 200.61,
+  "last_restock": "2026-09-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0093",
+  "quantity": 62,
+  "reorder_level": 119,
+  "unit_cost": 386.81,
+  "last_restock": "2026-08-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0149",
+  "quantity": 535,
+  "reorder_level": 127,
+  "unit_cost": 164.48,
+  "last_restock": "2026-09-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0007",
+  "quantity": 703,
+  "reorder_level": 141,
+  "unit_cost": 214.36,
+  "last_restock": "2026-09-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0050",
+  "quantity": 241,
+  "reorder_level": 141,
+  "unit_cost": 6.24,
+  "last_restock": "2026-10-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0142",
+  "quantity": 80,
+  "reorder_level": 121,
+  "unit_cost": 147.93,
+  "last_restock": "2026-08-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0094",
+  "quantity": 731,
+  "reorder_level": 28,
+  "unit_cost": 41.51,
+  "last_restock": "2026-09-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0054",
+  "quantity": 584,
+  "reorder_level": 57,
+  "unit_cost": 78.04,
+  "last_restock": "2026-11-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0022",
+  "quantity": 775,
+  "reorder_level": 134,
+  "unit_cost": 618.29,
+  "last_restock": "2026-11-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0053",
+  "quantity": 171,
+  "reorder_level": 74,
+  "unit_cost": 390.7,
+  "last_restock": "2026-08-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0064",
+  "quantity": 197,
+  "reorder_level": 52,
+  "unit_cost": 109.07,
+  "last_restock": "2026-11-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0049",
+  "quantity": 433,
+  "reorder_level": 40,
+  "unit_cost": 7.32,
+  "last_restock": "2026-09-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0123",
+  "quantity": 445,
+  "reorder_level": 71,
+  "unit_cost": 9.49,
+  "last_restock": "2026-08-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0070",
+  "quantity": 642,
+  "reorder_level": 57,
+  "unit_cost": 406.15,
+  "last_restock": "2026-08-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0109",
+  "quantity": 609,
+  "reorder_level": 86,
+  "unit_cost": 58.13,
+  "last_restock": "2026-10-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0013",
+  "quantity": 744,
+  "reorder_level": 37,
+  "unit_cost": 28.43,
+  "last_restock": "2026-11-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0062",
+  "quantity": 397,
+  "reorder_level": 121,
+  "unit_cost": 68.65,
+  "last_restock": "2026-09-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0121",
+  "quantity": 333,
+  "reorder_level": 90,
+  "unit_cost": 68.48,
+  "last_restock": "2026-09-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0074",
+  "quantity": 469,
+  "reorder_level": 23,
+  "unit_cost": 345.53,
+  "last_restock": "2026-08-22T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0084",
+  "quantity": 717,
+  "reorder_level": 127,
+  "unit_cost": 35.45,
+  "last_restock": "2026-11-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0098",
+  "quantity": 424,
+  "reorder_level": 58,
+  "unit_cost": 181.11,
+  "last_restock": "2026-11-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0088",
+  "quantity": 580,
+  "reorder_level": 45,
+  "unit_cost": 8.57,
+  "last_restock": "2026-08-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0029",
+  "quantity": 108,
+  "reorder_level": 45,
+  "unit_cost": 475.7,
+  "last_restock": "2026-08-22T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0021",
+  "quantity": 292,
+  "reorder_level": 108,
+  "unit_cost": 216.1,
+  "last_restock": "2026-08-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0058",
+  "quantity": 420,
+  "reorder_level": 87,
+  "unit_cost": 64.2,
+  "last_restock": "2026-10-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0010",
+  "quantity": 670,
+  "reorder_level": 144,
+  "unit_cost": 303.82,
+  "last_restock": "2026-09-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0005",
+  "quantity": 623,
+  "reorder_level": 141,
+  "unit_cost": 232.82,
+  "last_restock": "2026-11-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0038",
+  "quantity": 176,
+  "reorder_level": 90,
+  "unit_cost": 14.8,
+  "last_restock": "2026-10-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0129",
+  "quantity": 147,
+  "reorder_level": 122,
+  "unit_cost": 3.79,
+  "last_restock": "2026-11-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-11",
+  "sku": "SKU-0041",
+  "quantity": 405,
+  "reorder_level": 104,
+  "unit_cost": 194.61,
+  "last_restock": "2026-09-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0061",
+  "quantity": 475,
+  "reorder_level": 149,
+  "unit_cost": 169.52,
+  "last_restock": "2026-10-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0013",
+  "quantity": 650,
+  "reorder_level": 51,
+  "unit_cost": 28.43,
+  "last_restock": "2026-09-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0122",
+  "quantity": 31,
+  "reorder_level": 81,
+  "unit_cost": 246.36,
+  "last_restock": "2026-10-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0069",
+  "quantity": 500,
+  "reorder_level": 134,
+  "unit_cost": 77.36,
+  "last_restock": "2026-11-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0096",
+  "quantity": 485,
+  "reorder_level": 109,
+  "unit_cost": 126.69,
+  "last_restock": "2026-10-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0006",
+  "quantity": 167,
+  "reorder_level": 86,
+  "unit_cost": 76.43,
+  "last_restock": "2026-08-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0087",
+  "quantity": 705,
+  "reorder_level": 43,
+  "unit_cost": 78.05,
+  "last_restock": "2026-10-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0078",
+  "quantity": 28,
+  "reorder_level": 118,
+  "unit_cost": 541.97,
+  "last_restock": "2026-11-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0080",
+  "quantity": 166,
+  "reorder_level": 74,
+  "unit_cost": 53.35,
+  "last_restock": "2026-08-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0072",
+  "quantity": 226,
+  "reorder_level": 77,
+  "unit_cost": 83.68,
+  "last_restock": "2026-09-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0126",
+  "quantity": 211,
+  "reorder_level": 88,
+  "unit_cost": 41.17,
+  "last_restock": "2026-09-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0026",
+  "quantity": 419,
+  "reorder_level": 25,
+  "unit_cost": 322.66,
+  "last_restock": "2026-08-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0059",
+  "quantity": 799,
+  "reorder_level": 22,
+  "unit_cost": 246.71,
+  "last_restock": "2026-10-01T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0035",
+  "quantity": 135,
+  "reorder_level": 64,
+  "unit_cost": 57.02,
+  "last_restock": "2026-09-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0077",
+  "quantity": 8,
+  "reorder_level": 77,
+  "unit_cost": 30.08,
+  "last_restock": "2026-10-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0114",
+  "quantity": 622,
+  "reorder_level": 98,
+  "unit_cost": 32.86,
+  "last_restock": "2026-08-31T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0083",
+  "quantity": 726,
+  "reorder_level": 90,
+  "unit_cost": 623.19,
+  "last_restock": "2026-10-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0147",
+  "quantity": 385,
+  "reorder_level": 109,
+  "unit_cost": 215.28,
+  "last_restock": "2026-10-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0107",
+  "quantity": 258,
+  "reorder_level": 75,
+  "unit_cost": 32.16,
+  "last_restock": "2026-10-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0023",
+  "quantity": 309,
+  "reorder_level": 121,
+  "unit_cost": 542.31,
+  "last_restock": "2026-09-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0049",
+  "quantity": 104,
+  "reorder_level": 21,
+  "unit_cost": 7.32,
+  "last_restock": "2026-09-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0135",
+  "quantity": 678,
+  "reorder_level": 115,
+  "unit_cost": 50.74,
+  "last_restock": "2026-09-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0055",
+  "quantity": 662,
+  "reorder_level": 92,
+  "unit_cost": 413.05,
+  "last_restock": "2026-10-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0117",
+  "quantity": 700,
+  "reorder_level": 47,
+  "unit_cost": 141.3,
+  "last_restock": "2026-09-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0106",
+  "quantity": 65,
+  "reorder_level": 106,
+  "unit_cost": 7.01,
+  "last_restock": "2026-10-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0053",
+  "quantity": 655,
+  "reorder_level": 103,
+  "unit_cost": 390.7,
+  "last_restock": "2026-08-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0095",
+  "quantity": 283,
+  "reorder_level": 86,
+  "unit_cost": 149.34,
+  "last_restock": "2026-09-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0063",
+  "quantity": 728,
+  "reorder_level": 96,
+  "unit_cost": 480.28,
+  "last_restock": "2026-11-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0098",
+  "quantity": 153,
+  "reorder_level": 81,
+  "unit_cost": 181.11,
+  "last_restock": "2026-08-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0067",
+  "quantity": 58,
+  "reorder_level": 123,
+  "unit_cost": 461.58,
+  "last_restock": "2026-09-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0112",
+  "quantity": 327,
+  "reorder_level": 55,
+  "unit_cost": 25.75,
+  "last_restock": "2026-08-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0048",
+  "quantity": 26,
+  "reorder_level": 147,
+  "unit_cost": 107.24,
+  "last_restock": "2026-10-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0140",
+  "quantity": 265,
+  "reorder_level": 127,
+  "unit_cost": 18.74,
+  "last_restock": "2026-10-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0008",
+  "quantity": 397,
+  "reorder_level": 29,
+  "unit_cost": 183.64,
+  "last_restock": "2026-09-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0066",
+  "quantity": 725,
+  "reorder_level": 68,
+  "unit_cost": 334.03,
+  "last_restock": "2026-10-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0102",
+  "quantity": 743,
+  "reorder_level": 76,
+  "unit_cost": 425.97,
+  "last_restock": "2026-09-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0021",
+  "quantity": 547,
+  "reorder_level": 141,
+  "unit_cost": 216.1,
+  "last_restock": "2026-08-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0009",
+  "quantity": 687,
+  "reorder_level": 111,
+  "unit_cost": 154.98,
+  "last_restock": "2026-09-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0040",
+  "quantity": 307,
+  "reorder_level": 63,
+  "unit_cost": 127.62,
+  "last_restock": "2026-08-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0091",
+  "quantity": 673,
+  "reorder_level": 66,
+  "unit_cost": 82.31,
+  "last_restock": "2026-10-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0065",
+  "quantity": 99,
+  "reorder_level": 140,
+  "unit_cost": 47.67,
+  "last_restock": "2026-11-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0052",
+  "quantity": 758,
+  "reorder_level": 86,
+  "unit_cost": 146.92,
+  "last_restock": "2026-08-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0018",
+  "quantity": 572,
+  "reorder_level": 66,
+  "unit_cost": 78.85,
+  "last_restock": "2026-09-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0100",
+  "quantity": 343,
+  "reorder_level": 42,
+  "unit_cost": 173.66,
+  "last_restock": "2026-11-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0068",
+  "quantity": 363,
+  "reorder_level": 77,
+  "unit_cost": 11.21,
+  "last_restock": "2026-08-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0073",
+  "quantity": 314,
+  "reorder_level": 127,
+  "unit_cost": 47.06,
+  "last_restock": "2026-08-22T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0004",
+  "quantity": 339,
+  "reorder_level": 115,
+  "unit_cost": 14.69,
+  "last_restock": "2026-10-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0131",
+  "quantity": 599,
+  "reorder_level": 95,
+  "unit_cost": 22.65,
+  "last_restock": "2026-10-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0025",
+  "quantity": 120,
+  "reorder_level": 140,
+  "unit_cost": 173.05,
+  "last_restock": "2026-11-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0139",
+  "quantity": 649,
+  "reorder_level": 38,
+  "unit_cost": 12.87,
+  "last_restock": "2026-10-01T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0127",
+  "quantity": 199,
+  "reorder_level": 148,
+  "unit_cost": 336.96,
+  "last_restock": "2026-11-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0032",
+  "quantity": 697,
+  "reorder_level": 117,
+  "unit_cost": 167.29,
+  "last_restock": "2026-09-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0005",
+  "quantity": 305,
+  "reorder_level": 125,
+  "unit_cost": 232.82,
+  "last_restock": "2026-11-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0138",
+  "quantity": 154,
+  "reorder_level": 55,
+  "unit_cost": 451.81,
+  "last_restock": "2026-11-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0007",
+  "quantity": 350,
+  "reorder_level": 124,
+  "unit_cost": 214.36,
+  "last_restock": "2026-09-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0047",
+  "quantity": 468,
+  "reorder_level": 56,
+  "unit_cost": 150.36,
+  "last_restock": "2026-10-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0111",
+  "quantity": 732,
+  "reorder_level": 66,
+  "unit_cost": 40.78,
+  "last_restock": "2026-08-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0101",
+  "quantity": 82,
+  "reorder_level": 144,
+  "unit_cost": 36.33,
+  "last_restock": "2026-10-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0036",
+  "quantity": 646,
+  "reorder_level": 65,
+  "unit_cost": 349.05,
+  "last_restock": "2026-10-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-12",
+  "sku": "SKU-0119",
+  "quantity": 649,
+  "reorder_level": 34,
+  "unit_cost": 365.89,
+  "last_restock": "2026-11-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0116",
+  "quantity": 229,
+  "reorder_level": 53,
+  "unit_cost": 319.93,
+  "last_restock": "2026-11-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0071",
+  "quantity": 751,
+  "reorder_level": 25,
+  "unit_cost": 208.35,
+  "last_restock": "2026-09-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0054",
+  "quantity": 516,
+  "reorder_level": 63,
+  "unit_cost": 78.04,
+  "last_restock": "2026-11-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0044",
+  "quantity": 375,
+  "reorder_level": 29,
+  "unit_cost": 58.72,
+  "last_restock": "2026-10-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0041",
+  "quantity": 655,
+  "reorder_level": 85,
+  "unit_cost": 194.61,
+  "last_restock": "2026-08-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0126",
+  "quantity": 547,
+  "reorder_level": 32,
+  "unit_cost": 41.17,
+  "last_restock": "2026-09-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0023",
+  "quantity": 49,
+  "reorder_level": 47,
+  "unit_cost": 542.31,
+  "last_restock": "2026-09-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0034",
+  "quantity": 20,
+  "reorder_level": 32,
+  "unit_cost": 405.38,
+  "last_restock": "2026-09-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0112",
+  "quantity": 118,
+  "reorder_level": 126,
+  "unit_cost": 25.75,
+  "last_restock": "2026-10-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0110",
+  "quantity": 389,
+  "reorder_level": 51,
+  "unit_cost": 461.98,
+  "last_restock": "2026-09-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0104",
+  "quantity": 258,
+  "reorder_level": 141,
+  "unit_cost": 59.26,
+  "last_restock": "2026-09-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0141",
+  "quantity": 156,
+  "reorder_level": 72,
+  "unit_cost": 223.84,
+  "last_restock": "2026-09-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0123",
+  "quantity": 702,
+  "reorder_level": 22,
+  "unit_cost": 9.49,
+  "last_restock": "2026-10-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0099",
+  "quantity": 430,
+  "reorder_level": 45,
+  "unit_cost": 174.1,
+  "last_restock": "2026-09-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0002",
+  "quantity": 532,
+  "reorder_level": 89,
+  "unit_cost": 123.54,
+  "last_restock": "2026-09-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0010",
+  "quantity": 620,
+  "reorder_level": 55,
+  "unit_cost": 303.82,
+  "last_restock": "2026-10-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0052",
+  "quantity": 107,
+  "reorder_level": 150,
+  "unit_cost": 146.92,
+  "last_restock": "2026-08-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0096",
+  "quantity": 632,
+  "reorder_level": 50,
+  "unit_cost": 126.69,
+  "last_restock": "2026-10-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0004",
+  "quantity": 116,
+  "reorder_level": 47,
+  "unit_cost": 14.69,
+  "last_restock": "2026-09-28T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0083",
+  "quantity": 203,
+  "reorder_level": 71,
+  "unit_cost": 623.19,
+  "last_restock": "2026-08-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0049",
+  "quantity": 269,
+  "reorder_level": 71,
+  "unit_cost": 7.32,
+  "last_restock": "2026-10-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0005",
+  "quantity": 720,
+  "reorder_level": 124,
+  "unit_cost": 232.82,
+  "last_restock": "2026-10-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0136",
+  "quantity": 164,
+  "reorder_level": 30,
+  "unit_cost": 212.82,
+  "last_restock": "2026-09-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0081",
+  "quantity": 508,
+  "reorder_level": 73,
+  "unit_cost": 22.4,
+  "last_restock": "2026-09-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0094",
+  "quantity": 492,
+  "reorder_level": 104,
+  "unit_cost": 41.51,
+  "last_restock": "2026-10-31T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0032",
+  "quantity": 2,
+  "reorder_level": 23,
+  "unit_cost": 167.29,
+  "last_restock": "2026-09-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0029",
+  "quantity": 91,
+  "reorder_level": 48,
+  "unit_cost": 475.7,
+  "last_restock": "2026-08-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0089",
+  "quantity": 587,
+  "reorder_level": 146,
+  "unit_cost": 97.75,
+  "last_restock": "2026-11-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0113",
+  "quantity": 92,
+  "reorder_level": 150,
+  "unit_cost": 536.99,
+  "last_restock": "2026-11-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0045",
+  "quantity": 740,
+  "reorder_level": 45,
+  "unit_cost": 83.03,
+  "last_restock": "2026-08-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0040",
+  "quantity": 262,
+  "reorder_level": 79,
+  "unit_cost": 127.62,
+  "last_restock": "2026-10-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0017",
+  "quantity": 303,
+  "reorder_level": 87,
+  "unit_cost": 14.13,
+  "last_restock": "2026-10-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0014",
+  "quantity": 51,
+  "reorder_level": 45,
+  "unit_cost": 200.61,
+  "last_restock": "2026-08-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0050",
+  "quantity": 178,
+  "reorder_level": 30,
+  "unit_cost": 6.24,
+  "last_restock": "2026-08-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0065",
+  "quantity": 297,
+  "reorder_level": 112,
+  "unit_cost": 47.67,
+  "last_restock": "2026-08-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0076",
+  "quantity": 693,
+  "reorder_level": 100,
+  "unit_cost": 35.59,
+  "last_restock": "2026-10-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0120",
+  "quantity": 756,
+  "reorder_level": 49,
+  "unit_cost": 315.39,
+  "last_restock": "2026-11-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0022",
+  "quantity": 776,
+  "reorder_level": 31,
+  "unit_cost": 618.29,
+  "last_restock": "2026-11-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0009",
+  "quantity": 141,
+  "reorder_level": 63,
+  "unit_cost": 154.98,
+  "last_restock": "2026-10-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0106",
+  "quantity": 366,
+  "reorder_level": 132,
+  "unit_cost": 7.01,
+  "last_restock": "2026-09-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0006",
+  "quantity": 274,
+  "reorder_level": 43,
+  "unit_cost": 76.43,
+  "last_restock": "2026-10-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0039",
+  "quantity": 350,
+  "reorder_level": 66,
+  "unit_cost": 344.48,
+  "last_restock": "2026-11-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0038",
+  "quantity": 410,
+  "reorder_level": 122,
+  "unit_cost": 14.8,
+  "last_restock": "2026-10-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0059",
+  "quantity": 278,
+  "reorder_level": 118,
+  "unit_cost": 246.71,
+  "last_restock": "2026-09-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0145",
+  "quantity": 489,
+  "reorder_level": 127,
+  "unit_cost": 387.86,
+  "last_restock": "2026-09-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0067",
+  "quantity": 170,
+  "reorder_level": 48,
+  "unit_cost": 461.58,
+  "last_restock": "2026-11-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0077",
+  "quantity": 712,
+  "reorder_level": 35,
+  "unit_cost": 30.08,
+  "last_restock": "2026-08-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0068",
+  "quantity": 163,
+  "reorder_level": 46,
+  "unit_cost": 11.21,
+  "last_restock": "2026-10-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0147",
+  "quantity": 604,
+  "reorder_level": 143,
+  "unit_cost": 215.28,
+  "last_restock": "2026-08-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0056",
+  "quantity": 582,
+  "reorder_level": 132,
+  "unit_cost": 32.77,
+  "last_restock": "2026-11-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0088",
+  "quantity": 625,
+  "reorder_level": 117,
+  "unit_cost": 8.57,
+  "last_restock": "2026-08-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0018",
+  "quantity": 367,
+  "reorder_level": 27,
+  "unit_cost": 78.85,
+  "last_restock": "2026-08-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0102",
+  "quantity": 700,
+  "reorder_level": 53,
+  "unit_cost": 425.97,
+  "last_restock": "2026-09-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0063",
+  "quantity": 499,
+  "reorder_level": 48,
+  "unit_cost": 480.28,
+  "last_restock": "2026-08-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0046",
+  "quantity": 421,
+  "reorder_level": 132,
+  "unit_cost": 133.05,
+  "last_restock": "2026-11-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0025",
+  "quantity": 64,
+  "reorder_level": 86,
+  "unit_cost": 173.05,
+  "last_restock": "2026-09-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0122",
+  "quantity": 321,
+  "reorder_level": 23,
+  "unit_cost": 246.36,
+  "last_restock": "2026-09-01T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0134",
+  "quantity": 694,
+  "reorder_level": 77,
+  "unit_cost": 34.14,
+  "last_restock": "2026-09-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0003",
+  "quantity": 346,
+  "reorder_level": 44,
+  "unit_cost": 20.39,
+  "last_restock": "2026-10-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-13",
+  "sku": "SKU-0030",
+  "quantity": 677,
+  "reorder_level": 83,
+  "unit_cost": 32.14,
+  "last_restock": "2026-09-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0089",
+  "quantity": 55,
+  "reorder_level": 77,
+  "unit_cost": 97.75,
+  "last_restock": "2026-08-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0099",
+  "quantity": 465,
+  "reorder_level": 104,
+  "unit_cost": 174.1,
+  "last_restock": "2026-09-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0039",
+  "quantity": 785,
+  "reorder_level": 141,
+  "unit_cost": 344.48,
+  "last_restock": "2026-08-31T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0143",
+  "quantity": 672,
+  "reorder_level": 113,
+  "unit_cost": 62.63,
+  "last_restock": "2026-08-31T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0014",
+  "quantity": 463,
+  "reorder_level": 49,
+  "unit_cost": 200.61,
+  "last_restock": "2026-11-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0003",
+  "quantity": 777,
+  "reorder_level": 76,
+  "unit_cost": 20.39,
+  "last_restock": "2026-11-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0041",
+  "quantity": 349,
+  "reorder_level": 110,
+  "unit_cost": 194.61,
+  "last_restock": "2026-08-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0130",
+  "quantity": 648,
+  "reorder_level": 94,
+  "unit_cost": 486.37,
+  "last_restock": "2026-09-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0121",
+  "quantity": 534,
+  "reorder_level": 115,
+  "unit_cost": 68.48,
+  "last_restock": "2026-09-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0127",
+  "quantity": 108,
+  "reorder_level": 31,
+  "unit_cost": 336.96,
+  "last_restock": "2026-08-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0043",
+  "quantity": 168,
+  "reorder_level": 146,
+  "unit_cost": 57.88,
+  "last_restock": "2026-11-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0020",
+  "quantity": 734,
+  "reorder_level": 124,
+  "unit_cost": 292.95,
+  "last_restock": "2026-11-17T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0126",
+  "quantity": 260,
+  "reorder_level": 70,
+  "unit_cost": 41.17,
+  "last_restock": "2026-11-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0083",
+  "quantity": 123,
+  "reorder_level": 120,
+  "unit_cost": 623.19,
+  "last_restock": "2026-11-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0062",
+  "quantity": 468,
+  "reorder_level": 68,
+  "unit_cost": 68.65,
+  "last_restock": "2026-08-31T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0085",
+  "quantity": 346,
+  "reorder_level": 47,
+  "unit_cost": 221.09,
+  "last_restock": "2026-08-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0072",
+  "quantity": 424,
+  "reorder_level": 31,
+  "unit_cost": 83.68,
+  "last_restock": "2026-08-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0013",
+  "quantity": 648,
+  "reorder_level": 51,
+  "unit_cost": 28.43,
+  "last_restock": "2026-08-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0147",
+  "quantity": 461,
+  "reorder_level": 137,
+  "unit_cost": 215.28,
+  "last_restock": "2026-09-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0058",
+  "quantity": 603,
+  "reorder_level": 149,
+  "unit_cost": 64.2,
+  "last_restock": "2026-11-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0097",
+  "quantity": 510,
+  "reorder_level": 21,
+  "unit_cost": 53.29,
+  "last_restock": "2026-09-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0104",
+  "quantity": 753,
+  "reorder_level": 32,
+  "unit_cost": 59.26,
+  "last_restock": "2026-09-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0061",
+  "quantity": 443,
+  "reorder_level": 143,
+  "unit_cost": 169.52,
+  "last_restock": "2026-08-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0011",
+  "quantity": 520,
+  "reorder_level": 65,
+  "unit_cost": 48.78,
+  "last_restock": "2026-09-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0059",
+  "quantity": 592,
+  "reorder_level": 64,
+  "unit_cost": 246.71,
+  "last_restock": "2026-08-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0057",
+  "quantity": 131,
+  "reorder_level": 46,
+  "unit_cost": 108.83,
+  "last_restock": "2026-10-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0103",
+  "quantity": 673,
+  "reorder_level": 102,
+  "unit_cost": 63.94,
+  "last_restock": "2026-09-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0074",
+  "quantity": 393,
+  "reorder_level": 127,
+  "unit_cost": 345.53,
+  "last_restock": "2026-09-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0131",
+  "quantity": 709,
+  "reorder_level": 83,
+  "unit_cost": 22.65,
+  "last_restock": "2026-10-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0012",
+  "quantity": 407,
+  "reorder_level": 107,
+  "unit_cost": 625.28,
+  "last_restock": "2026-10-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0110",
+  "quantity": 463,
+  "reorder_level": 54,
+  "unit_cost": 461.98,
+  "last_restock": "2026-11-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0064",
+  "quantity": 422,
+  "reorder_level": 96,
+  "unit_cost": 109.07,
+  "last_restock": "2026-08-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0122",
+  "quantity": 718,
+  "reorder_level": 100,
+  "unit_cost": 246.36,
+  "last_restock": "2026-08-31T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0144",
+  "quantity": 754,
+  "reorder_level": 75,
+  "unit_cost": 164.88,
+  "last_restock": "2026-11-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0016",
+  "quantity": 214,
+  "reorder_level": 94,
+  "unit_cost": 582.42,
+  "last_restock": "2026-09-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0119",
+  "quantity": 353,
+  "reorder_level": 53,
+  "unit_cost": 365.89,
+  "last_restock": "2026-09-01T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0096",
+  "quantity": 665,
+  "reorder_level": 65,
+  "unit_cost": 126.69,
+  "last_restock": "2026-09-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0084",
+  "quantity": 555,
+  "reorder_level": 102,
+  "unit_cost": 35.45,
+  "last_restock": "2026-09-01T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0145",
+  "quantity": 118,
+  "reorder_level": 110,
+  "unit_cost": 387.86,
+  "last_restock": "2026-09-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0146",
+  "quantity": 491,
+  "reorder_level": 126,
+  "unit_cost": 600.33,
+  "last_restock": "2026-09-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0052",
+  "quantity": 765,
+  "reorder_level": 93,
+  "unit_cost": 146.92,
+  "last_restock": "2026-08-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0053",
+  "quantity": 432,
+  "reorder_level": 23,
+  "unit_cost": 390.7,
+  "last_restock": "2026-09-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0005",
+  "quantity": 109,
+  "reorder_level": 26,
+  "unit_cost": 232.82,
+  "last_restock": "2026-10-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0134",
+  "quantity": 148,
+  "reorder_level": 33,
+  "unit_cost": 34.14,
+  "last_restock": "2026-09-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0071",
+  "quantity": 57,
+  "reorder_level": 71,
+  "unit_cost": 208.35,
+  "last_restock": "2026-10-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0001",
+  "quantity": 768,
+  "reorder_level": 61,
+  "unit_cost": 58.13,
+  "last_restock": "2026-10-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0142",
+  "quantity": 699,
+  "reorder_level": 84,
+  "unit_cost": 147.93,
+  "last_restock": "2026-11-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0102",
+  "quantity": 63,
+  "reorder_level": 95,
+  "unit_cost": 425.97,
+  "last_restock": "2026-11-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0078",
+  "quantity": 771,
+  "reorder_level": 28,
+  "unit_cost": 541.97,
+  "last_restock": "2026-10-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0080",
+  "quantity": 463,
+  "reorder_level": 46,
+  "unit_cost": 53.35,
+  "last_restock": "2026-09-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0082",
+  "quantity": 691,
+  "reorder_level": 77,
+  "unit_cost": 272.21,
+  "last_restock": "2026-08-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0148",
+  "quantity": 662,
+  "reorder_level": 119,
+  "unit_cost": 316.4,
+  "last_restock": "2026-10-31T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0066",
+  "quantity": 523,
+  "reorder_level": 93,
+  "unit_cost": 334.03,
+  "last_restock": "2026-09-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0107",
+  "quantity": 680,
+  "reorder_level": 32,
+  "unit_cost": 32.16,
+  "last_restock": "2026-08-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0027",
+  "quantity": 390,
+  "reorder_level": 119,
+  "unit_cost": 37.16,
+  "last_restock": "2026-10-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0113",
+  "quantity": 701,
+  "reorder_level": 100,
+  "unit_cost": 536.99,
+  "last_restock": "2026-09-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0086",
+  "quantity": 55,
+  "reorder_level": 23,
+  "unit_cost": 72.9,
+  "last_restock": "2026-08-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0138",
+  "quantity": 257,
+  "reorder_level": 71,
+  "unit_cost": 451.81,
+  "last_restock": "2026-09-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0044",
+  "quantity": 799,
+  "reorder_level": 133,
+  "unit_cost": 58.72,
+  "last_restock": "2026-08-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-14",
+  "sku": "SKU-0047",
+  "quantity": 230,
+  "reorder_level": 114,
+  "unit_cost": 150.36,
+  "last_restock": "2026-08-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0140",
+  "quantity": 679,
+  "reorder_level": 104,
+  "unit_cost": 18.74,
+  "last_restock": "2026-10-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0051",
+  "quantity": 369,
+  "reorder_level": 95,
+  "unit_cost": 477.43,
+  "last_restock": "2026-11-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0050",
+  "quantity": 770,
+  "reorder_level": 141,
+  "unit_cost": 6.24,
+  "last_restock": "2026-09-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0076",
+  "quantity": 770,
+  "reorder_level": 22,
+  "unit_cost": 35.59,
+  "last_restock": "2026-11-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0115",
+  "quantity": 684,
+  "reorder_level": 108,
+  "unit_cost": 273.14,
+  "last_restock": "2026-10-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0046",
+  "quantity": 246,
+  "reorder_level": 82,
+  "unit_cost": 133.05,
+  "last_restock": "2026-11-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0020",
+  "quantity": 698,
+  "reorder_level": 102,
+  "unit_cost": 292.95,
+  "last_restock": "2026-10-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0048",
+  "quantity": 116,
+  "reorder_level": 118,
+  "unit_cost": 107.24,
+  "last_restock": "2026-10-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0045",
+  "quantity": 553,
+  "reorder_level": 92,
+  "unit_cost": 83.03,
+  "last_restock": "2026-11-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0132",
+  "quantity": 529,
+  "reorder_level": 115,
+  "unit_cost": 96.47,
+  "last_restock": "2026-09-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0031",
+  "quantity": 520,
+  "reorder_level": 134,
+  "unit_cost": 36.3,
+  "last_restock": "2026-09-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0097",
+  "quantity": 44,
+  "reorder_level": 95,
+  "unit_cost": 53.29,
+  "last_restock": "2026-08-08T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0011",
+  "quantity": 667,
+  "reorder_level": 69,
+  "unit_cost": 48.78,
+  "last_restock": "2026-10-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0110",
+  "quantity": 526,
+  "reorder_level": 41,
+  "unit_cost": 461.98,
+  "last_restock": "2026-11-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0072",
+  "quantity": 171,
+  "reorder_level": 21,
+  "unit_cost": 83.68,
+  "last_restock": "2026-09-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0068",
+  "quantity": 67,
+  "reorder_level": 73,
+  "unit_cost": 11.21,
+  "last_restock": "2026-09-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0034",
+  "quantity": 644,
+  "reorder_level": 74,
+  "unit_cost": 405.38,
+  "last_restock": "2026-08-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0042",
+  "quantity": 701,
+  "reorder_level": 128,
+  "unit_cost": 162.4,
+  "last_restock": "2026-08-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0066",
+  "quantity": 106,
+  "reorder_level": 72,
+  "unit_cost": 334.03,
+  "last_restock": "2026-09-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0002",
+  "quantity": 719,
+  "reorder_level": 131,
+  "unit_cost": 123.54,
+  "last_restock": "2026-09-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0085",
+  "quantity": 73,
+  "reorder_level": 59,
+  "unit_cost": 221.09,
+  "last_restock": "2026-11-27T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0120",
+  "quantity": 470,
+  "reorder_level": 104,
+  "unit_cost": 315.39,
+  "last_restock": "2026-11-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0040",
+  "quantity": 89,
+  "reorder_level": 38,
+  "unit_cost": 127.62,
+  "last_restock": "2026-11-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0006",
+  "quantity": 182,
+  "reorder_level": 84,
+  "unit_cost": 76.43,
+  "last_restock": "2026-09-20T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0144",
+  "quantity": 72,
+  "reorder_level": 78,
+  "unit_cost": 164.88,
+  "last_restock": "2026-08-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0119",
+  "quantity": 264,
+  "reorder_level": 124,
+  "unit_cost": 365.89,
+  "last_restock": "2026-10-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0133",
+  "quantity": 461,
+  "reorder_level": 123,
+  "unit_cost": 397.75,
+  "last_restock": "2026-10-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0077",
+  "quantity": 323,
+  "reorder_level": 24,
+  "unit_cost": 30.08,
+  "last_restock": "2026-10-12T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0007",
+  "quantity": 689,
+  "reorder_level": 50,
+  "unit_cost": 214.36,
+  "last_restock": "2026-09-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0100",
+  "quantity": 6,
+  "reorder_level": 36,
+  "unit_cost": 173.66,
+  "last_restock": "2026-08-26T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0129",
+  "quantity": 763,
+  "reorder_level": 31,
+  "unit_cost": 3.79,
+  "last_restock": "2026-09-02T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0081",
+  "quantity": 74,
+  "reorder_level": 111,
+  "unit_cost": 22.4,
+  "last_restock": "2026-08-04T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0079",
+  "quantity": 514,
+  "reorder_level": 47,
+  "unit_cost": 253.5,
+  "last_restock": "2026-10-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0108",
+  "quantity": 702,
+  "reorder_level": 97,
+  "unit_cost": 26.66,
+  "last_restock": "2026-09-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0130",
+  "quantity": 88,
+  "reorder_level": 92,
+  "unit_cost": 486.37,
+  "last_restock": "2026-08-25T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0039",
+  "quantity": 448,
+  "reorder_level": 117,
+  "unit_cost": 344.48,
+  "last_restock": "2026-10-11T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0063",
+  "quantity": 676,
+  "reorder_level": 27,
+  "unit_cost": 480.28,
+  "last_restock": "2026-10-01T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0102",
+  "quantity": 160,
+  "reorder_level": 76,
+  "unit_cost": 425.97,
+  "last_restock": "2026-11-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0074",
+  "quantity": 764,
+  "reorder_level": 120,
+  "unit_cost": 345.53,
+  "last_restock": "2026-08-21T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0071",
+  "quantity": 558,
+  "reorder_level": 95,
+  "unit_cost": 208.35,
+  "last_restock": "2026-09-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0145",
+  "quantity": 147,
+  "reorder_level": 96,
+  "unit_cost": 387.86,
+  "last_restock": "2026-09-05T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0010",
+  "quantity": 746,
+  "reorder_level": 115,
+  "unit_cost": 303.82,
+  "last_restock": "2026-11-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0101",
+  "quantity": 566,
+  "reorder_level": 56,
+  "unit_cost": 36.33,
+  "last_restock": "2026-11-15T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0091",
+  "quantity": 42,
+  "reorder_level": 21,
+  "unit_cost": 82.31,
+  "last_restock": "2026-09-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0041",
+  "quantity": 610,
+  "reorder_level": 120,
+  "unit_cost": 194.61,
+  "last_restock": "2026-09-23T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0135",
+  "quantity": 560,
+  "reorder_level": 41,
+  "unit_cost": 50.74,
+  "last_restock": "2026-10-22T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0029",
+  "quantity": 215,
+  "reorder_level": 108,
+  "unit_cost": 475.7,
+  "last_restock": "2026-11-03T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0024",
+  "quantity": 422,
+  "reorder_level": 56,
+  "unit_cost": 239.13,
+  "last_restock": "2026-11-10T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0067",
+  "quantity": 188,
+  "reorder_level": 76,
+  "unit_cost": 461.58,
+  "last_restock": "2026-09-13T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0009",
+  "quantity": 258,
+  "reorder_level": 69,
+  "unit_cost": 154.98,
+  "last_restock": "2026-11-16T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0065",
+  "quantity": 185,
+  "reorder_level": 33,
+  "unit_cost": 47.67,
+  "last_restock": "2026-08-14T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0021",
+  "quantity": 769,
+  "reorder_level": 138,
+  "unit_cost": 216.1,
+  "last_restock": "2026-09-09T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0054",
+  "quantity": 562,
+  "reorder_level": 38,
+  "unit_cost": 78.04,
+  "last_restock": "2026-10-24T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0070",
+  "quantity": 687,
+  "reorder_level": 37,
+  "unit_cost": 406.15,
+  "last_restock": "2026-10-29T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0069",
+  "quantity": 100,
+  "reorder_level": 70,
+  "unit_cost": 77.36,
+  "last_restock": "2026-08-30T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0052",
+  "quantity": 594,
+  "reorder_level": 144,
+  "unit_cost": 146.92,
+  "last_restock": "2026-10-19T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0012",
+  "quantity": 365,
+  "reorder_level": 52,
+  "unit_cost": 625.28,
+  "last_restock": "2026-09-06T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0142",
+  "quantity": 671,
+  "reorder_level": 80,
+  "unit_cost": 147.93,
+  "last_restock": "2026-11-18T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0104",
+  "quantity": 291,
+  "reorder_level": 37,
+  "unit_cost": 59.26,
+  "last_restock": "2026-08-07T00:00:00Z"
+ },
+ {
+  "warehouse_id": "WH-15",
+  "sku": "SKU-0028",
+  "quantity": 198,
+  "reorder_level": 101,
+  "unit_cost": 9.58,
+  "last_restock": "2026-09-29T00:00:00Z"
+ }
+]

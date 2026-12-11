@@ -1,0 +1,427 @@
+[
+ {
+  "site_id": "WH-01",
+  "type": "warehouse",
+  "name": "Entrepôt Casablanca",
+  "city": "Casablanca",
+  "region": "Casablanca-Settat",
+  "lat": 33.57,
+  "lon": -7.59,
+  "capacity_m3": 12296,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.59,
+    33.57
+   ]
+  }
+ },
+ {
+  "site_id": "WH-02",
+  "type": "warehouse",
+  "name": "Entrepôt Tanger",
+  "city": "Tanger",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "lat": 35.76,
+  "lon": -5.8,
+  "capacity_m3": 6639,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.8,
+    35.76
+   ]
+  }
+ },
+ {
+  "site_id": "WH-03",
+  "type": "warehouse",
+  "name": "Entrepôt Rabat",
+  "city": "Rabat",
+  "region": "Rabat-Salé-Kénitra",
+  "lat": 34.02,
+  "lon": -6.84,
+  "capacity_m3": 23024,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.84,
+    34.02
+   ]
+  }
+ },
+ {
+  "site_id": "WH-04",
+  "type": "warehouse",
+  "name": "Entrepôt Fès",
+  "city": "Fès",
+  "region": "Fès-Meknès",
+  "lat": 34.03,
+  "lon": -5.0,
+  "capacity_m3": 21049,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.0,
+    34.03
+   ]
+  }
+ },
+ {
+  "site_id": "WH-05",
+  "type": "warehouse",
+  "name": "Entrepôt Marrakech",
+  "city": "Marrakech",
+  "region": "Marrakech-Safi",
+  "lat": 31.63,
+  "lon": -8.01,
+  "capacity_m3": 19628,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -8.01,
+    31.63
+   ]
+  }
+ },
+ {
+  "site_id": "WH-06",
+  "type": "warehouse",
+  "name": "Entrepôt Agadir",
+  "city": "Agadir",
+  "region": "Souss-Massa",
+  "lat": 30.43,
+  "lon": -9.6,
+  "capacity_m3": 14144,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.6,
+    30.43
+   ]
+  }
+ },
+ {
+  "site_id": "WH-07",
+  "type": "warehouse",
+  "name": "Entrepôt Oujda",
+  "city": "Oujda",
+  "region": "Oriental",
+  "lat": 34.68,
+  "lon": -1.91,
+  "capacity_m3": 11717,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -1.91,
+    34.68
+   ]
+  }
+ },
+ {
+  "site_id": "WH-08",
+  "type": "warehouse",
+  "name": "Entrepôt Kénitra",
+  "city": "Kénitra",
+  "region": "Rabat-Salé-Kénitra",
+  "lat": 34.26,
+  "lon": -6.58,
+  "capacity_m3": 10697,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.58,
+    34.26
+   ]
+  }
+ },
+ {
+  "site_id": "WH-09",
+  "type": "warehouse",
+  "name": "Entrepôt Meknès",
+  "city": "Meknès",
+  "region": "Fès-Meknès",
+  "lat": 33.89,
+  "lon": -5.55,
+  "capacity_m3": 32651,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.55,
+    33.89
+   ]
+  }
+ },
+ {
+  "site_id": "WH-10",
+  "type": "warehouse",
+  "name": "Entrepôt Tétouan",
+  "city": "Tétouan",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "lat": 35.58,
+  "lon": -5.37,
+  "capacity_m3": 7082,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.37,
+    35.58
+   ]
+  }
+ },
+ {
+  "site_id": "WH-11",
+  "type": "warehouse",
+  "name": "Entrepôt El Jadida",
+  "city": "El Jadida",
+  "region": "Casablanca-Settat",
+  "lat": 33.26,
+  "lon": -8.51,
+  "capacity_m3": 6952,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -8.51,
+    33.26
+   ]
+  }
+ },
+ {
+  "site_id": "WH-12",
+  "type": "warehouse",
+  "name": "Entrepôt Safi",
+  "city": "Safi",
+  "region": "Marrakech-Safi",
+  "lat": 32.3,
+  "lon": -9.24,
+  "capacity_m3": 11140,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.24,
+    32.3
+   ]
+  }
+ },
+ {
+  "site_id": "WH-13",
+  "type": "warehouse",
+  "name": "Entrepôt Béni Mellal",
+  "city": "Béni Mellal",
+  "region": "Béni Mellal-Khénifra",
+  "lat": 32.34,
+  "lon": -6.36,
+  "capacity_m3": 19328,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -6.36,
+    32.34
+   ]
+  }
+ },
+ {
+  "site_id": "WH-14",
+  "type": "warehouse",
+  "name": "Entrepôt Nador",
+  "city": "Nador",
+  "region": "Oriental",
+  "lat": 35.17,
+  "lon": -2.93,
+  "capacity_m3": 20247,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.93,
+    35.17
+   ]
+  }
+ },
+ {
+  "site_id": "WH-15",
+  "type": "warehouse",
+  "name": "Entrepôt Laâyoune",
+  "city": "Laâyoune",
+  "region": "Laâyoune-Sakia El Hamra",
+  "lat": 27.15,
+  "lon": -13.2,
+  "capacity_m3": 38118,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -13.2,
+    27.15
+   ]
+  }
+ },
+ {
+  "site_id": "PF-01",
+  "type": "platform",
+  "name": "Plateforme Tanger Med",
+  "city": "Tanger Med",
+  "region": "Tanger-Tétouan-Al Hoceïma",
+  "lat": 35.89,
+  "lon": -5.5,
+  "capacity_m3": 11863,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -5.5,
+    35.89
+   ]
+  }
+ },
+ {
+  "site_id": "PF-02",
+  "type": "platform",
+  "name": "Plateforme Nouaceur",
+  "city": "Nouaceur",
+  "region": "Casablanca-Settat",
+  "lat": 33.37,
+  "lon": -7.59,
+  "capacity_m3": 2434,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.59,
+    33.37
+   ]
+  }
+ },
+ {
+  "site_id": "PF-03",
+  "type": "platform",
+  "name": "Plateforme Mohammedia",
+  "city": "Mohammedia",
+  "region": "Casablanca-Settat",
+  "lat": 33.69,
+  "lon": -7.38,
+  "capacity_m3": 11195,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.38,
+    33.69
+   ]
+  }
+ },
+ {
+  "site_id": "PF-04",
+  "type": "platform",
+  "name": "Plateforme Settat",
+  "city": "Settat",
+  "region": "Casablanca-Settat",
+  "lat": 33.0,
+  "lon": -7.62,
+  "capacity_m3": 5257,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.62,
+    33.0
+   ]
+  }
+ },
+ {
+  "site_id": "PF-05",
+  "type": "platform",
+  "name": "Plateforme Benguerir",
+  "city": "Benguerir",
+  "region": "Marrakech-Safi",
+  "lat": 32.24,
+  "lon": -7.95,
+  "capacity_m3": 13731,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -7.95,
+    32.24
+   ]
+  }
+ },
+ {
+  "site_id": "PF-06",
+  "type": "platform",
+  "name": "Plateforme Taza",
+  "city": "Taza",
+  "region": "Fès-Meknès",
+  "lat": 34.21,
+  "lon": -4.01,
+  "capacity_m3": 12647,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -4.01,
+    34.21
+   ]
+  }
+ },
+ {
+  "site_id": "PF-07",
+  "type": "platform",
+  "name": "Plateforme Guercif",
+  "city": "Guercif",
+  "region": "Oriental",
+  "lat": 34.23,
+  "lon": -3.36,
+  "capacity_m3": 13490,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -3.36,
+    34.23
+   ]
+  }
+ },
+ {
+  "site_id": "PF-08",
+  "type": "platform",
+  "name": "Plateforme Tiznit",
+  "city": "Tiznit",
+  "region": "Souss-Massa",
+  "lat": 29.7,
+  "lon": -9.73,
+  "capacity_m3": 10928,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -9.73,
+    29.7
+   ]
+  }
+ },
+ {
+  "site_id": "PF-09",
+  "type": "platform",
+  "name": "Plateforme Dakhla",
+  "city": "Dakhla",
+  "region": "Dakhla-Oued Ed-Dahab",
+  "lat": 23.68,
+  "lon": -15.96,
+  "capacity_m3": 8873,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -15.96,
+    23.68
+   ]
+  }
+ },
+ {
+  "site_id": "PF-10",
+  "type": "platform",
+  "name": "Plateforme Berkane",
+  "city": "Berkane",
+  "region": "Oriental",
+  "lat": 34.92,
+  "lon": -2.32,
+  "capacity_m3": 5611,
+  "location": {
+   "type": "Point",
+   "coordinates": [
+    -2.32,
+    34.92
+   ]
+  }
+ }
+]
