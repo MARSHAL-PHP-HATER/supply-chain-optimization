@@ -23,12 +23,27 @@ CSS = """
     padding: 14px 18px; box-shadow: 0 1px 3px rgba(16, 42, 67, 0.07);}
 [data-testid="stMetricLabel"] p {font-size: 0.85rem; color: #52667A;}
 [data-testid="stMetricValue"] {font-weight: 700; color: #12355B;}
-[data-testid="stSidebar"] {border-right: 1px solid #E1E8F0;}
 button[data-baseweb="tab"] {font-weight: 600;}
 .hero {background: linear-gradient(120deg, #12355B 0%, #1F6FB2 100%); padding: 22px 28px;
     border-radius: 14px; margin-bottom: 18px;}
 .hero-title {color: #FFFFFF; font-size: 1.85rem; font-weight: 700; line-height: 1.2;}
 .hero-sub {color: #D6E4F2; font-size: 1rem; margin-top: 6px;}
+
+/* ---- Menu latéral ---- */
+[data-testid="stSidebar"] {background: linear-gradient(180deg, #0E2A47 0%, #12355B 55%, #1A5A94 100%);
+    border-right: none;}
+[data-testid="stSidebarNav"]::before {content: "📦 Supply Chain"; display: block; color: #FFFFFF;
+    font-size: 1.3rem; font-weight: 700; padding: 18px 20px 10px 20px;}
+[data-testid="stNavSectionHeader"], [data-testid="stNavSectionHeader"] span {color: #8FB4D9 !important;
+    text-transform: uppercase; font-size: 0.72rem; letter-spacing: 0.08em;}
+[data-testid="stSidebarNavLink"] {border-radius: 10px; margin: 2px 10px; padding: 9px 12px;
+    border-left: 4px solid transparent;}
+[data-testid="stSidebarNavLink"] span {color: #D6E4F2 !important;}
+[data-testid="stSidebarNavLink"]:hover {background: rgba(255, 255, 255, 0.12);}
+[data-testid="stSidebarNavLink"][aria-current="page"] {background: rgba(255, 255, 255, 0.18);
+    border-left: 4px solid #F28C28;}
+[data-testid="stSidebarNavLink"][aria-current="page"] span {color: #FFFFFF !important; font-weight: 600;}
+[data-testid="stSidebarCollapseButton"] button, [data-testid="stSidebarCollapseButton"] svg {color: #D6E4F2 !important;}
 </style>
 """
 

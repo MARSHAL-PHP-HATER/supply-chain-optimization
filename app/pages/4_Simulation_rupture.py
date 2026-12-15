@@ -12,8 +12,7 @@ import utils  # noqa: E402
 from algorithms import label, metrics  # noqa: E402
 from resilience import evaluate, load_clients, minimum_cuts, rank_single_failures  # noqa: E402
 
-st.set_page_config(page_title="Simulation de rupture", page_icon="💥", layout="wide")
-utils.apply_style()
+
 utils.page_header("💥 Simulation de rupture",
                   "Que se passe-t-il si un ou plusieurs sites du réseau tombent ?")
 

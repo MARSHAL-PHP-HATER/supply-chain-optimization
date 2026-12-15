@@ -9,8 +9,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import utils  # noqa: E402
 from algorithms import alternatives, label, metrics, multicriteria, pareto_paths, shortest
 
-st.set_page_config(page_title="Itinéraires", page_icon="🚚", layout="wide")
-utils.apply_style()
+
 utils.page_header("🚚 Itinéraires multicritères",
                   "Meilleur trajet entre deux sites selon le coût et le délai")
 
