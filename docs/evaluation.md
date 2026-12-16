@@ -23,7 +23,7 @@
 - Aucun point d'articulation : la perte d'un site seul ne coupe jamais le réseau.
 - Connectivité de 2 : il existe 6 couples de sites dont la perte simultanée coupe le réseau.
   Le plus grave est Rabat + Kénitra (84 paires d'entrepôts perdues, 111 clients déconnectés,
-  19 orphelins). Kénitra figure dans 4 de ces 6 couples. Le couple de plateformes
+  19 orphelins). Kénitra et Fès figurent chacun dans 3 de ces 6 couples ; Kénitra apparaît dans les deux plus graves. Le couple de plateformes
   Taza + Guercif isole l'est du pays (52 paires, 50 clients déconnectés).
 - Scénario régional (Casablanca, Settat, Mohammedia, Nouaceur) : 130 clients déconnectés, 40 orphelins.
 

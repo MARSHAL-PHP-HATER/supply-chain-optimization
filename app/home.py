@@ -76,19 +76,20 @@ with right:
 
 st.write("")
 st.markdown("#### Explorer")
-p1, p2, p3 = st.columns(3)
-with p1:
-    with st.container(border=True):
-        st.markdown("**📊 Vue d'ensemble**")
-        st.caption("Chiffre d'affaires, statuts, retards de livraison, top produits et stocks (MongoDB).")
-        st.page_link("pages/1_Vue_ensemble.py", label="Ouvrir la page", icon="➡️")
-with p2:
-    with st.container(border=True):
-        st.markdown("**🚚 Itinéraires**")
-        st.caption("Meilleur trajet entre deux sites selon le coût et le délai, avec alternatives.")
-        st.page_link("pages/2_Itineraires.py", label="Ouvrir la page", icon="➡️")
-with p3:
-    with st.container(border=True):
-        st.markdown("**💥 Simulation de rupture**")
-        st.caption("Retirer des sites et mesurer l'impact sur le réseau et les clients.")
-        st.page_link("pages/4_Simulation_rupture.py", label="Ouvrir la page", icon="➡️")
+CARDS = [
+    ("📊 Vue d'ensemble", "Chiffre d'affaires, statuts, retards de livraison, top produits et stocks (MongoDB).",
+     "pages/1_Vue_ensemble.py"),
+    ("🚚 Itinéraires", "Meilleur trajet entre deux sites selon le coût et le délai, avec alternatives.",
+     "pages/2_Itineraires.py"),
+    ("🛡️ Fragilité du réseau", "Sites centraux, impact réel d'une panne et goulots d'étranglement.",
+     "pages/3_Fragilite_reseau.py"),
+    ("💥 Simulation de rupture", "Retirer des sites et mesurer l'impact sur le réseau et les clients.",
+     "pages/4_Simulation_rupture.py"),
+]
+cols = st.columns(2)
+for i, (title, text, path) in enumerate(CARDS):
+    with cols[i % 2]:
+        with st.container(border=True):
+            st.markdown(f"**{title}**")
+            st.caption(text)
+            st.page_link(path, label="Ouvrir la page", icon="➡️")
