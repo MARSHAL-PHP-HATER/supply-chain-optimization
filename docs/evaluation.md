@@ -35,3 +35,6 @@
 - Betweenness GDS non pondérée : elle ne distingue pas une route rapide d'une route lente.
 - Mesures de performance sur 1 000 documents et 515 nœuds : les temps sont négligeables, seuls les
   accès (docs examinés, db hits) sont significatifs.
+- Le taux de livraisons tardives (62 %) découle du générateur (décalage de −1 à +3 jours
+  par rapport à la date promise) et ne reflète pas un comportement réel : il sert à
+  valider la requête, pas à tirer une conclusion métier.

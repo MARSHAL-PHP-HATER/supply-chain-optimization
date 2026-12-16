@@ -76,14 +76,19 @@ with right:
 
 st.write("")
 st.markdown("#### Explorer")
-p1, p2 = st.columns(2)
+p1, p2, p3 = st.columns(3)
 with p1:
+    with st.container(border=True):
+        st.markdown("**📊 Vue d'ensemble**")
+        st.caption("Chiffre d'affaires, statuts, retards de livraison, top produits et stocks (MongoDB).")
+        st.page_link("pages/1_Vue_ensemble.py", label="Ouvrir la page", icon="➡️")
+with p2:
     with st.container(border=True):
         st.markdown("**🚚 Itinéraires**")
         st.caption("Meilleur trajet entre deux sites selon le coût et le délai, avec alternatives.")
         st.page_link("pages/2_Itineraires.py", label="Ouvrir la page", icon="➡️")
-with p2:
+with p3:
     with st.container(border=True):
         st.markdown("**💥 Simulation de rupture**")
-        st.caption("Retirer un ou plusieurs sites et mesurer l'impact sur le réseau et les clients.")
+        st.caption("Retirer des sites et mesurer l'impact sur le réseau et les clients.")
         st.page_link("pages/4_Simulation_rupture.py", label="Ouvrir la page", icon="➡️")

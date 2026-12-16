@@ -14,7 +14,10 @@ pages = {
     "Général": [
         st.Page("home.py", title="Accueil", icon="🏠", default=True),
     ],
-    "Analyse du réseau": [
+    "Données métier (MongoDB)": [
+        st.Page("pages/1_Vue_ensemble.py", title="Vue d'ensemble", icon="📊"),
+    ],
+    "Réseau (Neo4j)": [
         st.Page("pages/2_Itineraires.py", title="Itinéraires", icon="🚚"),
         st.Page("pages/4_Simulation_rupture.py", title="Simulation de rupture", icon="💥"),
     ],
