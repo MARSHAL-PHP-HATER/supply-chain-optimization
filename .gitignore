@@ -8,3 +8,7 @@ venv/
 .idea/
 .vscode/
 .DS_Store
+livraison_neo4j/
+*.zip
+livraison_neo4j/
+*.zip

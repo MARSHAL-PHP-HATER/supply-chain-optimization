@@ -5,6 +5,7 @@ Pour chaque scénario : on retire des sites du graphe, on recalcule les plus cou
 entre entrepôts (coût et délai), et on compte les clients touchés.
 Usage : python src/resilience.py
 """
+from itertools import combinations
 import networkx as nx
 import pandas as pd
 
@@ -79,7 +80,21 @@ def rank_single_failures(G, clients):
     return df.sort_values(["paires_perdues", "paires_surcout", "hausse_delai_pct"],
                           ascending=False).reset_index(drop=True)
 
-
+def minimum_cuts(G, clients):
+    """Tous les plus petits ensembles de sites dont la perte coupe le réseau, du plus grave au moins grave."""
+    U = G.to_undirected()
+    k = nx.node_connectivity(U)
+    whs = [n for n, d in G.nodes(data=True) if d["type"] == "Warehouse"]
+    base = pair_table(G, whs)
+    rows = []
+    for cut in combinations(sorted(U.nodes), k):
+        if not nx.is_connected(U.subgraph(set(U) - set(cut))):
+            r = evaluate(G, list(cut), clients, base)
+            r["noms"] = " + ".join(G.nodes[n]["name"] for n in cut)
+            rows.append(r)
+    df = pd.DataFrame(rows)
+    return k, df.sort_values(["paires_perdues", "clients_deconnectes"],
+                             ascending=False).reset_index(drop=True)
 def main():
     G = load_graph()
     clients = load_clients()
@@ -100,13 +115,9 @@ def main():
     print("Corrélation de rang betweenness / impact (paires en surcoût) :",
           round(df["rang_betw"].corr(df["rang_impact"]), 2))
 
-    U = G.to_undirected()
-    cut = sorted(nx.minimum_node_cut(U))
-    print("\n=== 3. Plus petit ensemble de sites dont la perte coupe le réseau ===")
-    print("Connectivité :", nx.node_connectivity(U), "-> sites :",
-          [G.nodes[n]["name"] for n in cut])
-    r = evaluate(G, cut, clients)
-    print(pd.Series(r).to_string())
+    k, cuts = minimum_cuts(G, clients)
+    print(f"\n=== 3. Plus petits ensembles de sites dont la perte coupe le réseau (connectivité = {k}) ===")
+    print(cuts[["noms", "paires_perdues", "clients_orphelins", "clients_deconnectes"]].to_string(index=False))
 
     print("\n=== 4. Scénario régional : Casablanca + Settat + Mohammedia + Nouaceur ===")
     r = evaluate(G, ["WH-01", "PF-04", "PF-03", "PF-02"], clients)
