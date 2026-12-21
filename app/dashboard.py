@@ -18,7 +18,7 @@ pages = {
         st.Page("pages/1_Vue_ensemble.py", title="Vue d'ensemble", icon="📊"),
     ],
     "Réseau (Neo4j)": [
-        st.Page("pages/2_Itineraires.py", title="Itinéraires", icon="🚚"),
+        st.Page("pages/2_Itineraires.py", title="Itineraires", icon="🚚"),
         st.Page("pages/3_Fragilite_reseau.py", title="Fragilité du réseau", icon="🛡️"),
         st.Page("pages/4_Simulation_rupture.py", title="Simulation de rupture", icon="💥"),
     ],
