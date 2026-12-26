@@ -50,46 +50,108 @@ k2.metric("Nœuds Neo4j", sum(nodes.values()) if nodes else "—")
 k3.metric("Relations Neo4j", f"{sum(rels.values()):,}".replace(",", " ") if rels else "—")
 k4.metric("Routes du réseau", rels.get("ROUTE_TO", "—"))
 
-st.write("")
-left, right = st.columns(2)
+st.markdown("### 🗄️ Infrastructure des données")
+
+left, right = st.columns(2, gap="large")
+
 with left:
     with st.container(border=True):
-        st.markdown("#### 🍃 MongoDB : les données métier")
-        st.write("Commandes avec leurs lignes imbriquées, stocks par entrepôt, fiches clients "
-                 "et fournisseurs. Idéal pour les agrégations : chiffre d'affaires, retards, statuts.")
+        st.markdown("### 🍃 MongoDB")
+        st.caption("BASE DE DONNÉES MÉTIER")
+
+        st.write(
+            "Gestion centralisée des commandes, clients, fournisseurs, "
+            "produits, stocks et livraisons."
+        )
+
+        st.metric(
+            "Documents enregistrés",
+            f"{sum(mongo.values()):,}".replace(",", " ")
+            if mongo else "—"
+        )
+
         if mongo:
-            with st.expander("Détail des collections"):
-                st.dataframe(pd.DataFrame({"collection": list(mongo), "documents": list(mongo.values())}),
-                             hide_index=True)
+            with st.expander("Explorer les collections"):
+                st.dataframe(
+                    pd.DataFrame({
+                        "Collection": list(mongo),
+                        "Documents": list(mongo.values())
+                    }),
+                    hide_index=True,
+                    use_container_width=True
+                )
+
 with right:
     with st.container(border=True):
-        st.markdown("#### 🕸️ Neo4j : le réseau logistique")
-        st.write("Entrepôts, plateformes et routes avec coût et délai. Idéal pour les parcours "
-                 "multi-sauts, les itinéraires alternatifs et la détection des sites critiques.")
+        st.markdown("### 🕸️ Neo4j")
+        st.caption("BASE DE DONNÉES GRAPHE")
+
+        st.write(
+            "Modélisation des entrepôts, plateformes et routes "
+            "pour analyser les itinéraires et la résilience du réseau."
+        )
+
+        st.metric("Nœuds du réseau", sum(nodes.values()) if nodes else "—")
+        st.metric("Relations", sum(rels.values()) if rels else "—")
+
         if nodes:
-            with st.expander("Détail des nœuds et relations"):
+            with st.expander("Explorer le réseau"):
                 c1, c2 = st.columns(2)
-                c1.dataframe(pd.DataFrame({"nœud": list(nodes), "nombre": list(nodes.values())}),
-                             hide_index=True)
-                c2.dataframe(pd.DataFrame({"relation": list(rels), "nombre": list(rels.values())}),
-                             hide_index=True)
+
+                c1.dataframe(
+                    pd.DataFrame({
+                        "Type": list(nodes),
+                        "Nombre": list(nodes.values())
+                    }),
+                    hide_index=True,
+                    use_container_width=True
+                )
+
+                c2.dataframe(
+                    pd.DataFrame({
+                        "Relation": list(rels),
+                        "Nombre": list(rels.values())
+                    }),
+                    hide_index=True,
+                    use_container_width=True
+                )
+
 
 st.write("")
-st.markdown("#### Explorer")
+
+st.markdown("### 🚀 Modules de l'application")
+
 CARDS = [
-    ("📊 Vue d'ensemble", "Chiffre d'affaires, statuts, retards de livraison, top produits et stocks (MongoDB).",
+    ("🗂️ Gestion des données",
+     "Rechercher, consulter et gérer les collections métier.",
+     "pages/5_Gestion_donnees.py"),
+
+    ("📊 Vue d'ensemble",
+     "Analyse des commandes, chiffres d'affaires, livraisons et stocks.",
      "pages/1_Vue_ensemble.py"),
-    ("🚚 Itinéraires", "Meilleur trajet entre deux sites selon le coût et le délai, avec alternatives.",
+
+    ("🚚 Itinéraires",
+     "Calcul des meilleurs trajets selon le coût et le délai.",
      "pages/2_Itineraires.py"),
-    ("🛡️ Fragilité du réseau", "Sites centraux, impact réel d'une panne et goulots d'étranglement.",
+
+    ("🛡️ Fragilité du réseau",
+     "Identification des sites critiques et des goulots d'étranglement.",
      "pages/3_Fragilite_reseau.py"),
-    ("💥 Simulation de rupture", "Retirer des sites et mesurer l'impact sur le réseau et les clients.",
+
+    ("💥 Simulation de rupture",
+     "Simulation des pannes et mesure de leurs conséquences.",
      "pages/4_Simulation_rupture.py"),
 ]
-cols = st.columns(2)
-for i, (title, text, path) in enumerate(CARDS):
+
+cols = st.columns(2, gap="large")
+
+for i, (title, description, path) in enumerate(CARDS):
     with cols[i % 2]:
         with st.container(border=True):
-            st.markdown(f"**{title}**")
-            st.caption(text)
-            st.page_link(path, label="Ouvrir la page", icon="➡️")
+            st.markdown(f"### {title}")
+            st.write(description)
+            st.page_link(
+                path,
+                label="Explorer le module →",
+                use_container_width=True
+            )

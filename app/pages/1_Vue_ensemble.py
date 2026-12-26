@@ -148,7 +148,7 @@ with tab1:
         fig = px.bar(monthly, x="mois", y="ca", template="plotly_white", height=360,
                      labels={"mois": "", "ca": "Chiffre d'affaires (MAD)"},
                      color_discrete_sequence=["#1F6FB2"])
-        st.plotly_chart(fig)
+        st.plotly_chart(fig, use_container_width=True)
         if choice == "ALL":
             pivot = df.pivot_table(index="entrepot", columns="mois", values="ca", aggfunc="sum").fillna(0)
             fig2 = px.imshow(pivot, aspect="auto", color_continuous_scale="Blues", height=480,
@@ -168,7 +168,7 @@ with tab2:
         if not dfs.empty:
             fig = px.pie(dfs, names="statut", values="commandes", hole=0.5, height=340,
                          color="statut", color_discrete_map=STATUS_COLORS)
-            st.plotly_chart(fig)
+            st.plotly_chart(fig, use_container_width=True)
     with right:
         st.markdown("**Répartition par montant de commande (MAD)**")
         dfb = pd.DataFrame([{"tranche": BUCKETS.get(r["_id"], str(r["_id"])), "commandes": r["n"]}
@@ -177,7 +177,7 @@ with tab2:
             fig = px.bar(dfb, x="tranche", y="commandes", template="plotly_white", height=340,
                          labels={"tranche": "", "commandes": "Commandes"},
                          color_discrete_sequence=["#1F6FB2"])
-            st.plotly_chart(fig)
+            st.plotly_chart(fig, use_container_width=True)
     st.markdown("**5 meilleurs clients (chiffre d'affaires)**")
     ids = [r["_id"] for r in f["top_clients"]]
     info = {d["customer_id"]: d for d in get_db().customers.find(
@@ -204,7 +204,7 @@ with tab3:
             fig = px.bar(dfl.sort_values("taux"), x="taux", y="entrepot", orientation="h", height=520,
                          template="plotly_white", color="taux", color_continuous_scale="OrRd",
                          labels={"taux": "Taux de retard (%)", "entrepot": ""})
-            st.plotly_chart(fig)
+            st.plotly_chart(fig, use_container_width=True)
         st.dataframe(dfl.rename(columns={"taux": "taux de retard (%)"}), hide_index=True)
     show_query(P_LATE, "orders")
 
@@ -217,7 +217,7 @@ with tab4:
         fig = px.bar(dfp.sort_values("ca"), x="ca", y="name", orientation="h", height=420,
                      template="plotly_white", color_discrete_sequence=["#1F6FB2"],
                      hover_data=["fournisseur", "qty"], labels={"ca": "Chiffre d'affaires (MAD)", "name": ""})
-        st.plotly_chart(fig)
+        st.plotly_chart(fig, use_container_width=True)
         st.dataframe(dfp[["sku", "name", "fournisseur", "qty", "ca"]].round({"ca": 0}), hide_index=True)
     show_query(P_PRODUCTS, "orders")
 
@@ -236,6 +236,6 @@ with tab5:
             fig = px.bar(dfi.sort_values("sous le seuil"), x="sous le seuil", y="entrepot", orientation="h",
                          height=520, template="plotly_white", color_discrete_sequence=["#ff7f0e"],
                          labels={"sous le seuil": "Références sous le seuil", "entrepot": ""})
-            st.plotly_chart(fig)
+            st.plotly_chart(fig, use_container_width=True)
         st.dataframe(dfi.style.format({"part sous le seuil": "{:.0%}"}), hide_index=True)
     show_query(P_STOCK, "inventory")

@@ -121,7 +121,7 @@ with tab2:
                  color_continuous_scale="OrRd",template="plotly_white",
                  labels={"paires_surcout": "Paires d'entrepôts en surcoût", "nom": "",
                          "hausse_cout_pct": "Hausse du coût (%)"})
-    st.plotly_chart(fig)
+    st.plotly_chart(fig, use_container_width=True)
     st.dataframe(ranking[["nom", "paires_perdues", "paires_surcout", "hausse_cout_pct",
                           "paires_retard", "hausse_delai_pct", "clients_orphelins",
                           "clients_deconnectes"]], hide_index=True)

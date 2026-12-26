@@ -32,8 +32,16 @@ m = metrics(G, path)
 cheapest = metrics(G, shortest(G, src, dst, "cost"))
 fastest = metrics(G, shortest(G, src, dst, "delay"))
 
-st.subheader("Itinéraire retenu")
-st.write(label(G, path))
+with st.container(border=True):
+    st.subheader("🚚 Itinéraire retenu")
+    st.write(label(G, path))
+
+    a, b, c, d = st.columns(4)
+
+    a.metric("Coût (MAD)", m["cout"])
+    b.metric("Délai (h)", m["delai"])
+    c.metric("Distance (km)", m["km"])
+    d.metric("Étapes", m["sauts"])
 a, b, c, d = st.columns(4)
 a.metric("Coût (MAD)", m["cout"], f"{m['cout'] - cheapest['cout']:+.1f} vs le moins cher",
          delta_color="inverse")
@@ -51,7 +59,11 @@ highlights = [{"path": p, "name": f"Option {i + 1}", "color": styles[i % 5],
 st.plotly_chart(utils.network_map(G, highlights))
 
 st.subheader("Alternatives (algorithme de Yen)")
-st.dataframe(pd.DataFrame(rows), hide_index=True)
+st.dataframe(
+    pd.DataFrame(rows),
+    hide_index=True,
+    use_container_width=True
+)
 
 with st.expander("Compromis coût / délai (toutes priorités)"):
     st.dataframe(pareto_paths(G, src, dst), hide_index=True)

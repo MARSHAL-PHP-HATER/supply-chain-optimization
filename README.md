@@ -114,6 +114,12 @@ python -m streamlit run app/dashboard.py
 
 Ouvrez `http://localhost:8501`. Pour arrêter : fermer l'onglet du navigateur puis `Ctrl+C`.
 
+### Gestion des données (CRUD)
+
+La page **Gestion des données** permet de rechercher et consulter des documents, puis de créer, modifier et supprimer des enregistrements dans les sept collections MongoDB. Les champs de saisie sont présentés avec des libellés adaptés ; les lecteurs consultent les fiches et les comptes `admin` peuvent aussi les modifier.
+
+Créez un compte depuis la racine du projet avec `python src/create_users.py`, puis connectez-vous au tableau de bord. MongoDB applique les validateurs et index définis dans `mongo/schemas.js` et `mongo/indexes.js` ; appliquez-les avant d'utiliser le CRUD si ce n'est pas déjà fait. Après une modification des données métier, exécutez `python src/sync_mongo_to_neo4j.py` pour actualiser l'instantané graphe.
+
 ### 9. Arrêt
 
 ```powershell

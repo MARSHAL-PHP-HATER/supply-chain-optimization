@@ -74,7 +74,7 @@ with tab1:
         text=[f"{r.nom}<br>Betweenness : {r.betweenness:.3f}<br>Routes sortantes : {r.degre}"
               f"<br>Paires en surcoût si panne : {r.paires_surcout}<br>Hausse du coût : +{r.hausse_cout_pct} %"
               for r in df.itertuples()], hoverinfo="text"))
-    st.plotly_chart(fig)
+    st.plotly_chart(fig, use_container_width=True)
     st.caption("La taille de la bulle mesure la centralité, sa couleur l'impact réel d'une panne "
                "(simulation de rupture site par site).")
 
